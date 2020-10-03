@@ -1,1 +1,1 @@
-[Language Specs](https://github.com/IsaacShelton/Adept/wiki#table-of-contents)
+[Table of Contents](https://github.com/IsaacShelton/Adept/wiki#table-of-contents)
