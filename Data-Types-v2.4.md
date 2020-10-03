@@ -1,0 +1,37 @@
+# Data Types
+### Primitive Data Types
+- void
+- bool
+- byte
+- ubyte
+- short
+- ushort
+- int
+- uint
+- long
+- ulong
+- usize
+- ptr
+- successful
+### Standard Library Types
+- String
+- List
+- Array
+- Pair
+- Anything
+- Optional
+- AABB
+- Vector3f
+- Vector4f
+- Matrix4f
+- VariadicArray
+- InitializerList
+- TypeInfo (experimental)
+### Intrinsic Types for Runtime Type Information
+- Any
+- AnyType
+- AnyTypeKind
+- AnyPtrType
+- AnyStructType
+- AnyUnionType
+- AnyFuncPtrType
