@@ -1,9 +1,9 @@
 # Data Types
 ### Primitive Data Types
 - [void](https://github.com/IsaacShelton/Adept/wiki/void-v2.4)
-- bool
-- byte
-- ubyte
+- [bool](https://github.com/IsaacShelton/Adept/wiki/bool-v2.4)
+- [byte](https://github.com/IsaacShelton/Adept/wiki/byte-v2.4)
+- [ubyte](https://github.com/IsaacShelton/Adept/wiki/ubyte-v2.4)
 - short
 - ushort
 - int
