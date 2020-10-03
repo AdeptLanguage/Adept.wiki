@@ -1,6 +1,6 @@
 # Data Types
 ### Primitive Data Types
-- void
+- [void](https://github.com/IsaacShelton/Adept/wiki/void-v2.4)
 - bool
 - byte
 - ubyte
