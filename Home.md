@@ -42,7 +42,7 @@
 - Fix some bugs
 
 ## Table of Contents:
-- [Command Line Usage](https://github.com/IsaacShelton/Adept/wiki/Command-Line-Usage---v2.4)
+- [Command Line Usage](https://github.com/IsaacShelton/Adept/wiki/Command-Line-Usage-v2.4)
 - Data Types
 - Expressions
 - Statements
