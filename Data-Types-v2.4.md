@@ -15,7 +15,7 @@
 - [successful](https://github.com/IsaacShelton/Adept/wiki/successful-v2.4)
 
 ### Standard Library Types
-- String
+- [String](https://github.com/IsaacShelton/Adept/wiki/String-v2.4)
 - List
 - Array
 - Pair
