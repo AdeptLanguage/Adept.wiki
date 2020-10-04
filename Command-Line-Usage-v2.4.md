@@ -4,7 +4,9 @@
 
 To invoke adept from the command line, you can use the following:
 
-```adept [filename] [options]```
+```bash
+adept [filename] [options]
+```
 
 
 
@@ -24,7 +26,7 @@ Shows advanced help on adept usage and parameters.
 
 Redirects the output filename relative to the target file. The proper output extension is optional and will be supplied by the compiler if omitted.
 
-```
+```bash
 -n <output>[.extension]
 adept main.adept -n result
 adept main.adept -n result.exe
@@ -37,7 +39,7 @@ See `pragma project_name` for equivalent pragma directive
 
 Redirects the output filename relative to the current working directory. The proper output extension is optional and will be supplied by the compiler if omitted.
 
-```
+```bash
 -o <output>[.extension]
 adept main.adept -o result
 adept main.adept -o result.exe
@@ -47,7 +49,7 @@ adept main.adept -o result.exe
 
 Executes the resulting executable after compilation has finished.
 
-```
+```bash
 adept main.adept -e
 ```
 
@@ -56,7 +58,7 @@ adept main.adept -e
 
 Creates a compressed version of a file. The generated .dep file will be slightly faster to load.
 
-```
+```bash
 adept main.adept -p
 ```
 
@@ -69,7 +71,7 @@ See packages section for more information
 
 Disables all compiler warnings.
 
-```
+```bash
 adept main.adept
 ```
 
@@ -78,7 +80,7 @@ adept main.adept
 
 Preserves the generated object file.
 
-```
+```bash
 adept main.adept -j
 ```
 
@@ -87,7 +89,7 @@ adept main.adept -j
 
 Sets the target optimization level. 
 
-```
+```bash
 -O<level>
 adept main.adept -O0
 adept main.adept -O1
@@ -106,7 +108,7 @@ Prints compiler version information
 
 Disables all runtime type information.
 
-```
+```bash
 adept main.adept --no-typeinfo
 ```
 
@@ -119,7 +121,7 @@ See `pragma no_typeinfo` for equivalent pragma directive
 
 Forces initialization of all undef values to standard default values.
 
-```
+```bash
 adept main.adept --no-undef
 ```
 
@@ -130,7 +132,7 @@ See `pragma no_undef` for equivalent pragma directive
 
 Disables the requirement for transcendent variables to be declared using #default before they are used.
 
-```
+```bash
 adept main.adept --unsafe-meta
 ```
 
@@ -140,7 +142,7 @@ See `pragma unsafe_meta` for equivalent pragma directive
 
 Disables the automatic zero-initialization of memory allocated with new.
 
-```
+```bash
 adept main.adept --unsafe-new
 ```
 
@@ -151,7 +153,7 @@ See `pragma unsafe_new` for equivalent pragma directive
 
 Enables runtime null pointer checks.
 
-```
+```bash
 adept main.adept --null-checks
 ```
 
@@ -163,7 +165,7 @@ See `pragma null_checks` for equivalent pragma directive
 
 Forces PIC relocation model.
 
-```
+```bash
 adept main.adept --PIC
 ```
 
@@ -171,7 +173,7 @@ adept main.adept --PIC
 
 Forbids PIC relocation model.
 
-```
+```bash
 adept main.adept --no-PIC
 ```
 
@@ -180,7 +182,7 @@ adept main.adept --no-PIC
 
 Forces linking against the libc math library.
 
-```
+```bash
 adept main.adept --libm
 ```
 
@@ -192,7 +194,7 @@ See `pragma libm` for equivalent pragma directive
 
 Ignores specific compiler errors and warnings.
 
-```
+```bash
 adept main.adept --ignore-all # Enables all ignore options
 adept main.adept --ignore-deprecation # Ignore deprecation warnings
 adept main.adept --ignore-early-return # Ignore statements after 'return' warning

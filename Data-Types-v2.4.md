@@ -13,6 +13,7 @@
 - usize
 - ptr
 - successful
+
 ### Standard Library Types
 - String
 - List
@@ -27,6 +28,7 @@
 - VariadicArray
 - InitializerList
 - TypeInfo (experimental)
+
 ### Intrinsic Types for Runtime Type Information
 - Any
 - AnyType
