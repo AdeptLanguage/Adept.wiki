@@ -2,9 +2,9 @@
 `ubyte` represents the type of an unsigned byte value. It can hold values `[0, 255]`.
 
 ### Specifications
-| Primitive Type | Bits | Size | Signed-ness | Possible Values | C Equivalent (Roughly) | 
-|----|----|----|----|----|----|
-| `ubyte` | 8 bits | 1 byte | unsigned | 0..255 | `unsigned char` |
+| Primitive Type | Bits | Size | Signed-ness | Possible Values | C Equivalent (Roughly) | Suffix |
+|----|----|----|----|----|----|----|
+| `ubyte` | 8 bits | 1 byte | unsigned | 0..255 | `unsigned char` | `ub` |
 
 ## Character Literal Syntax
 Character literals are specified by using a single character C-string with the `ub` suffix
