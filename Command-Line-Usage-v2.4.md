@@ -37,7 +37,8 @@ See `pragma project_name` for equivalent pragma directive
 
 Redirects the output filename relative to the current working directory. The proper output extension is optional and will be supplied by the compiler if omitted.
 
-```-o <output>[.extension]
+```
+-o <output>[.extension]
 adept main.adept -o result
 adept main.adept -o result.exe
 ```
@@ -46,14 +47,18 @@ adept main.adept -o result.exe
 
 Executes the resulting executable after compilation has finished.
 
-```adept main.adept -e```
+```
+adept main.adept -e
+```
 
 
 ## -p, --package (***deprecated***)
 
 Creates a compressed version of a file. The generated .dep file will be slightly faster to load.
 
-```adept main.adept -p```
+```
+adept main.adept -p
+```
 
 
 This feature may be removed in the future.
@@ -64,14 +69,18 @@ See packages section for more information
 
 Disables all compiler warnings.
 
-```adept main.adept```
+```
+adept main.adept
+```
 
 
 ## -j
 
 Preserves the generated object file.
 
-```adept main.adept -j```
+```
+adept main.adept -j
+```
 
 
 ## -O
@@ -110,7 +119,9 @@ See `pragma no_typeinfo` for equivalent pragma directive
 
 Forces initialization of all undef values to standard default values.
 
-```adept main.adept --no-undef```
+```
+adept main.adept --no-undef
+```
 
 
 See `pragma no_undef` for equivalent pragma directive
@@ -119,7 +130,9 @@ See `pragma no_undef` for equivalent pragma directive
 
 Disables the requirement for transcendent variables to be declared using #default before they are used.
 
-```adept main.adept --unsafe-meta```
+```
+adept main.adept --unsafe-meta
+```
 
 See `pragma unsafe_meta` for equivalent pragma directive
 
@@ -127,7 +140,9 @@ See `pragma unsafe_meta` for equivalent pragma directive
 
 Disables the automatic zero-initialization of memory allocated with new.
 
-```adept main.adept --unsafe-new```
+```
+adept main.adept --unsafe-new
+```
 
 
 See `pragma unsafe_new` for equivalent pragma directive
@@ -136,7 +151,9 @@ See `pragma unsafe_new` for equivalent pragma directive
 
 Enables runtime null pointer checks.
 
-```adept main.adept --null-checks```
+```
+adept main.adept --null-checks
+```
 
 Whenever a null pointer is dereferenced, used, or accessed, a runtime error will be triggered.
 
@@ -146,20 +163,26 @@ See `pragma null_checks` for equivalent pragma directive
 
 Forces PIC relocation model.
 
-```adept main.adept --PIC```
+```
+adept main.adept --PIC
+```
 
 ## --no-PIC
 
 Forbids PIC relocation model.
 
-```adept main.adept --no-PIC```
+```
+adept main.adept --no-PIC
+```
 
 
 ## --libm
 
 Forces linking against the libc math library.
 
-```adept main.adept --libm```
+```
+adept main.adept --libm
+```
 
 This is equivalent to -lm when linking on linux.
 
