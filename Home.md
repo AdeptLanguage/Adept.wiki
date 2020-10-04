@@ -1,5 +1,28 @@
 # Adept Programming Language 2.4
 
+## Table of Contents:
+- [Command Line Usage](https://github.com/IsaacShelton/Adept/wiki/Command-Line-Usage-v2.4)
+- [Data Types](https://github.com/IsaacShelton/Adept/wiki/Data-Types-v2.4)
+- Expressions
+- Statements
+- Functions
+- Structures
+- Unions
+- Enums
+- Aliases
+- Function Aliases
+- Namespaces
+- Methods
+- Constant Expressions
+- Memory Management
+- Conditionals
+- Function Pointers
+- Pragma Directives
+- Meta Directives
+- Type Casting
+- Runtime Type Information
+- Standard Library
+
 ## Changes since Adept 2.3
 - Added namespaces
 - Added initializer lists
@@ -40,26 +63,3 @@
 - Added `--ignore-*` compiler flags and `pragma ignore_` pragma directives
 - Improved compilation performance
 - Fix some bugs
-
-## Table of Contents:
-- [Command Line Usage](https://github.com/IsaacShelton/Adept/wiki/Command-Line-Usage-v2.4)
-- [Data Types](https://github.com/IsaacShelton/Adept/wiki/Data-Types-v2.4)
-- Expressions
-- Statements
-- Functions
-- Structures
-- Unions
-- Enums
-- Aliases
-- Function Aliases
-- Namespaces
-- Methods
-- Constant Expressions
-- Memory Management
-- Conditionals
-- Function Pointers
-- Pragma Directives
-- Meta Directives
-- Type Casting
-- Runtime Type Information
-
