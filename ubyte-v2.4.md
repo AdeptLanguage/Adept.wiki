@@ -6,6 +6,12 @@
 |----|----|----|----|----|----|
 | `ubyte` | 8 bits | 1 byte | unsigned | 0..255 | `unsigned char` |
 
+## Character Literal Syntax
+Character literals are specified by using a single character C-string with the `ub` suffix
+```
+letter_a ubyte = 'A'ub
+```
+
 ## Common Uses
 ### Null-Terminated Strings
 Most commonly, `ubyte` is used for null-terminated strings.
