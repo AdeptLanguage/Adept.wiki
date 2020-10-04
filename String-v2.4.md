@@ -50,6 +50,8 @@ String literals are declared using double quotes.
 food String = "Spaghetti"
 ```
 
+### String vs *ubyte
+
 ### Memory Management
 
 
