@@ -30,4 +30,5 @@ Children are freed when they run out of scope.
 - `func AABB(x, y, w, h $T) <$T> AABB`
 
 ### Methods
-- ``
+- `func intersecting(this *<$T> AABB, other POD <$T> AABB) bool`
+- `func intersectingPoint(this *<$T> AABB, point_x, point_y POD $T) bool`
