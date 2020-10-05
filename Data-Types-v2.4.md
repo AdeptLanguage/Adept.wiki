@@ -18,7 +18,7 @@
 - [String](https://github.com/IsaacShelton/Adept/wiki/String-v2.4)
 - [List](https://github.com/IsaacShelton/Adept/wiki/List-v2.4)
 - [Array](https://github.com/IsaacShelton/Adept/wiki/Array-v2.4)
-- Pair
+- [Pair](https://github.com/IsaacShelton/Adept/wiki/Pair-v2.4)
 - Anything
 - Optional
 - AABB
