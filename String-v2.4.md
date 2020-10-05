@@ -205,3 +205,8 @@ Hello
 - `func trim(this *String) void`
 - `func trimmed(this *String) String`
 - `func trimmedView(this *String) StringView`
+
+### Settings
+```
+#default log_string_deletion false
+```
