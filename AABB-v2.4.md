@@ -12,7 +12,7 @@ struct <$T> AABB (x, y, w, h $T)
 ```
 where
 ```
-$T is any valid type
+$T is any comparable type
 ```
 
 #### Fields
