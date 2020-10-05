@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `Pair` | ? bytes | Scoped | `2.4/AABB.adept` |
+| `AABB` | ? bytes | Scoped | `2.4/AABB.adept` |
 
 #### Definition
 ```
