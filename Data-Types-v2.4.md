@@ -16,7 +16,7 @@
 
 ### Standard Library Types
 - [String](https://github.com/IsaacShelton/Adept/wiki/String-v2.4)
-- List
+- [List](https://github.com/IsaacShelton/Adept/wiki/List-v2.4)
 - Array
 - Pair
 - Anything
