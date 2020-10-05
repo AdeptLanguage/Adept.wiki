@@ -21,7 +21,7 @@
 - [Pair](https://github.com/IsaacShelton/Adept/wiki/Pair-v2.4)
 - [Anything](https://github.com/IsaacShelton/Adept/wiki/Anything-2.4)
 - [Optional](https://github.com/IsaacShelton/Adept/wiki/Optional-v2.4)
-- AABB
+- [AABB](https://github.com/IsaacShelton/Adept/wiki/AABB-v2.4)
 - Vector3f
 - Vector4f
 - Matrix4f
