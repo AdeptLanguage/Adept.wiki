@@ -51,11 +51,84 @@ food String = "Spaghetti"
 ```
 
 ### String vs *ubyte
+| *ubyte | String  |
+|---------|---------|
+| Null-Terminated       | NOT Null-Terminated       |
+| Must be manually `free()`d or `delete`d | Automatically freed |
+| No Standard Library Dependencies | Requires '2.4/String' and '2.4/StringOwnership' |
+| Can only be string view for end of string | Can always be string view |
+| Length is calculated | Length is stored |
+
 
 ### Memory Management
+Strings are automatically freed when they run out of scope.
+```
+import basics
 
+func main {
+    name String = "Isaac".clone()
+    
+    // name is freed
+}
+```
+In order to pass strings around to other scopes, you can use the `commit()` method. `my_string.commit()` gives up any ownership held by `my_string` and returns a copy with the original's ownership:
+```
+import basics
+
+func main {
+    outlives String
+    
+    if true {
+        shortlived String = "Apple".clone()
+        
+        // Transfer ownership to 'outlives'
+        // 'outlives' now is equal to 'shortlived', but has taken ownership away from it
+        outlives = shortlived.commit()
+    }
+    
+    // outlives is freed
+}
+```
+
+#### String Scoping Rules:
+- Strings are freed when they go out of scope
+- Strings are freed when inside a value that goes out of scope
+- Strings can transfer scopes using `new_scoped_string = old_scoped_string.commit()`
+- Strings can force themselves to own a String using `must_own_a_string.make()`
+- Strings are freed when they are returned and never assigned
+- Strings reference the data of other Strings when assigned to them
+- Strings can be cloned using `original.clone()`
+- Strings can point to specific parts of other Strings
+- Variables/Parameters marked as `POD` will not have `__pass__` and `__defer__` calls automatically made
+- When `add()`ed to things like `List`, a reference will be used by default
+- To commit ownership of a string to a list, you must use `list.add(string.commit())`
 
 ### String working as a String View
+One special things about `String`, is that it can be used both as a regular string and as a string view. The methods `span` and `range` return a `StringView` (which is an alias for `String`), where as methods `sub` and `segment` return a newly allocated `String`.
+```
+import basics
+
+func main {
+    original String = "Hello World".clone()
+    
+    view String = original.span(0, 5)
+    copy String = original.sub(0, 5)
+    
+    print(view)
+    print(copy)
+
+    original[0] = 'Y'ub
+    
+    print(view)
+    print(copy)
+}
+```
+```
+Hello
+Hello
+Yello
+Hello
+```
 
 ### Functions
 - `func string(null_terminated *ubyte) String`
