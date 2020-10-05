@@ -11,6 +11,10 @@
 ```
 struct <$T> List (items *$T, length, capacity usize, ownership Ownership)
 ```
+where
+```
+$T is any valid type
+```
 
 #### Fields
 | Name | Type | Description |
