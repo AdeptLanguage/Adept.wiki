@@ -19,7 +19,7 @@
 - [List](https://github.com/IsaacShelton/Adept/wiki/List-v2.4)
 - [Array](https://github.com/IsaacShelton/Adept/wiki/Array-v2.4)
 - [Pair](https://github.com/IsaacShelton/Adept/wiki/Pair-v2.4)
-- Anything
+- [Anything](https://github.com/IsaacShelton/Adept/wiki/Anything-2.4)
 - Optional
 - AABB
 - Vector3f
