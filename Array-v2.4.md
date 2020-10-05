@@ -1,0 +1,60 @@
+# Array
+`Array` represents the type of an array.
+
+### Specifications
+| Type | Size | Possible Values | Memory Management Model | File |
+|----|----|----|----|----|
+| `Array` | 32 bytes | Arrays of a Single Type | None | `2.4/Array.adept` |
+
+#### Definition
+```
+struct <$T> Array (items *$T, length usize)
+```
+where
+```
+$T is any valid type
+```
+
+#### Fields
+| Name | Type | Description |
+|----|----|----|
+| `items` | `*$T` | Pointer to raw array of items |
+| `length` | `usize` | Length of `items` in units |
+
+#### Overloads
+- `func __array__(this *<$T> Array) *$T`
+- `func __length__(this *<$T> Array) usize`
+- `func __access__(this *<$T> Array, index usize) *$T`
+- `implicit func __as__(initializer <$T> InitializerList) <$T> Array`
+- `implicit func __as__(initializer <long> InitializerList) <int> Array`
+- `implicit func __as__(initializer <double> InitializerList) <float> Array`
+
+### Array Literals
+Arrays can be created from initializer lists:
+```
+food <String> Array = {"Spaghetti", "Pizza", "Garlic Bread"}
+
+board <<int> List> Array = {
+    {0, 0, 0, 0} as <int> Array,
+    {0, 0, 0, 0},
+    {0, 0, 0, 0},
+    {0, 0, 0, 0}
+}
+```
+
+### Memory Management
+Arrays have no memory management. The programmer is responsible for managing the memory that the array references.
+
+### Functions
+- `func array(items *$T, length usize) <$T> Array`
+
+### Methods
+- `func get(this *<$T> Array, index usize) $T`
+- `func getPointer(this *<$T> Array, index usize) *$T`
+- `func contains(this *<$T> Array, value $~T) bool`
+
+### Settings
+```
+#default array_bounds_checks true
+```
+
