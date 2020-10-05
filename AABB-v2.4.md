@@ -1,0 +1,33 @@
+# AABB
+`AABB` represents the type of an axis-aligned boundary box.
+
+### Specifications
+| Type | Size | Memory Management Model | File |
+|----|----|----|----|
+| `Pair` | ? bytes | Scoped | `2.4/AABB.adept` |
+
+#### Definition
+```
+struct <$T> AABB (x, y, w, h $T)
+```
+where
+```
+$T is any valid type
+```
+
+#### Fields
+| Name | Type | Description |
+|----|----|----|
+| `x` | `$T` | X Coordinate |
+| `y` | `$T` | Y Coordinate |
+| `w` | `$T` | Width |
+| `h` | `$T` | Height |
+
+### Memory Management
+Children are freed when they run out of scope.
+
+### Functions
+- `func AABB(x, y, w, h $T) <$T> AABB`
+
+### Methods
+- ``
