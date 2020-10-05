@@ -20,7 +20,7 @@
 - [Array](https://github.com/IsaacShelton/Adept/wiki/Array-v2.4)
 - [Pair](https://github.com/IsaacShelton/Adept/wiki/Pair-v2.4)
 - [Anything](https://github.com/IsaacShelton/Adept/wiki/Anything-2.4)
-- Optional
+- [Optional](https://github.com/IsaacShelton/Adept/wiki/Optional-v2.4)
 - AABB
 - Vector3f
 - Vector4f
