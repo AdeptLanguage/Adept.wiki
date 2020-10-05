@@ -95,5 +95,39 @@ func getList() <String> List {
 - To commit ownership of a list to another `List`, you must use `list_of_lists.add(list.commit())`
 
 ### Functions
+- `func list(items *$T, length usize, ownership Ownership = Ownership::REFERENCE) <$T> List`
+- `func list(items *$T, length, capacity usize, ownership Ownership = Ownership::REFERENCE) <$T> List`
 
 ### Methods
+- `func add(this *<$T> List, item POD $~T) void`
+- `func add(this *<$T> List) *$T`
+- `func insert(this *<$T> List, index usize) *$T`
+- `func append(this *<$T> List, item POD $~T) void`
+- `func prepend(this *<$T> List, item POD $~T)`
+- `func remove(this *<$T> List, index usize) void`
+- `func reserve(this *<$T> List, count usize) void`
+- `func get(this *<$T> List, index usize) $T`
+- `func getPointer(this *<$T> List, index usize) *$T`
+- `func clear(this *<$T> List)`
+- `func empty(this *<$T> List) bool`
+- `func commit(this *<$T> List) <$T> List`
+- `func reverse(this *<$T> List) void`
+- `func reduce(this *<$T> List) void`
+- `func reduce(this *<$T> List, amount usize) void`
+- `func first(this *<$T> List) *$T`
+- `func last(this *<$T> List) *$T`
+- `func donate(this *<$T> List) <$T> List`
+- `func contains(this *<$T> List, value $~T) bool`
+- `func map(this *<$T> List, function func($~T) $S) <$S> List`
+
+### Settings
+```
+#default list_bounds_checks       true
+#default list_error_with_type     __typeinfo__
+#default list_ownership_checks    true
+#default list_disable_safety      false
+#default list_preparation_checks  false
+#default list_experimental        false
+#default list_warn_experimental   true
+```
+
