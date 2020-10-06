@@ -23,7 +23,7 @@
 - [Optional](https://github.com/IsaacShelton/Adept/wiki/Optional-v2.4)
 - [AABB](https://github.com/IsaacShelton/Adept/wiki/AABB-v2.4)
 - [Vector2f](https://github.com/IsaacShelton/Adept/wiki/Vector2f-v2.4)
-- Vector3f
+- [Vector3f](https://github.com/IsaacShelton/Adept/wiki/Vector3f-v2.4)
 - Matrix4f
 - VariadicArray
 - InitializerList
