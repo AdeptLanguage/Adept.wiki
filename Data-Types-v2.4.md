@@ -26,7 +26,7 @@
 - [Vector3f](https://github.com/IsaacShelton/Adept/wiki/Vector3f-v2.4)
 - [Matrix4f](https://github.com/IsaacShelton/Adept/wiki/Matrix4f-v2.4)
 - [VariadicArray](https://github.com/IsaacShelton/Adept/wiki/VariadicArray-v2.4)
-- InitializerList
+- [InitializerList](https://github.com/IsaacShelton/Adept/wiki/InitializerList-v2.4)
 - TypeInfo (experimental)
 
 ### Intrinsic Types for Runtime Type Information
