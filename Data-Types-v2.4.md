@@ -32,7 +32,7 @@
 ### Intrinsic Types for Runtime Type Information
 - [Any](https://github.com/IsaacShelton/Adept/wiki/Any-v2.4)
 - [AnyType](https://github.com/IsaacShelton/Adept/wiki/AnyType-v2.4)
-- AnyTypeKind
+- [AnyTypeKind](https://github.com/IsaacShelton/Adept/wiki/AnyTypeKind)
 - AnyPtrType
 - AnyStructType
 - AnyUnionType
