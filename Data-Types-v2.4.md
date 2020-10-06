@@ -25,7 +25,7 @@
 - [Vector2f](https://github.com/IsaacShelton/Adept/wiki/Vector2f-v2.4)
 - [Vector3f](https://github.com/IsaacShelton/Adept/wiki/Vector3f-v2.4)
 - [Matrix4f](https://github.com/IsaacShelton/Adept/wiki/Matrix4f-v2.4)
-- VariadicArray
+- [VariadicArray](https://github.com/IsaacShelton/Adept/wiki/VariadicArray-v2.4)
 - InitializerList
 - TypeInfo (experimental)
 
