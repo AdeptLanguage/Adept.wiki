@@ -27,7 +27,7 @@
 - [Matrix4f](https://github.com/IsaacShelton/Adept/wiki/Matrix4f-v2.4)
 - [VariadicArray](https://github.com/IsaacShelton/Adept/wiki/VariadicArray-v2.4)
 - [InitializerList](https://github.com/IsaacShelton/Adept/wiki/InitializerList-v2.4)
-- TypeInfo (experimental)
+- [TypeInfo (experimental)](https://github.com/IsaacShelton/Adept/wiki/TypeInfo-v2.4)
 
 ### Intrinsic Types for Runtime Type Information
 - Any
