@@ -28,6 +28,8 @@
 - Added initializer lists
 - Added `__as__` management function
 - Added `~>` operator
+- Polymorphic count variables `$#N`
+- Static variables
 - Added alternative syntax choices
 - Added better syntax for constant expressions
 - Added ability to have scoped constant expressions
