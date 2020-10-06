@@ -14,9 +14,7 @@ struct Matrix4f (array 16 float)
 #### Fields
 | Name | Type | Description |
 |----|----|----|
-| `x` | `float` | X Value |
-| `y` | `float` | Y Value |
-| `z` | `float` | Z Value |
+| `array` | ` 16 float` | Values of elements, left to right, top to bottom |
 
 ### Methods
 - `func zero(this *Matrix4f) void`
