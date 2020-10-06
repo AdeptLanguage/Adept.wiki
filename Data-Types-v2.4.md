@@ -22,8 +22,8 @@
 - [Anything](https://github.com/IsaacShelton/Adept/wiki/Anything-2.4)
 - [Optional](https://github.com/IsaacShelton/Adept/wiki/Optional-v2.4)
 - [AABB](https://github.com/IsaacShelton/Adept/wiki/AABB-v2.4)
+- Vector2f
 - Vector3f
-- Vector4f
 - Matrix4f
 - VariadicArray
 - InitializerList
