@@ -26,6 +26,6 @@ Most `*AnyType` values don't directly refer to an `AnyType`, but rather one of t
 When runtime type information is enabled, the compiler will include a global variable called `__types__` and also one called `__types_length__`:
 ```
 __types__ **AnyType
-__length__ usize
+__types_length__ usize
 ```
 These contain runtime type information for every type used in the program.
