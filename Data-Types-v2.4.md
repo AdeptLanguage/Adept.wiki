@@ -22,7 +22,7 @@
 - [Anything](https://github.com/IsaacShelton/Adept/wiki/Anything-2.4)
 - [Optional](https://github.com/IsaacShelton/Adept/wiki/Optional-v2.4)
 - [AABB](https://github.com/IsaacShelton/Adept/wiki/AABB-v2.4)
-- Vector2f
+- [Vector2f](https://github.com/IsaacShelton/Adept/wiki/Vector2f-v2.4)
 - Vector3f
 - Matrix4f
 - VariadicArray
