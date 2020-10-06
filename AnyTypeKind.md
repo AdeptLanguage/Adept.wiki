@@ -14,22 +14,25 @@ enum AnyTypeKind (
 ```
 
 #### Values
-| Enum Value | Type |
-|------------|------|
-| `AnyTypeKind::VOID` | `void` |
-| `AnyTypeKind::BOOL` | `bool` |
-| `AnyTypeKind::BYTE` | `byte` |
-| `AnyTypeKind::UBYTE` | `ubyte` |
-| `AnyTypeKind::SHORT` | `short` |
-| `AnyTypeKind::USHORT` | `ushort` |
-| `AnyTypeKind::INT` | `int` |
-| `AnyTypeKind::UINT` | `uint` |
-| `AnyTypeKind::LONG` | `long` |
-| `AnyTypeKind::ULONG` | `ulong`, `usize` |
-| `AnyTypeKind::FLOAT` | `float` |
-| `AnyTypeKind::DOUBLE` | `double` |
-| `AnyTypeKind::PTR` | `ptr`, `*WhateverType` |
-| `AnyTypeKind::STRUCT` | `String`, `List`, `MyStructType` |
-| `AnyTypeKind::PTR` | `ptr`, `*WhateverType` |
+| Enum Value | Type | `AnyType` Type |
+|------------|------|------|
+| `AnyTypeKind::VOID` | `void` | N/A |
+| `AnyTypeKind::BOOL` | `bool` | N/A |
+| `AnyTypeKind::BYTE` | `byte` | N/A |
+| `AnyTypeKind::UBYTE` | `ubyte` | N/A |
+| `AnyTypeKind::SHORT` | `short` | N/A |
+| `AnyTypeKind::USHORT` | `ushort` | N/A |
+| `AnyTypeKind::INT` | `int` | N/A |
+| `AnyTypeKind::UINT` | `uint` | N/A |
+| `AnyTypeKind::LONG` | `long` | N/A |
+| `AnyTypeKind::ULONG` | `ulong`, `usize` | N/A |
+| `AnyTypeKind::FLOAT` | `float` | N/A |
+| `AnyTypeKind::DOUBLE` | `double` | N/A |
+| `AnyTypeKind::PTR` | `ptr`, `*WhateverType` | `AnyPtrType` |
+| `AnyTypeKind::STRUCT` | `String`, `List`, `MyStructType`, etc. | `AnyStructType` |
+| `AnyTypeKind::UNION` | `MyUnionType`, etc. | `AnyUnionType` |
+| `AnyTypeKind::FUNC_PTR` | `func() void`, `func(int, int) int`, etc. | `AnyFuncPtrType` |
+| `AnyTypeKind::FIXED_ARRAY` | `10 int`, `256 ubyte`, etc. | `AnyFixedArrayType` |
+
 ### Purpose
 `AnyTypeKind` is used to indicate which kind of `AnyType` an `AnyType` is.
