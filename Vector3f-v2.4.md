@@ -1,5 +1,5 @@
 # Vector3f
-`Vector3f` represents the type of a two float vector.
+`Vector3f` represents the type of a three float vector.
 
 ### Specifications
 | Type | Size | Memory Management Model | File |
