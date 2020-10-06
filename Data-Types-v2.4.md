@@ -30,7 +30,7 @@
 - [TypeInfo (experimental)](https://github.com/IsaacShelton/Adept/wiki/TypeInfo-v2.4)
 
 ### Intrinsic Types for Runtime Type Information
-- Any
+- [Any](https://github.com/IsaacShelton/Adept/wiki/Any-v2.4)
 - AnyType
 - AnyTypeKind
 - AnyPtrType
