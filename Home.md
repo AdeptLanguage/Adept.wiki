@@ -5,7 +5,7 @@
 - [Data Types](https://github.com/IsaacShelton/Adept/wiki/Data-Types-v2.4)
 - [Expressions](https://github.com/IsaacShelton/Adept/wiki/Expressions-v2.4)
 - [Statements](https://github.com/IsaacShelton/Adept/wiki/Statements-v2.4)
-- Functions
+- [Functions](https://github.com/IsaacShelton/Adept/wiki/Functions-v2.4)
 - Structures
 - Unions
 - Enums
