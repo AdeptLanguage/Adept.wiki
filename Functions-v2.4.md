@@ -1,0 +1,65 @@
+# Functions
+
+- Function names
+- Argument names
+- Argument types
+- Argument data flow annotations
+- Plain-Old-Data arguments
+- Default arguments
+- Return type
+- Traits
+  - Foreign Functions
+  - Variable Argument Functions
+  - The Main Function
+  - Stdcall Functions
+  - Implicit Functions
+- One-line Functions
+- Function Aliases
+- Polymorphic Functions
+- Other Notes
+  - Multiple Possibilities
+  - Special Purpose Functions
+
+## Declaration
+#### Standard Syntax
+```
+func myFunction {}
+
+func myFunction ReturnType {}
+
+func myFunction(arg_name ArgType, arg_name ArgType) {}
+
+func myFunction(arg_name ArgType, arg_name ArgType) ReturnType {}
+
+func myFunction ReturnType = return_value
+
+func myFunction(arg_name ArgType, arg_name ArgType) ReturnType = return_value
+```
+#### Alternative Syntax 1
+```
+myFunction :: func {}
+
+myFunction :: func ReturnType {}
+
+myFunction :: func (arg_name ArgType, arg_name ArgType) {}
+
+myFunction :: func (arg_name ArgType, arg_name ArgType) ReturnType {}
+
+myFunction :: func ReturnType = return_value
+
+myFunction :: func (arg_name ArgType, arg_name ArgType) ReturnType = return_value
+```
+#### Alternative Syntax 2
+```
+myFunction :: func {}
+
+myFunction :: func : ReturnType {}
+
+myFunction :: func (arg_name : ArgType, arg_name : ArgType) {}
+
+myFunction :: func (arg_name : ArgType, arg_name : ArgType) : ReturnType {}
+
+myFunction :: func : ReturnType = return_value
+
+myFunction :: func (arg_name : ArgType, arg_name : ArgType) : ReturnType = return_value
+```
