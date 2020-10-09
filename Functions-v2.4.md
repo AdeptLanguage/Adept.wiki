@@ -21,6 +21,7 @@
   - Special Purpose Functions
 
 ## Declaration
+You can declare a function using any of the following syntax styles.
 #### Standard Syntax
 ```
 func myFunction {}
