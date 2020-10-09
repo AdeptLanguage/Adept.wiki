@@ -14,6 +14,7 @@
 - Namespaces
 - Methods
 - Constant Expressions
+- Global Variables
 - Memory Management
 - Conditionals
 - Function Pointers
