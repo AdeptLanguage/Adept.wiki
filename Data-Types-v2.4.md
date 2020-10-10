@@ -33,8 +33,8 @@
 - [Any](https://github.com/IsaacShelton/Adept/wiki/Any-v2.4)
 - [AnyType](https://github.com/IsaacShelton/Adept/wiki/AnyType-v2.4)
 - [AnyTypeKind](https://github.com/IsaacShelton/Adept/wiki/AnyTypeKind)
-- AnyPtrType
-- AnyStructType
-- AnyUnionType
-- AnyFuncPtrType (future)
-- AnyFixedArrayType (future)
+- [AnyPtrType](https://github.com/IsaacShelton/Adept/wiki/AnyPtrType-v2.4)
+- [AnyStructType](https://github.com/IsaacShelton/Adept/wiki/AnyStructType-v2.4)
+- [AnyUnionType](https://github.com/IsaacShelton/Adept/wiki/AnyUnionType-v2.4)
+- AnyFuncPtrType
+- AnyFixedArrayType
