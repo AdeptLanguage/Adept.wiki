@@ -36,4 +36,5 @@
 - AnyPtrType
 - AnyStructType
 - AnyUnionType
-- AnyFuncPtrType
+- AnyFuncPtrType (future)
+- AnyFixedArrayType (future)
