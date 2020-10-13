@@ -31,4 +31,4 @@ struct AnyType (kind AnyTypeKind, name *ubyte, is_alias bool, size usize)
 | `length` |  | `usize` | Number of elements |
 
 #### Overlap
-All `*AnyFuncPtrType` values are also valid `*AnyType` values
+All `*AnyFixedArrayType` values are also valid `*AnyType` values
