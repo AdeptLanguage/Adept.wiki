@@ -1,4 +1,6 @@
 # Literals
+- generic integer literal
+- generic floating point literal
 - byte literal
 - ubyte literal
 - short literal
