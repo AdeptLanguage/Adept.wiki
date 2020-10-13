@@ -26,7 +26,7 @@ struct AnyType (kind AnyTypeKind, name *ubyte, is_alias bool, size usize)
 #### Fields
 | Name | Overlaps `AnyType` | Type | Description |
 |----|----|----|----|
-| `kind` | y |`AnyTypeKind` | What kind of type (`AnyTypeKind::UNION`) |
+| `kind` | y |`AnyTypeKind` | What kind of type (`AnyTypeKind::FUNC_PTR`) |
 | `name` | y | `*ubyte` | Human readable name of the type |
 | `is_alias` | y | `bool` | Whether the type is an alias |
 | `size` | y |`usize` | Size of the type in bytes |
