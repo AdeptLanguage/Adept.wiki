@@ -4,4 +4,4 @@
 ### Specifications
 | Primitive Type | Bits | Size | Signed-ness | Possible Values | C Equivalent (Roughly) | Suffix |
 |----|----|----|----|----|----|----|
-| `uint` | 32 bits | 4 bytes | unsigned | 0..4,294,967,295 | `unsigned int` | `si` |
+| `uint` | 32 bits | 4 bytes | unsigned | 0..4,294,967,295 | `unsigned int` | `ui` |
