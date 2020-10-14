@@ -204,3 +204,14 @@ adept main.adept --ignore-unrecognized-directives # Ignore "bad" pragma directiv
 ```
 
 See `pragma ignore_*` for equivalent pragma directives
+
+## `-I`
+Adds a directory to import search path. Whenever files are imported afterwards, this directory will be searched.
+
+```bash
+-I<PATH>
+adept -I"~/common_adept_files/"
+```
+
+See `pragma search_path` for equivalent pragma directive
+
