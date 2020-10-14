@@ -161,6 +161,16 @@ Whenever a null pointer is dereferenced, used, or accessed, a runtime error will
 
 See `pragma null_checks` for equivalent pragma directive
 
+## --entry
+Sets the entry point of the program
+
+```bash
+--entry <function name>
+adept --entry myFunction main.adept
+```
+
+See `pragma entry_point` for equivalent pragma directive
+
 ## --PIC
 
 Forces PIC relocation model.
@@ -213,5 +223,21 @@ Adds a directory to import search path. Whenever files are imported afterwards, 
 adept -I"~/common_adept_files/"
 ```
 
-See `pragma search_path` for equivalent pragma directive
+## `-L`
+Add directory to native library search path.
+```bash
+-L<PATH>
+adept -L"~/lib/"
+```
 
+## `-l`
+Links against native library.
+```bash
+-l<NAME>
+adept -lhello
+```
+
+This is equivalent to doing the following inside a source file:
+```
+foreign "hello" library
+```
