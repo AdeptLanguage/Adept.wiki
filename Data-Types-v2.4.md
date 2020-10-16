@@ -11,6 +11,8 @@
 - [long](https://github.com/IsaacShelton/Adept/wiki/long-v2.4)
 - [ulong](https://github.com/IsaacShelton/Adept/wiki/ulong-v2.4)
 - [usize](https://github.com/IsaacShelton/Adept/wiki/usize-v2.4)
+- [float](https://github.com/IsaacShelton/Adept/wiki/float-v2.4)
+- [double](https://github.com/IsaacShelton/Adept/wiki/double-v2.4)
 - [ptr](https://github.com/IsaacShelton/Adept/wiki/ptr-v2.4)
 - [successful](https://github.com/IsaacShelton/Adept/wiki/successful-v2.4)
 
