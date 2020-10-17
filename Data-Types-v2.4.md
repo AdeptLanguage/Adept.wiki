@@ -1,6 +1,6 @@
 # Data Types
 ### Primitive Data Types
-- [[void|void-v2.4]]
+- [`void`](void-v2.4)
 - [[bool|bool-v2.4]]
 - [[byte|byte-v2.4]]
 - [[ubyte|ubyte-v2.4]]
