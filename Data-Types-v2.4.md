@@ -1,20 +1,20 @@
 # Data Types
 ### Primitive Data Types
 - [void](void-v2.4)
-- [[bool|bool-v2.4]]
-- [[byte|byte-v2.4]]
-- [[ubyte|ubyte-v2.4]]
-- [[short|short-v2.4]]
-- [[ushort|ushort-v2.4]]
-- [[int|int-v2.4]]
-- [[uint|uint-v2.4]]
-- [[long|long-v2.4]]
-- [[ulong|ulong-v2.4]]
-- [[usize|usize-v2.4]]
-- [[float|float-v2.4]]
-- [[double|double-v2.4]]
-- [[ptr|ptr-v2.4]]
-- [[successful|successful-v2.4]]
+- [bool](bool-v2.4)
+- [byte](byte-v2.4)
+- [ubyte](ubyte-v2.4)
+- [short](short-v2.4)
+- [ushort](ushort-v2.4)
+- [int](int-v2.4)
+- [uint](uint-v2.4)
+- [long](long-v2.4)
+- [ulong](ulong-v2.4)
+- [usize](usize-v2.4)
+- [float](float-v2.4)
+- [double](double-v2.4)
+- [ptr](ptr-v2.4)
+- [successful](successful-v2.4)
 
 ### Standard Library Types
 - [String](https://github.com/IsaacShelton/Adept/wiki/String-v2.4)
