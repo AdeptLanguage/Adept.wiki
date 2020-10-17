@@ -18,6 +18,7 @@
 
 ### Standard Library Types
 - [String](https://github.com/IsaacShelton/Adept/wiki/String-v2.4)
+- StringOwnership
 - [List](https://github.com/IsaacShelton/Adept/wiki/List-v2.4)
 - [Array](https://github.com/IsaacShelton/Adept/wiki/Array-v2.4)
 - [Pair](https://github.com/IsaacShelton/Adept/wiki/Pair-v2.4)
