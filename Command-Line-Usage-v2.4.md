@@ -223,7 +223,7 @@ Adds a directory to import search path. Whenever files are imported afterwards, 
 adept -I"~/common_adept_files/"
 ```
 
-See [import search path](https://github.com/IsaacShelton/Adept/wiki/Import-Search-Path-v2.4) for more information.
+See [import search path](Import-Search-Path-v2.4) for more information.
 
 ## `-L`
 Add directory to native library search path.

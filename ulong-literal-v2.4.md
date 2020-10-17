@@ -1,5 +1,5 @@
 # ulong literal
-[`ulong`](https://github.com/IsaacShelton/Adept/wiki/ulong-v2.4) literals are integers suffixed with `ul`, which stands for "unsigned long".
+[`ulong`](ulong-v2.4) literals are integers suffixed with `ul`, which stands for "unsigned long".
 
 Example 1
 ```

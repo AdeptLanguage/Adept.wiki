@@ -1,5 +1,5 @@
 # String Literal
-[`String`](https://github.com/IsaacShelton/Adept/wiki/String-v2.4) literals are strings surrounded with double quotes:
+[`String`](String-v2.4) literals are strings surrounded with double quotes:
 ```
 “Hello World”
 ```

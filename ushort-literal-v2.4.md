@@ -1,5 +1,5 @@
 # ushort literal
-[`ushort`](https://github.com/IsaacShelton/Adept/wiki/ushort-v2.4) literals are integers suffixed with `us`, which stands for "unsigned short".
+[`ushort`](ushort-v2.4) literals are integers suffixed with `us`, which stands for "unsigned short".
 
 Example 1
 ```

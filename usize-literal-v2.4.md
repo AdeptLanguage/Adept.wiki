@@ -1,5 +1,5 @@
 # usize literal
-[`usize`](https://github.com/IsaacShelton/Adept/wiki/usize-v2.4) literals are integers suffixed with `uz`, which stands for "**u**nsigned si**z**e".
+[`usize`](usize-v2.4) literals are integers suffixed with `uz`, which stands for "**u**nsigned si**z**e".
 
 Example 1
 ```

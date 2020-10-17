@@ -1,5 +1,5 @@
 # short literal
-[`short`](https://github.com/IsaacShelton/Adept/wiki/short-v2.4) literals are integers suffixed with `ss`, which stands for "signed short".
+[`short`](short-v2.4) literals are integers suffixed with `ss`, which stands for "signed short".
 
 Example 1
 ```

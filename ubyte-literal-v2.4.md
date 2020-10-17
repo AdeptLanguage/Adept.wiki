@@ -1,5 +1,5 @@
 # ubyte literal
-[`ubyte`](https://github.com/IsaacShelton/Adept/wiki/ubyte-v2.4) literals are integers suffixed with `ub`, which stands for "unsigned byte".
+[`ubyte`](ubyte-v2.4) literals are integers suffixed with `ub`, which stands for "unsigned byte".
 
 Example 1
 ```

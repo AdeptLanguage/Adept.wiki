@@ -1,6 +1,6 @@
 # Expressions
 
-- [Literals](https://github.com/IsaacShelton/Adept/wiki/Literals-v2.4)
+- [Literals](Literals-v2.4)
 - Operators
 - Calls
 - Variables and Accesses

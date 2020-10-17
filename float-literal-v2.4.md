@@ -1,5 +1,5 @@
 # float literal
-[`float`](https://github.com/IsaacShelton/Adept/wiki/float-v2.4) literals are real numbers suffixed with `f`, which stands for "float".
+[`float`](float-v2.4) literals are real numbers suffixed with `f`, which stands for "float".
 
 Example 1
 ```

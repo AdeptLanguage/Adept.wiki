@@ -1,11 +1,11 @@
 # Adept Programming Language 2.4
 
 ## Table of Contents:
-- [Command Line Usage](https://github.com/IsaacShelton/Adept/wiki/Command-Line-Usage-v2.4)
-- [Data Types](https://github.com/IsaacShelton/Adept/wiki/Data-Types-v2.4)
-- [Expressions](https://github.com/IsaacShelton/Adept/wiki/Expressions-v2.4)
-- [Statements](https://github.com/IsaacShelton/Adept/wiki/Statements-v2.4)
-- [Functions](https://github.com/IsaacShelton/Adept/wiki/Functions-v2.4)
+- [Command Line Usage](Command-Line-Usage-v2.4)
+- [Data Types](Data-Types-v2.4)
+- [Expressions](Expressions-v2.4)
+- [Statements](Statements-v2.4)
+- [Functions](Functions-v2.4)
 - Structures
 - Unions
 - Enums
