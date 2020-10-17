@@ -1,20 +1,20 @@
 # Data Types
 ### Primitive Data Types
-- [void](https://github.com/IsaacShelton/Adept/wiki/void-v2.4)
-- [bool](https://github.com/IsaacShelton/Adept/wiki/bool-v2.4)
-- [byte](https://github.com/IsaacShelton/Adept/wiki/byte-v2.4)
-- [ubyte](https://github.com/IsaacShelton/Adept/wiki/ubyte-v2.4)
-- [short](https://github.com/IsaacShelton/Adept/wiki/short-v2.4)
-- [ushort](https://github.com/IsaacShelton/Adept/wiki/ushort-v2.4)
-- [int](https://github.com/IsaacShelton/Adept/wiki/int-v2.4)
-- [uint](https://github.com/IsaacShelton/Adept/wiki/uint-v2.4)
-- [long](https://github.com/IsaacShelton/Adept/wiki/long-v2.4)
-- [ulong](https://github.com/IsaacShelton/Adept/wiki/ulong-v2.4)
-- [usize](https://github.com/IsaacShelton/Adept/wiki/usize-v2.4)
-- [float](https://github.com/IsaacShelton/Adept/wiki/float-v2.4)
-- [double](https://github.com/IsaacShelton/Adept/wiki/double-v2.4)
-- [ptr](https://github.com/IsaacShelton/Adept/wiki/ptr-v2.4)
-- [successful](https://github.com/IsaacShelton/Adept/wiki/successful-v2.4)
+- [[void|void-v2.4]]
+- [[bool|bool-v2.4]]
+- [[byte|byte-v2.4]]
+- [[ubyte|ubyte-v2.4]]
+- [[short|short-v2.4]]
+- [[ushort|ushort-v2.4]]
+- [[int|int-v2.4]]
+- [[uint|uint-v2.4]]
+- [[long|long-v2.4]]
+- [[ulong|ulong-v2.4]]
+- [[usize|usize-v2.4]]
+- [[float|float-v2.4]]
+- [[double|double-v2.4]]
+- [[ptr|ptr-v2.4]]
+- [[successful|successful-v2.4]]
 
 ### Standard Library Types
 - [String](https://github.com/IsaacShelton/Adept/wiki/String-v2.4)
