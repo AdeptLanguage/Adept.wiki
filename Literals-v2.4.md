@@ -14,8 +14,8 @@
 - [`bool` literal](https://github.com/IsaacShelton/Adept/wiki/bool-literal-v2.4)
 
 ### Generic Literals
-- Integer Literal
-- Floating Point Literal
+- [Integer Literal](https://github.com/IsaacShelton/Adept/wiki/Integer-Literal-v2.4)
+- [Floating Point Literal](https://github.com/IsaacShelton/Adept/wiki/Floating-Point-Literal-v2.4)
 
 ### Standard Library
 - `String` literal
