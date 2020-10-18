@@ -18,8 +18,8 @@
 - [Floating Point Literal](Floating-Point-Literal-v2.4)
 
 ### Standard Library
-- `String` literal
-- `InitializerList` literal
+- [`String` literal](String-literal-v2.4)
+- [`InitializerList` literal](InitializerList-literal-v2.4)
 
 ### Raw Data
 - Static Struct Literal
