@@ -18,7 +18,7 @@
 
 ### Standard Library Types
 - [String](String-v2.4)
-- StringOwnership
+- [StringOwnership](StringOwnership-v2.4)
 - [List](List-v2.4)
 - [Array](Array-v2.4)
 - [Pair](Pair-v2.4)
