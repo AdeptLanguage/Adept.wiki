@@ -11,5 +11,5 @@ func doThings() void {
 }
 ```
 
-### Does void* exist?
-`*void` is not a valid type in Adept. Instead, use `ptr`.
+### `*void`
+`*void` is an alias for [`ptr`](ptr-v2.4).
