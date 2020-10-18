@@ -55,7 +55,7 @@ food String = "Spaghetti"
 |---------|---------|
 | Null-Terminated       | NOT Null-Terminated       |
 | Must be manually `free()`d or `delete`d | Automatically freed |
-| No Standard Library Dependencies | Requires '2.4/String' |
+| No Standard Library Dependencies | Requires `2.4/String.adept` |
 | Can only be string view for end of string | Can always be string view |
 | Length is calculated | Length is stored |
 
