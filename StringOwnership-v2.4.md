@@ -19,7 +19,7 @@ enum StringOwnership (REFERENCE, OWN, GIVEN, DONATED)
 | `StringOwnership::DONATED` | Donated String | `DONATED` | `OWN` |
 
 ### Purpose
-`StringOwnership` is used to represent the different states that a `String` value can be in.
+`StringOwnership` is used to represent the different states that a [`String`](String-v2.4) value can be in.
 
 ### Ownership Manipulation
 When `String` values are passed to functions/methods, they are converted to kind `StringOwnership::REFERENCE` if they are `StringOwnership::OWN`, so that the callee doesn't take responsibility for freeing them. If they are `StringOwnership::GIVEN`, then they are converted to kind `StringOwnership::OWN`, so that the callee now has responsibility of freeing them. When `String` values are `donate()`d, they will be converted to kind `StringOwnership::DONATED`, to indicate that the string has donated ownership and therefore doesn't retain information about the given value.
