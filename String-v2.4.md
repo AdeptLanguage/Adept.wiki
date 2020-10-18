@@ -19,7 +19,7 @@ struct String (array *ubyte, length usize, capacity usize, ownership StringOwner
 | `array` | `*ubyte` | Pointer to raw array of characters, not null-terminated |
 | `length` | `usize` | Length of `array` in characters |
 | `capacity` | `usize` | Capacity of `array` in characters |
-| `ownership` | `Ownership` | Whether this string is responsible for freeing `array` |
+| `ownership` | [`StringOwnership`](StringOwnership-v2.4) | Whether this string is responsible for freeing `array` |
 
 #### Value Management Definitions
 - `func __defer__(this *String) void`
