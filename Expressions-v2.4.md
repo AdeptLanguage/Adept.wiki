@@ -2,7 +2,7 @@
 
 - [Literals](Literals-v2.4)
 - [Operators](Operators-v2.4)
-- Calls
+- [Calls](Calls-v2.4)
 - Variables and Accesses
 - Address-of and Dereference
 - Casts
