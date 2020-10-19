@@ -22,6 +22,6 @@
 - [`InitializerList` literal](InitializerList-literal-v2.4)
 
 ### Raw Data
-- Static Struct Literal
-- Static Array Literal
+- [Static Struct Literal](Static-Struct-Literal-v2.4)
+- [Static Array Literal](Static-Array-Literal-v2.4)
 
