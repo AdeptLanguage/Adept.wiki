@@ -1,5 +1,5 @@
 # Static Array Literal
-Static Array Literals are declared with that `static` keyword followed by the element type of the static array data. Their primary usage is static initialization.
+Static Array Literals can be used to declare static constant global array values. They are declared with the `static` keyword followed by the element type of the static array data. Their primary usage is static initialization.
 
 ```
 static int {0, 1, 2, 3, 4}
