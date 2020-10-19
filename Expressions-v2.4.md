@@ -1,7 +1,7 @@
 # Expressions
 
 - [Literals](Literals-v2.4)
-- Operators
+- [Operators](Operators-v2.4)
 - Calls
 - Variables and Accesses
 - Address-of and Dereference
