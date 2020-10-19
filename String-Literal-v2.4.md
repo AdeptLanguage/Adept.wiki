@@ -17,3 +17,4 @@ In order to create `String` literals, the types `String` and `StringOwnership` m
 String literals are references to constant global memory, and therefore have the `StringOwnership::REFERENCE` ownership.
 
 They should **NEVER** be modified without first making a copy via `make()` or `clone()`.
+
