@@ -3,10 +3,12 @@
 - [`-`](Subtract-Operator-v2.4)
 - [`*`](Star-Operator-v2.4)
 - [`/`](Divide-Operator-v2.4)
+- `%`
 - `+=`
 - `-=`
 - `*=`
 - `/=`
+- `%=`
 - `&`
 - `|`
 - `^`
