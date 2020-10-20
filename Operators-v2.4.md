@@ -1,8 +1,8 @@
 # Operators
 - [`+`](Add-Operator-v2.4)
-- `-`
+- [`-`](Subtract-Operator-v2.4)
 - `*`
-- `/`
+- [`/`](Divide-Operator-v2.4)
 - `+=`
 - `-=`
 - `*=`
