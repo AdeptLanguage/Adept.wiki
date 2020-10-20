@@ -1,5 +1,5 @@
 # Operators
-- `+`
+- [`+`](Add-Operator-v2.4)
 - `-`
 - `*`
 - `/`
