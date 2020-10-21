@@ -14,8 +14,8 @@
 - [`^`](Bitwise-Xor-Operator-v2.4)
 - [`||`](Uber-Or-Operator-v2.4)
 - [`&&`](Uber-And-Operator-v2.4)
-- `or`
-- `and`
+- [`or`](Or-Operator-v2.4)
+- [`and`](And-Operator-v2.4)
 - `!`
 - `<<`
 - `>>`
