@@ -1,0 +1,15 @@
+# & Operator (Address-of)
+The `&` operator is used for obtaining the address of a location in memory.
+
+#### Example 1
+```
+&my_variable
+```
+
+#### Example 2
+```
+&my_array[4]
+```
+
+### Other Uses
+The `&` operator has other uses, mainly being the [bitwise-and operator](Bitwise-And-Operator-v2.4) and the function-address operator.
