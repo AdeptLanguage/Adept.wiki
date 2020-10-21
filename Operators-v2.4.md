@@ -3,7 +3,7 @@
 - [`-`](Subtract-Operator-v2.4)
 - [`*`](Star-Operator-v2.4)
 - [`/`](Divide-Operator-v2.4)
-- [`%`](Modulus-Operator-v2.4)
+- [`%`](Modulo-Operator-v2.4)
 - `+=`
 - `-=`
 - `*=`
