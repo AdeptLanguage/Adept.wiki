@@ -16,7 +16,7 @@
 - [`&&`](Uber-And-Operator-v2.4)
 - [`or`](Or-Operator-v2.4)
 - [`and`](And-Operator-v2.4)
-- `!`
+- [`!`](Not-Operator-v2.4)
 - `<<`
 - `>>`
 - `<<<`
