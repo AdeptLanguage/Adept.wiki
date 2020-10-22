@@ -11,7 +11,11 @@
 ```
 
 ### Requirements
-In order to create `String` literals, the types `String` and `StringOwnership` must defined. These types are defined in `2.4/String.adept` and should be used in a majority of cases instead of custom `String` and `StringOwnership` types. Both requirements are satisfied if `2.4/basics.adept` is imported.
+In order to create [`String`](String-v2.4) literals, the types [`String`](String-v2.4) and [`StringOwnership`](StringOwnership-v2.4) must defined.
+
+In order to satisfy these requirements, you can do one of the following:
+- Import `2.4/String.adept` or `2.4/basics.adept`
+- Declare your own version of the `String` type  **(deprecated)**
 
 ### Ownership
 String literals are references to constant global memory, and therefore have the `StringOwnership::REFERENCE` ownership.
