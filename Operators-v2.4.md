@@ -17,10 +17,10 @@
 - [`or`](Or-Operator-v2.4)
 - [`and`](And-Operator-v2.4)
 - [`!`](Not-Operator-v2.4)
-- `==`
-- `!=`
-- `<`
-- `>`
+- [`==`](Equals-Operator-v2.4)
+- [`!=`](Not-Equals-Operator-v2.4)
+- [`<`](Less-Than-Operator-v2.4)
+- [`>`](Greater-Than-Operator-v2.4)
 - `<=`
 - `>=`
 - `<<`
