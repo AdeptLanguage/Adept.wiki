@@ -27,7 +27,7 @@
 - [`>>`](Right-Shift-Operator-v2.4)
 - [`<<<`](Logical-Left-Shift-Operator-v2.4)
 - [`>>>`](Logical-Right-Shift-Operator-v2.4)
-- `~`
+- [`~`](Bitwise-Complement-Operator-v2.4)
 - `at`
 - `++`
 - `--`
