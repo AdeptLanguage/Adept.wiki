@@ -23,8 +23,8 @@
 - [`>`](Greater-Than-Operator-v2.4)
 - [`<=`](Less-Than-Or-Equal-Operator-v2.4)
 - [`>=`](Greater-Than-Or-Equal-Operator-v2.4)
-- `<<`
-- `>>`
+- [`<<`](Left-Shift-Operator-v2.4)
+- [`>>`](Right-Shift-Operator-v2.4)
 - `<<<`
 - `>>>`
 - `~`
