@@ -66,4 +66,5 @@
 - Improved `--version` human friendliness
 - Added `--ignore-*` compiler flags and `pragma ignore_` pragma directives
 - Improved compilation performance
+- Improved error and warning message format
 - Fix some bugs
