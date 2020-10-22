@@ -21,8 +21,8 @@
 - [`!=`](Not-Equals-Operator-v2.4)
 - [`<`](Less-Than-Operator-v2.4)
 - [`>`](Greater-Than-Operator-v2.4)
-- `<=`
-- `>=`
+- [`<=`](Less-Than-Or-Equal-Operator-v2.4)
+- [`>=`](Greater-Than-Or-Equal-Operator-v2.4)
 - `<<`
 - `>>`
 - `<<<`
