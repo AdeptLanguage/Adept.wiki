@@ -29,8 +29,8 @@
 - [`>>>`](Logical-Right-Shift-Operator-v2.4)
 - [`~`](Bitwise-Complement-Operator-v2.4)
 - [`at`](At-Operator-v2.4)
-- `++`
-- `--`
+- [`++`](Increment-Operator-v2.4)
+- [`--`](Decrement-Operator-v2.4)
 - `!!`
 - `<<=`
 - `>>=`
