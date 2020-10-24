@@ -5,7 +5,7 @@ $~T
 $~IndexType
 ```
 
-They will match to the first compatible type, but they also allow for some conversion between primitive types. Conversions of primitive types is allowed between two values which are both integers values, or both floating-point values.
+They will match to the first compatible type, but they also allow for some conversion between primitive types. Conversion of primitive types is allowed if both are integers or floats.
 
 ```
 func sum(a, b $~T) $T {
