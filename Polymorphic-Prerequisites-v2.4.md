@@ -1,5 +1,5 @@
 # Polymorphic Prerequisites
-In some cases, it's desirable for polymorphs to only match against certain categories of types. This is the purpose of polymorphic prerequisites. Polymorphs can be given a prerequisite by appending `~` and the name of a prerequisite to a polymorph:
+In some cases, it's desirable for polymorphs to only match against certain categories of types. This is the purpose of polymorphic prerequisites. Polymorphs can be given a prerequisite by appending `~` and the name of a prerequisite to the polymorph:
 ```
 $T~__primitive__
 ```
