@@ -8,7 +8,7 @@ If arguments are not specified, then the first function defined with the given n
 func &sum
 ```
 
-#### Arguments-based match
+#### Argument-based match
 If arguments are specified, then the specific function with "matching" argument types will be given.
 
 ```
