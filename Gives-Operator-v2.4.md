@@ -1,2 +1,2 @@
 # ~> Operator
-The `~>` operator can be used after a [call](Calls-v2.4) to specify the return type. This is used when multiple functions have the same name and take the same arguments, but have different return types.
+The `~>` operator can be used after a [call](Calls-v2.4) to specify the return type. This is used when multiple functions have the same name and arguments, but have different return types.
