@@ -35,5 +35,5 @@ Tentative method calls will collapse to [`void`](void-v2.4) if the compiler cann
 ### Specifying Return Type
 The [`~>`](Gives-Operator-v2.4) operator can be used to target a specific version of a method that returns a certain type.
 ```
-subject_value.doSomething() ~> int
+subject_value.getValue() ~> int
 ```
