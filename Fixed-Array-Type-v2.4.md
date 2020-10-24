@@ -34,3 +34,18 @@ In some situations, obtaining the pointer to a fixed array is desired. In order 
 - `my_fixed_array at 0`
 - `&my_fixed_array as *ElementType`
 - `cast *ElementType &my_fixed_array`
+
+### Obtaining the Length
+Rather than hard-coding the length of a fixed array, you can do this:
+```
+my_array_length usize = sizeof(my_array) / sizeof ElementType
+```
+
+### Polymorphic Fixed Array Lengths
+In order to allow for fixed arrays of any size as function/method arguments, the polycount type modifier can be used:
+```
+func reverseFixedArray(array $#N $T) $#N $T {
+   // ...
+}
+```
+For more information on polymorphic fixed arrays, see [polycount type modifiers](Polycount-Fixed-Array-Type-v2.4)
