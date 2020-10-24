@@ -15,4 +15,4 @@ Example 3
 ```
 
 ### Type Determination
-The type of the integer literal is determined by the context around the literal. If the value is used alongside a value of a known integer type, then the integer literal will become that type, otherwise it will collapse to be of type `long` by default.
+The type of the integer literal is determined by the context around the literal. If the value is used alongside a value of a known integer type, then the integer literal will become that type, otherwise it will collapse to be of type [`long`](long-v2.4) by default.
