@@ -48,7 +48,7 @@
 - [`$#N` - `$#N Type` - Polycount Fixed Arrays](Polycount-Fixed-Array-Type-v2.4)
 
 ### Type Elements
-- `$T` - Polymorph
-- `$~T` - Loose Polymorph
-- `$T~__primitive__` - Polymorph with Prerequisite
-- `func(ArgType1, ArgType2, ArgTypeN) ReturnType` - Function Pointer Type
+- [`$T` - Polymorph](Polymorph-v2.4)
+- [`$~T` - Loose Polymorph](Loose-Polymorph-v2.4)
+- [`$T~__primitive__` - Polymorph with Prerequisite](Polymorphic-Prerequisites
+- [`func(ArgType1, ArgType2, ArgTypeN) ReturnType` - Function Pointer Type](Function-Pointer-Type-v2.4)
