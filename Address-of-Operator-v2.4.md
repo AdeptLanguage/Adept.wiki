@@ -12,4 +12,4 @@ The `&` operator is used for obtaining the address of a location in memory.
 ```
 
 ### Other Uses
-The `&` operator also has other uses, mainly being the [bitwise-and operator](Bitwise-And-Operator-v2.4) and the function-address operator.
+The `&` operator also has other uses, mainly being the [bitwise-and operator](Bitwise-And-Operator-v2.4) and the [function-address operator](Function-Address-v2.4).
