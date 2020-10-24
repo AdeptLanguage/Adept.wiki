@@ -22,7 +22,7 @@ implicit func __as__(from FromType) ToType {
 This will allow for values of type `FromType` to be automatically converted to the type `ToType`.
 
 ### Manual Function Invocation
-User-defined conversions can be manually invoked using the `~>` operator to specify the return type:
+User-defined conversions can be manually invoked using the [`~>`](Gives-Operator-v2.4) operator to specify the return type:
 ```
 __as__(from) ~> ToType
 ```
