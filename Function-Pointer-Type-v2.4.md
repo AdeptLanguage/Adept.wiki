@@ -14,3 +14,11 @@ Adept-style variadic arguments are not supported in function pointers yet. If yo
 ### Supported Prefix Modifiers
 Supported prefix modifiers include:
 - `stdcall` - `stdcall func() void`
+
+### Usage
+Functions pointer values can be called like normal functions:
+```
+my_function_pointer func() void = func &sayHelloWorld
+my_function_pointer()
+```
+See [Function Pointer Calls](Function-Pointer-Call-v2.4) for more information
