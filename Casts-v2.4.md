@@ -1,5 +1,5 @@
 # Casts
-There are two different syntaxes for casts:
+There are two types of casts:
 ```
 value as Type
 ```
