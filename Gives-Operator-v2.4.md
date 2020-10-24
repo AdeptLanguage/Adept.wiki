@@ -16,3 +16,10 @@ func main {
     printf("%S\n%s\n", getMessage() ~> String, getMessage() ~> *ubyte)
 }
 ```
+
+### Common Usage
+The most common usage of the `~>` operator, is when manually invoking the special function `__as__`.
+```
+__as__(from) ~> ToType
+```
+See [user-defined casts](User-Defined-Casts-v2.4) for more information
