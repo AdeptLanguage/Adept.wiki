@@ -35,3 +35,12 @@ $T~__unsigned__
 $T~__struct__
 ```
 See [polymorphic prerequisites](Polymorphic-Prerequisites-v2.4) for more information
+
+## Body Usage
+Polymorphs can be used inside of function/method bodies like normal types:
+```
+func sumPlusSizeof(a $T, b $T) $T {
+    total $T = a + b
+    return total
+}
+```
