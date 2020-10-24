@@ -11,58 +11,58 @@ There are a handful of special prerequisites that the compiler defines, each mad
 $T~__primitive__
 ```
 The `__primitive__` prerequisite can be used so that `$T` only matches against primitive types. The types that match are:
-- `bool`
-- `byte`
-- `double`
-- `float`
-- `int`
-- `long`
-- `ptr`
-- `short`
-- `successful`
-- `ubyte`
-- `uint`
-- `ulong`
-- `ushort`
-- `usize`
-- `void`
+- [`bool`](bool-v2.4)
+- [`byte`](byte-v2.4)
+- [`double`](double-v2.4)
+- [`float`](float-v2.4)
+- [`int`](int-v2.4)
+- [`long`](long-v2.4)
+- [`ptr`](ptr-v2.4)
+- [`short`](short-v2.4)
+- [`successful`](successful-v2.4)
+- [`ubyte`](ubyte-v2.4)
+- [`uint`](uint-v2.4)
+- [`ulong`](ulong-v2.4)
+- [`ushort`](ushort-v2.4)
+- [`usize`](usize-v2.4)
+- [`void`](void-v2.4)
 
 ```
 $T~__number__
 ```
 The `__number__` prerequisite can be used so that `$T` only matches against number-like types. The types that match are:
-- `bool`
-- `byte`
-- `double`
-- `float`
-- `int`
-- `long`
-- `short`
-- `successful`
-- `ubyte`
-- `uint`
-- `ulong`
-- `ushort`
-- `usize`
+- [`bool`](bool-v2.4)
+- [`byte`](byte-v2.4)
+- [`double`](double-v2.4)
+- [`float`](float-v2.4)
+- [`int`](int-v2.4)
+- [`long`](long-v2.4)
+- [`short`](short-v2.4)
+- [`successful`](successful-v2.4)
+- [`ubyte`](ubyte-v2.4)
+- [`uint`](uint-v2.4)
+- [`ulong`](ulong-v2.4)
+- [`ushort`](ushort-v2.4)
+- [`usize`](usize-v2.4)
 
 ```
 $T~__signed__
 ```
 The `__signed__` prerequisite can be used so that `$T` only matches against signed integer types. The types that match are:
-- `byte`
-- `short`
-- `int`
-- `long`
+- [`byte`](byte-v2.4)
+- [`short`](short-v2.4)
+- [`int`](int-v2.4)
+- [`long`](long-v2.4)
 
 ```
 $T~__unsigned__
 ```
 The `__unsigned__` prerequisite can be used so that `$T` only matches against unsigned integer types. The types that match are:
-- `ubyte`
-- `ushort`
-- `uint`
-- `ulong`
-- `usize`
+- [`ubyte`](ubyte-v2.4)
+- [`ushort`](ushort-v2.4)
+- [`uint`](uint-v2.4)
+- [`ulong`](ulong-v2.4)
+- [`usize`](usize-v2.4)
 
 ```
 $T~__struct__
