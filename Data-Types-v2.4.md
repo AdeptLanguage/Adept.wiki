@@ -43,9 +43,9 @@
 - [AnyFixedArrayType](AnyFixedArrayType-v2.4)
 
 ### Type Modifiers
-- `*` - `*Type` - Pointers
-- `16` - `16 Type` - Fixed Arrays
-- `$#N` - `$#N Type` - Polycount Fixed Arrays
+- [`*` - `*Type` - Pointers](Pointer-Type-v2.4)
+- [`16` - `16 Type` - Fixed Arrays](Fixed-Array-Type-v2.4)
+- [`$#N` - `$#N Type` - Polycount Fixed Arrays](Polycount-Fixed-Array-Type-v2.4)
 
 ### Type Elements
 - `$T` - Polymorph
