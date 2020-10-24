@@ -1,5 +1,5 @@
 # Loose Polymorph
-Loose polymorphs are a type of [polymorph](Polymorph-v2.4) that is prefixed with `$~`.
+Loose polymorphs are a type of [polymorph](Polymorph-v2.4) that are prefixed with `$~`.
 ```
 $~T
 $~IndexType
