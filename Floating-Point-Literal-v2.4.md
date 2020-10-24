@@ -15,4 +15,4 @@ Example 3
 ```
 
 ### Type Determination
-The type of the floating point literal is determined by the context around the literal. If the value is used alongside a value of a known floating point type, then the floating point literal will become that type, otherwise it will collapse to be of type `double` by default.
+The type of the floating point literal is determined by the context around the literal. If the value is used alongside a value of a known floating point type, then the floating point literal will become that type, otherwise it will collapse to be of type [`double`](double-v2.4) by default.
