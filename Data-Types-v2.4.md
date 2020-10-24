@@ -41,3 +41,14 @@
 - [AnyUnionType](AnyUnionType-v2.4)
 - [AnyFuncPtrType](AnyFuncPtrType-v2.4)
 - [AnyFixedArrayType](AnyFixedArrayType-v2.4)
+
+### Type Modifiers
+- `*` - `*Type` - Pointers
+- `16` - `16 Type` - Fixed Arrays
+- `$#N` - `$#N Type` - Polycount Fixed Arrays
+
+### Type Elements
+- `$T` - Polymorph
+- `$~T` - Loose Polymorph
+- `$T~__primitive__` - Polymorph with Prerequisite
+- `func(ArgType1, ArgType2, ArgTypeN) ReturnType` - Function Pointer Type
