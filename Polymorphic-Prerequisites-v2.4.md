@@ -74,4 +74,4 @@ Old struct prerequisites are defined like normal prerequisites, except using the
 ```
 $V~Vector2f
 ```
-Struct prerequisites match against other struct types that contain all the fields named in the specified struct type.
+Struct prerequisites match against other struct types that contain all the fields named in the specified struct type. Whether or not the fields are of the same type is not checked.
