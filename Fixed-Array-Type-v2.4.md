@@ -23,3 +23,14 @@ my_values: [16] int
 
 ### Accessing Elements
 Elements can be accessed using the [`[]` operator](Element-Access-v2.4)
+
+```
+matrix[0] = 1.0f
+```
+
+### Conversion to Pointer
+In some situations, obtaining the pointer to a fixed array is desired. In order to do this, you can do one of the following:
+- `&my_fixed_array[0]`
+- `my_fixed_array at 0`
+- `&my_fixed_array as *ElementType`
+- `cast *ElementType &my_fixed_array`
