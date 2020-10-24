@@ -29,3 +29,10 @@ Function calls can be made tentative by adding a `?` after the name of the funct
 doSomething?()
 ```
 Tentative function calls will collapse to [`void`](void-v2.4) if the compiler cannot compile them.
+
+### Specifying Return Type
+The [`~>`](Gives-Operator-v2.4) operator can be used to target a specific version of a function that returns a certain type.
+```
+doSomething() ~> int
+```
+See [`~>` operator](Gives-Operator-v2.4) for more information
