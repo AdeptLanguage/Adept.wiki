@@ -70,3 +70,8 @@ $T~__struct__
 The `__struct__` prerequisite is deprecated and subject to change. It can be used so that `$T` only matches against non-primitive types.
 
 ### Old Struct Prerequisites (Deprecated)
+Old struct prerequisites are defined like normal prerequisites, except using the name of a struct type.
+```
+$V~Vector2f
+```
+Struct prerequisites match against other struct types that contain all the fields named in the specified struct type.
