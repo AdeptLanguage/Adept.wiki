@@ -33,5 +33,5 @@ Tentative function calls will collapse to [`void`](void-v2.4) if the compiler ca
 ### Specifying Return Type
 The [`~>`](Gives-Operator-v2.4) operator can be used to target a specific version of a function that returns a certain type.
 ```
-doSomething() ~> int
+getZeroLike() ~> int
 ```
