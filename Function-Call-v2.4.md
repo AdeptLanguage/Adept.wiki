@@ -21,3 +21,11 @@ The resulting value is the value returned by the function. If the function retur
 
 ### Neglected Return Values
 If the callee returns a value that is ignored and the ignored value has a `__defer__`, then the corresponding `__defer__` will implicitly be called on the neglected value.
+
+
+### Tentative Function Calls
+Function calls can be made tentative by adding a `?` after the name of the function.
+```
+doSomething?()
+```
+Tentative method calls will collapse to [`void`](void-v2.4) if the compiler cannot compile them.
