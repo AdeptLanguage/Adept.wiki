@@ -32,8 +32,8 @@
 - [`++`](Increment-Operator-v2.4)
 - [`--`](Decrement-Operator-v2.4)
 - [`!!`](Toggle-Operator-v2.4)
-- `<<=`
-- `>>=`
+- [`<<=`](Left-Shift-Assign-Operator-v2.4)
+- [`>>=`](Right-Shift-Assign-Operator-v2.4)
 - `|=`
 - `&=`
 - `^=`
