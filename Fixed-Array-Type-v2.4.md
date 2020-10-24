@@ -20,3 +20,6 @@ For the remaining cases, the "`:` before type" syntax must be used for it to be 
 ```
 my_values: [16] int
 ```
+
+### Accessing Elements
+Elements can be accessed using the [`[]` operator](Element-Access-v2.4)
