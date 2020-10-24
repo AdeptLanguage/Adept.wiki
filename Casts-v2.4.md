@@ -52,4 +52,4 @@ func main {
     printf("%hf\n", cast float vector)
 }
 ```
-See [user-defined casts](User-Defined-Casts) for more information
+See [user-defined casts](User-Defined-Casts-v2.4) for more information
