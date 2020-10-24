@@ -28,4 +28,4 @@ Function calls can be made tentative by adding a `?` after the name of the funct
 ```
 doSomething?()
 ```
-Tentative method calls will collapse to [`void`](void-v2.4) if the compiler cannot compile them.
+Tentative function calls will collapse to [`void`](void-v2.4) if the compiler cannot compile them.
