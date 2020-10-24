@@ -35,4 +35,3 @@ The [`~>`](Gives-Operator-v2.4) operator can be used to target a specific versio
 ```
 doSomething() ~> int
 ```
-See [`~>` operator](Gives-Operator-v2.4) for more information
