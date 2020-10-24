@@ -45,6 +45,14 @@ adept main.adept -o result
 adept main.adept -o result.exe
 ```
 
+## -c
+
+Compiles to object file.
+
+```bash
+adept -c main.adept
+```
+
 ## -e
 
 Executes the resulting executable after compilation has finished.
