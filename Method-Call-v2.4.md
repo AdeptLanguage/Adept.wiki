@@ -31,3 +31,9 @@ Method calls can be made tentative by adding a `?` after the `.` in the method c
 subject_value.?doSomething()
 ```
 Tentative method calls will collapse to [`void`](void-v2.4) if the compiler cannot compile them.
+
+### Specifying Return Type
+The [`~>`](Gives-Operator-v2.4) operator can be used to target a specific version of a method that returns a certain type.
+```
+subject_value.doSomething() ~> int
+```
