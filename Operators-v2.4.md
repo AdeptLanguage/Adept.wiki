@@ -34,6 +34,8 @@
 - [`!!`](Toggle-Operator-v2.4)
 - [`<<=`](Left-Shift-Assign-Operator-v2.4)
 - [`>>=`](Right-Shift-Assign-Operator-v2.4)
+- [`<<<=`](Logical-Left-Shift-Assign-Operator-v2.4)
+- [`>>>=`](Logical-Right-Shift-Assign-Operator-v2.4)
 - `|=`
 - `&=`
 - `^=`
