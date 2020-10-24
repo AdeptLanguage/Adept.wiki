@@ -6,6 +6,7 @@ func __as__(from FromType) ToType {
 }
 ```
 
+### Implicit Conversions
 By default, user-defined casts only occur when `as` or `cast` is used on a value of the "from" type:
 ```
 from as ToType
@@ -21,7 +22,7 @@ implicit func __as__(from FromType) ToType {
 This will allow for values of type `FromType` to be automatically converted to the type `ToType`.
 
 ### Manual Function Invocation
-The `__as__` functions can also be called directly if so desired:
+User-defined conversions can be manually invoked using the `~>` operator to specify the return type:
 ```
 __as__(from) ~> ToType
 ```
