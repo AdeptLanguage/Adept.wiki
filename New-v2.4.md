@@ -1,4 +1,4 @@
 # New
-One way to dynamically allocate memory, is using `new` (as opposed to `malloc()`).
+One way to dynamically allocate memory, is using `new` (the other being `malloc()`).
 
 ## `new` vs `malloc()`
