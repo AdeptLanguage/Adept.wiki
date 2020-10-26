@@ -5,4 +5,4 @@ Color::RED
 FileMode::WRITE_BINARY
 ShapeKind::TRIANGLE
 ```
-See [enums](Enums-v2.4) for more information
+See [enums](Enum-v2.4) for more information
