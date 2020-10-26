@@ -9,7 +9,7 @@
 - [New and Delete](New-and-Delete-v2.4)
 - [Sizeof](Sizeof-v2.4)
 - [Enum Value](Enum-Value-v2.4)
-- [Typeinfo](Typeinfo-v2.4)
+- [Typeinfo](Typeinfo-Expression-v2.4)
 - Conditional
 - Inline Declaration
 - Polycount Literal
