@@ -17,9 +17,9 @@ union IntOrFloatData (int_value int, float_value float)
 func main {
     my_value IntOrFloat = 10.0f
     my_value.print()
-	
-	my_other_value IntOrFloat = 10
-	my_other_value.print()
+    
+    my_other_value IntOrFloat = 10
+    my_other_value.print()
 }
 
 func print(this *IntOrFloat) {
