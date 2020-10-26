@@ -1,2 +1,2 @@
 # Malloc
-One way to dynamically allocate memory, is using `malloc()` (the other way being `new`).
+One way to dynamically allocate memory, is using `malloc()` (as opposed to `new`).
