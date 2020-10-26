@@ -6,10 +6,10 @@
 - [Variables and Accesses](Variables-and-Accesses-v2.4)
 - [Address-of and Dereference](Address-of-and-Dereference-v2.4)
 - [Casts](Casts-v2.4)
-- New and delete
-- Sizeof and Offsetof
-- Enum Literal
-- Typeinfo
+- [New and Delete](New-and-Delete-v2.4)
+- [Sizeof](Sizeof-v2.4)
+- [Enum Value](Enum-Value-v2.4)
+- [Typeinfo](Typeinfo-v2.4)
 - Conditional
 - Inline Declaration
 - Polycount Literal
