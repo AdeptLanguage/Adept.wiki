@@ -24,7 +24,14 @@ func getFavoriteColor(r, g, b *float) {
 }
 ```
 
+### Result Type
+The resulting value will be a pointer to the newly declared variable.
+
+For example, `def x int` will result in a `*int` with the same value as the value of `&x`.
+
 ### `def` vs `undef`
 There are two types of spontaneous variable declarations:
 - `def my_variable Type`
 - `undef my_variable Type`
+
+The difference between them, is that variables declared with `def` will be zero-initialized, where as variables declared with `undef` will be left uninitialized.
