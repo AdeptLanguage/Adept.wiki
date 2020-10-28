@@ -7,6 +7,8 @@ define distance = sqrtf(x * x + y * y)
 ### Re-evaluation
 Since expression definitions just assign a name to an expression, they are re-evaluated each time they are used.
 ```
+import basics
+
 func main {
     x int = 0
     define next_x = ++x
