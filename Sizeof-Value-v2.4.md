@@ -5,7 +5,7 @@ sizeof(my_value)
 ```
 
 ### Result Value
-The resulting value will be a [`usize`](usize-v2.4) that is the size of the type in bytes.
+The resulting value will be a [`usize`](usize-v2.4) that is the size of the type of the value in bytes.
 
 ### Usage Example
 ```
