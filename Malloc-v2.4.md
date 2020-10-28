@@ -23,4 +23,5 @@ The difference between `new` and `malloc()`, is that `new` will zero-initialize 
 
 ## Other ways of Dynamically Allocating
 You can optionally use `new`/`delete` instead of `malloc()`/`free()`
+
 See [here](New-and-Delete-v2.4) for more information
