@@ -1,5 +1,5 @@
 # New
-One way to dynamically allocate memory, is using `new`.
+One way to dynamically allocate memory, is using `new` followed by the name of a type.
 
 ### `new`
 ```
@@ -14,9 +14,15 @@ new undef Person
 ```
 
 ## `new` vs `malloc()`
+The difference between `new` and `malloc()`, is that `new` will zero-initialize the allocated memory by default.
+
+## New Heap-Allocated C-String (deprecated)
+To easily create a heap-allocated C-String, you can use `new` followed by a C-String literal.
+```
+new 'Hello World'
+```
+The resulting value will be a `*ubyte` which points to the newly allocated and initialized C-String.
 
 ## Other ways of Dynamically Allocating
 You can optionally use `malloc()`/`free()` instead of `new`/`delete`
-
-
 See [here](New-and-Delete-v2.4) for more information
