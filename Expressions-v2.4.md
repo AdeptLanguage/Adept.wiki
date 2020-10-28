@@ -12,6 +12,6 @@
 - [Typeinfo](Typeinfo-Expression-v2.4)
 - [Ternary Conditional](Ternary-Operator-v2.4)
 - [Spontaneous Variable Declarations](Spontaneous-Variable-Declarations-v2.4)
-- Polycount Literal
+- [Polycount Literal](Polycount-Fixed-Array-Type-v2.4)
 - va_arg
 
