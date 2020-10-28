@@ -10,7 +10,7 @@
 - [Sizeof](Sizeof-v2.4)
 - [Enum Value](Enum-Value-v2.4)
 - [Typeinfo](Typeinfo-Expression-v2.4)
-- Conditional
+- (Conditionals](Conditionals-v2.4)
 - Inline Declaration
 - Polycount Literal
 - va_arg
