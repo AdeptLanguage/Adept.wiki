@@ -1,0 +1,33 @@
+# Variable Declaration Statement
+Variables are usually declared using the variable declaration statement.
+
+In order to declare one, you specify a name for the variable followed by it's type
+```
+my_variable Type
+```
+
+### Initial Value
+The newly declared variable can immediately be assigned a value by using `=` followed by a value
+```
+total_wins int = 21
+```
+
+### Const variables
+Variables can be made strictly-immutable by prefixing their declaration with `const`
+```
+const pi double = 3.14159265
+```
+Variables declared as `const`, cannot have their address taken or be assigned new values
+
+### Multiple variables
+Multiple variables can be declared at one, by separating the variable names with commas
+```
+x, y, z float = 0.0f
+```
+Although multiple variables can be declared on the same line, they all must share an initial value
+
+### Disabling Zero-Initialization
+By default, variables are zero-initialized. If this behavior is undesired, you can set the initial value to `undef` in order to leave the memory uninitialized
+```
+not_used_yet double = undef
+```
