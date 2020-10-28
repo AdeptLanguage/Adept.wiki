@@ -42,6 +42,9 @@
 - [AnyFuncPtrType](AnyFuncPtrType-v2.4)
 - [AnyFixedArrayType](AnyFixedArrayType-v2.4)
 
+### Other Intrinsic Types
+- [va_list](va_list-v2.4)
+
 ### Type Modifiers
 - [`*` - `*Type` - Pointers](Pointer-Type-v2.4)
 - [`16` - `16 Type` - Fixed Arrays](Fixed-Array-Type-v2.4)
