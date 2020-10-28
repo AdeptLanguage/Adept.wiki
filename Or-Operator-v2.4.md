@@ -15,3 +15,6 @@ is the same as
 ```
 a or (b and c)
 ```
+
+### Short Circuiting
+If the first value is [`true`](bool-literal-v2.4), then the second value will not be evaluated.
