@@ -35,3 +35,5 @@ There are two types of spontaneous variable declarations:
 - `undef my_variable Type`
 
 The difference between them, is that variables declared with `def` will be zero-initialized, where as variables declared with `undef` will be left uninitialized.
+
+It's recommended to use `def` instead of `undef`, unless you're certain that `undef` is safe.
