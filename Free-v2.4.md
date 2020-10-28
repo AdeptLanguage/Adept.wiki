@@ -7,7 +7,7 @@ free(my_pointer)
 
 ## Requirements
 In order to use `free()`, you must import one or more of the following:
-- `2.4/cstdlib.adept`
+- `2.4/cstdlib.adept` (*recommended*)
 - `sys/cstdlib.adept`
 
 ## `delete` vs `free()`
