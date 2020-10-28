@@ -39,5 +39,6 @@
 - [`|=`](Bitwise-Or-Assign-Operator-v2.4)
 - [`&=`](Bitwise-And-Assign-Operator-v2.4)
 - [`^=`](Bitwise-Xor-Assign-Operator-v2.4)
+- [`?:`](Ternary-Operator-v2.4)
 - [`~>`](Gives-Operator-v2.4)
 - [`func &`](Function-Address-v2.4)
