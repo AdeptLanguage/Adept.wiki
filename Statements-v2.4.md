@@ -1,5 +1,5 @@
 # Statements
-- Declarations
+- [Declarations](Declaration-Statements-v2.4)
 - Assignment
 - Return
 - Conditionals
