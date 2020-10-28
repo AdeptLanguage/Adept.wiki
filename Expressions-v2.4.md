@@ -11,7 +11,7 @@
 - [Enum Value](Enum-Value-v2.4)
 - [Typeinfo](Typeinfo-Expression-v2.4)
 - [Ternary Conditional](Ternary-Operator-v2.4)
-- Inline Declaration
+- [Spontaneous Variable Declarations](Spontaneous-Variable-Declarations-v2.4)
 - Polycount Literal
 - va_arg
 
