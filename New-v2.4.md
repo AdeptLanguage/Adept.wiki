@@ -13,6 +13,13 @@ By default, memory allocated with `new` with be zero-initialized. If this is und
 new undef Person
 ```
 
+### `new Type * count`
+For allocating blocks of memory of a certain type, a count can be specified by appending `*` followed by a value containing the number of elements desired.
+```
+new int * 10
+new float * (num_vertices * 3)
+```
+
 ## `new` vs `malloc()`
 The difference between `new` and `malloc()`, is that `new` will zero-initialize the allocated memory by default.
 
