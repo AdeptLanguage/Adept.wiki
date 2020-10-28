@@ -32,4 +32,5 @@ The resulting value will be a `*ubyte` which points to the newly allocated and i
 
 ## Other ways of Dynamically Allocating
 You can optionally use `malloc()`/`free()` instead of `new`/`delete`
+
 See [here](New-and-Delete-v2.4) for more information
