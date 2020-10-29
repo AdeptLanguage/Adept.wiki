@@ -3,7 +3,7 @@
 - [Assignment](Assignment-Statements-v2.4)
 - [Return](Return-Statement-v2.4)
 - [Conditionals](Conditional-Statements-v2.4)
-- Delete
+- [Delete](Delete-v2.4)
 - Break and Continue
 - Defer
 - Calls
