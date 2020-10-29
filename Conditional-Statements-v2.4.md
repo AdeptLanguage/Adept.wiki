@@ -1,7 +1,7 @@
 # Conditionals
 There are multiple conditional statements, each with their own behavior
-- `if`
-- `unless`
+- [`if`](If-Statement-v2.4)
+- [`unless`](Unless-Statement-v2.4)
 - `while`
 - `until`
 - `repeat`
