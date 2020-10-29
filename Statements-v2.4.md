@@ -1,6 +1,6 @@
 # Statements
 - [Declarations](Declaration-Statements-v2.4)
-- Assignment
+- [Assignment](Assignment-Statements-v2.4)
 - Return
 - Conditionals
 - Delete
