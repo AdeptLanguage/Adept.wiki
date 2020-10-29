@@ -1,5 +1,8 @@
 # Assignment Statements
+The most common way of assignment is via the `=` operator
 - [`=`](Assign-Operator-v2.4)
+
+However, multiple variations exist for composite operations
 - [`+=`](Add-Assign-Operator-v2.4)
 - [`-=`](Subtract-Assign-Operator-v2.4)
 - [`*=`](Multiply-Assign-Operator-v2.4)
