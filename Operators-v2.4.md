@@ -4,6 +4,7 @@
 - [`*`](Star-Operator-v2.4)
 - [`/`](Divide-Operator-v2.4)
 - [`%`](Modulo-Operator-v2.4)
+- [`=`](Assign-Operator-v2.4)
 - [`+=`](Add-Assign-Operator-v2.4)
 - [`-=`](Subtract-Assign-Operator-v2.4)
 - [`*=`](Multiply-Assign-Operator-v2.4)
