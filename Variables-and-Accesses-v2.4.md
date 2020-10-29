@@ -5,3 +5,8 @@
 - [`my_variable at 0` - Pointer Element Access](At-Operator-v2.4)
 - [`*my_variable` - Dereference](Dereference-Operator-v2.4)
 - [`&my_variable` - Address-of](Address-of-Operator-v2.4)
+
+### Special Variable Names
+- [`this`](this-v2.4)
+- [`it`](it-v2.4)
+- [`idx`](idx-v2.4)
