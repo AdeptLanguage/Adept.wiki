@@ -14,4 +14,6 @@
 - [Spontaneous Variable Declarations](Spontaneous-Variable-Declarations-v2.4)
 - [Polycount Literal](Polycount-Fixed-Array-Type-v2.4)
 - [va_arg](va_arg-v2.4)
+- [`it`](it-v2.4)
+- [`idx`](idx-v2.4)
 
