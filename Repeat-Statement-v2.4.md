@@ -86,3 +86,11 @@ func main {
 
 ### Break and Continue
 Both [`break`](Break-Statement-v2.4) and [`continue`](Continue-Statement-v2.4) apply to `repeat` statements
+
+### Loop Labels
+Loop labels can be used for `repeat` loops by specifying a name for the loop label followed by `:` before the count
+```
+repeat counting_to_ten : 10 {
+    if idx == 6, break counting_to_ten
+}
+```
