@@ -5,10 +5,13 @@ There are multiple conditional statements, each with their own behavior
 - [`while`](While-Statement-v2.4)
 - [`until`](Until-Statement-v2.4)
 - [`repeat`](Repeat-Statement-v2.4)
-- `each in`
+- [`each in`](Each-in-Statement-v2.4)
 - `for`
 - `switch`
 
 Lesser used conditionals
 - `while continue`
 - `until break`
+
+Loop labels
+- About loop labels
