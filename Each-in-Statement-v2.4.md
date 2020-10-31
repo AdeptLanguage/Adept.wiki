@@ -77,3 +77,14 @@ Value of integers[3] is 74
 
 ### Break and Continue
 Both [`break`](Break-Statement-v2.4) and [`continue`](Continue-Statement-v2.4) apply to `each-in` statements
+
+### Loop Labels
+Loop labels can be used for `each-in` loops by specifying a name for the loop label followed by `:` before the element name/type
+```
+each every_swordfish_loop : swordfish Swordfish in swordfish_list {
+    if swordfish.didJustDie() {
+        swordfish_list.remove(idx--)
+        break every_swordfish_loop
+    }
+}
+```
