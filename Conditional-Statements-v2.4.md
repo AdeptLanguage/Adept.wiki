@@ -4,7 +4,7 @@ There are multiple conditional statements, each with their own behavior
 - [`unless`](Unless-Statement-v2.4)
 - [`while`](While-Statement-v2.4)
 - [`until`](Until-Statement-v2.4)
-- `repeat`
+- [`repeat`](Repeat-Statement-v2.4)
 - `each in`
 - `for`
 - `switch`
