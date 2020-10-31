@@ -54,7 +54,7 @@ repeat x {
 ```
 This will only run once!
 ```
-If this is undesired, it can be disabled by inserting the `static` keyword after `repeat`. When `static` is used with `repeat`, then the count expression will only be evaluated once.
+If this is undesired, it can be disabled by inserting the `static` keyword after `repeat`. When `repeat static` is used, then the count expression will only be evaluated once.
 ```
 x int = 3
 repeat static x {
