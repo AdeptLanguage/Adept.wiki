@@ -58,7 +58,7 @@ If this is undesired, it can be disabled by inserting the `static` keyword after
 ```
 x int = 3
 repeat static x {
-    print("This will only run all three times!")
+    print("This will run all three times!")
     x = 0
 }
 ```
