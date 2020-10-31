@@ -43,3 +43,22 @@ func main {
 
 ### Break and Continue
 Both [`break`](Break-Statement-v2.4) and [`continue`](Continue-Statement-v2.4) apply to `while` statements
+
+### Loop Labels
+Loop labels can be used for `while` loops by specifying a name for the loop label followed by `:` before the condition
+```
+while game_running : !game.closeWasClicked() {
+    if game.isGameOver(), break game_running
+}
+```
+
+### While Continue
+A version of `while` exists called `while continue`
+```
+x int = 0
+while continue {
+    x++
+    if x < 10, continue
+}
+```
+See [`while continue`](While-Continue-Statement-v2.4) for more information
