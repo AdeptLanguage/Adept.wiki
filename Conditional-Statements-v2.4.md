@@ -6,7 +6,7 @@ There are multiple conditional statements, each with their own behavior
 - [`until`](Until-Statement-v2.4)
 - [`repeat`](Repeat-Statement-v2.4)
 - [`each in`](Each-in-Statement-v2.4)
-- `for`
+- [`for`](For-Loop-Statement-v2.4)
 - `switch`
 
 Lesser used conditionals
