@@ -46,3 +46,22 @@ func main {
 
 ### Break and Continue
 Both [`break`](Break-Statement-v2.4) and [`continue`](Continue-Statement-v2.4) apply to `until` statements
+
+### Loop Labels
+Loop labels can be used for `until` loops by specifying a name for the loop label followed by `:` before the condition
+```
+until ready : downloadedFile.isFinished() {
+    if downloadedFile.failed(), break ready
+    waitForSomeTime()
+}
+```
+
+### Until Break
+A version of `until` exists called `until break`
+```
+x int = 0
+until break {
+    if ++x == 10, break
+}
+```
+See [`until break`](Until-Break-Statement-v2.4) for more information
