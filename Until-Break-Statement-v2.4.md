@@ -32,13 +32,13 @@ Both [`break`](Break-Statement-v2.4) and [`continue`](Continue-Statement-v2.4) a
 Loop labels can be used for `until break` loops by specifying a name for the loop label after `until break`
 ```
 name String = ""
-until break has_valid_name {
+until break waiting_for_valid_name {
     name = scan("Enter your name: ")
     
     if isInvalid(name) {
         print("Please enter a valid name!")
     } else {
-        break has_valid_name
+        break waiting_for_valid_name
     }
 }
 ```
