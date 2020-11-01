@@ -1,7 +1,7 @@
 # Variable Name
 Variables names are used to refer to a variable.
 
-Valid variable names match the regular expression `/[a-zA-Z_:\\][a-zA-Z0-9_:\\]+/`.
+Valid variable names match the regular expression `/[a-zA-Z_\\:][a-zA-Z0-9_\\:]*/`.
 
 ### Examples
 #### Plain variables
