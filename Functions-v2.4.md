@@ -1,6 +1,6 @@
 # Functions
 
-- [`Function names`](Function-Names-v2.4)
+- [Function names](Function-Names-v2.4)
 - Argument names
 - Argument types
 - Argument data flow annotations
