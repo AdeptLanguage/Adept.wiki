@@ -1,5 +1,5 @@
-# va_start
-`va_start` is used to destroy a [`va_list`](va_list-v2.4)
+# va_end
+`va_end` is used to destroy a [`va_list`](va_list-v2.4)
 
 ```
 va_end my_va_list
