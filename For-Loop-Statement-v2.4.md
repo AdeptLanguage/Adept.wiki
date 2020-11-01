@@ -1,12 +1,13 @@
 # For Loop
 For loops are used for precise control over looping
+#### Common syntax
 ```
 for(i usize = 0; i < count; i++)   // ...
 for(i usize = 0; i < count; i++),  // ...
 for(i usize = 0; i < count; i++)   { /* ... */ }
 ```
 
-Other syntax options
+#### Alternative syntax options
 ```
 for i usize = 0; i < count; i++    // ...
 for i usize = 0; i < count; i++,   // ...
