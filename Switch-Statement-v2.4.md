@@ -20,7 +20,7 @@ default
 }
 ```
 
-Unlike in C and other languages, [`break`](break-v2.4) is not used to terminate cases.
+Unlike in C and other languages, [`break`](Break-Statement-v2.4) is not used to terminate cases.
 
 ### Exhaustive
 The `exhaustive` keyword can be used to ensure a switch statement covers all possible cases of an enum value
