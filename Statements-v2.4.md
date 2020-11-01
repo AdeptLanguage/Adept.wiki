@@ -4,7 +4,7 @@
 - [Return](Return-Statement-v2.4)
 - [Conditionals](Conditional-Statements-v2.4)
 - [Delete](Delete-v2.4)
-- Break and Continue
+- [Break and Continue](Break-And-Continue-v2.4)
 - [Fallthough](Fallthrough-v2.4)
 - Defer
 - Calls
