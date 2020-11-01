@@ -8,9 +8,9 @@
 - [Fallthough](Fallthrough-v2.4)
 - [Defer](Defer-Statement-v2.4)
 - [Calls](Calls-v2.4)
-- `va_start`
-- `va_end`
-- `llvm_asm`
+- [`va_start`](va_start-v2.4)
+- [`va_end`](va_end-v2.4)
+- [`llvm_asm`](llvm_asm-v2.4)
 
 ### Additional Info
 - Statement continuation operator `;`
