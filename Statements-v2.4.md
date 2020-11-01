@@ -5,6 +5,7 @@
 - [Conditionals](Conditional-Statements-v2.4)
 - [Delete](Delete-v2.4)
 - Break and Continue
+- Fallthough
 - Defer
 - Calls
 - `va_start`
