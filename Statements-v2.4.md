@@ -6,8 +6,8 @@
 - [Delete](Delete-v2.4)
 - [Break and Continue](Break-And-Continue-v2.4)
 - [Fallthough](Fallthrough-v2.4)
-- Defer
-- Calls
+- [Defer](Defer-Statement-v2.4)
+- [Calls](Calls-v2.4)
 - `va_start`
 - `va_end`
 - `llvm_asm`
