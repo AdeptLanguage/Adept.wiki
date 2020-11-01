@@ -12,4 +12,4 @@
 - [`llvm_asm`](llvm_asm-v2.4)
 
 ### Additional Info
-- Statement continuation operator `;`
+- [Statement continuation operator `;`](Statement-Continuation-Operator-v2.4)
