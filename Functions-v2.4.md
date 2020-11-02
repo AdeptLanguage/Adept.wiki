@@ -19,6 +19,7 @@
 - Other Notes
   - Multiple Possibilities
   - Special Purpose Functions
+  - Multiple consecutive arguments of the same type
 
 ## Declaration
 You can declare a function using any of the following syntax styles.
