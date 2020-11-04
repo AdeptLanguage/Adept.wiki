@@ -1,27 +1,16 @@
 # Functions
-
-- [Function names](Function-Names-v2.4)
-- [Argument names](Function-Argument-Names-v2.4)
-- Argument types
-- Argument data flow annotations
-- Plain-Old-Data arguments
-- Default arguments
-- Return type
-- Traits
-  - Foreign Functions
-  - Variable Argument Functions
-  - The Main Function
-  - Stdcall Functions
-  - Implicit Functions
-- One-line Functions
-- Function Aliases
-- Polymorphic Functions
-- Other Notes
-  - Multiple Possibilities
-  - Special Purpose Functions
-  - Multiple consecutive arguments of the same type
+Functions are blocks of code that take zero or more parameters and optionally return a value.
 
 ## Declaration
+There are multiple syntaxes for declaring functions, each varying in style preferences and specificity.
+
+All function declarations are a combination of the following:
+- `func` keyword
+- [function name](Function-Names-v2.4)
+- parameters  (*sometimes omitted*)
+- return type (*sometimes omitted*)
+- block or expression
+
 You can declare a function using any of the following syntax styles.
 #### Standard Syntax
 ```
@@ -65,3 +54,93 @@ myFunction :: func : ReturnType = return_value
 
 myFunction :: func (arg_name : ArgType, arg_name : ArgType) : ReturnType = return_value
 ```
+
+### Parameters
+Function parameters are always given as a list of [argument names](Function-Argument-Names-v2.4) and argument types all surrounded by parentheses. When there are zero parameters, the parameter list can be omitted, or an empty parameter list `()` can be used.
+
+##### Examples (Standard Syntax)
+```
+(name String)
+```
+```
+(name String, age int)
+```
+```
+(firstname, lastname String)
+```
+##### Examples (Alternative Syntax)
+```
+(name: String)
+```
+```
+(name: String, age: int)
+```
+```
+(firstname, lastname: String)
+```
+#### Compound Parameters
+If multiple parameters in a row have the same argument type, then the shared argument type doesn't have to be specified multiple times.
+
+For example
+```
+func setPosition(x float, y float, z float) void { /* ... */ }
+```
+can be abbreviated as
+```
+func setPosition(x, y, z float) void { /* ... */ }
+```
+or even
+```
+func setPosition(x, y, z float) { /* ... */ }
+```
+
+#### Default Values
+Default values can be specified for each argument, and if the argument is missing when the function is called, then it will automatically be filled in with the default value.
+```
+func sum(a double = 0.0, b double = 0.0, c double = 0.0) double {
+    return a + b + c
+}
+```
+Default values can be specified per argument or argument group, depending on syntax.
+
+For example, the following applies to all `a`, `b`, and `c`
+```
+func sumB(a, b, c double = 0.0) double {
+    return a + b + c
+}
+```
+But default values can also be specified per argument when using a shared argument type:
+```
+func sumC(a = 1.0, b = 2.0, c double = 3.0) double {
+    return a + b + c
+}
+```
+
+Default argument values are evaluated in the context of the callee, and are unique to each call.
+```
+import basics
+
+func getDefaultName String {
+    print("Getting default name...")
+    return "Isaac"
+}
+
+func welcome(name String = getDefaultName()){
+    print("Welcome " + name)
+}
+
+func main {
+    welcome()
+    welcome()
+}
+```
+```
+Getting default name...
+Welcome Isaac
+Getting default name...
+Welcome Isaac
+```
+
+### Return Type
+
+The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or `void` can be used in place.
