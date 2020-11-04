@@ -164,3 +164,30 @@ For most cases, the type of the variadic argument list received, will be the sta
 ### Return Type
 
 The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or `void` can be used in place.
+
+### Modifiers
+The `stdcall` modifier can be used to tell the compiler that a function should use the stdcall calling convention.
+```
+stdcall test(a int, b float) long {
+    /* ... */
+}
+```
+
+The `verbatim` modifier can be used to disable auto-generation of certain management procedures. Generally it's used on `__pass__` and `__defer__` management definitions.
+```
+verbatim func __defer__(this *MyStruct) {
+    // 'verbatim' tells the compiler to not automatically call '__defer__' on children of 'this'
+}
+```
+```
+verbatim func __pass__(my_struct_value POD MyStruct) MyStruct {
+    // 'verbatim' tells the compiler to not automatically call '__pass__' on children of 'my_struct_value'
+}
+```
+
+The `implicit` modifier can be used to promote the `__as__` management procedure so the compiler will preform implicit conversions used it.
+```
+implicit func __as__(my_number MyNumber) double {
+    // 'implicit' makes it so that values of type 'MyNumber' can be converted to 'double' without explicitly using 'cast' or 'as'
+}
+```
