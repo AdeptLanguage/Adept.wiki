@@ -144,6 +144,23 @@ Welcome Isaac
 #### POD Parameters
 Arguments that are marked as [`POD` (plain-old-data)](POD-v2.4), are immune to `__pass__` and `__defer__` management procedures.
 
+#### C-style Variadic Arguments
+C-style variadic arguments can be used for a function, using `...`
+```
+func myCStylePrintf(format *ubyte, ...) int { /* ... */ }
+```
+C-style variadic arguments do not support structure types, or other composite types. Unless compatibility with C is desired, it is recommended to use Adept-style variadic arguments instead.
+
+#### Adept-style Variadic Arguments
+Adept-style variadic arguments can be used for a function, using `...` followed by a variable name to hold the variadic argument array.
+```
+import VariadicArray
+
+func myPrintf(format String, ... arguments) int { /* ... */ }
+```
+
+For most cases, the type of the variadic argument list received, will be the standard library type [`VariadicArray`](VariadicArray-v2.4).
+
 ### Return Type
 
 The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or `void` can be used in place.
