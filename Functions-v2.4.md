@@ -120,7 +120,7 @@ Default argument values are evaluated in the context of the callee, and are uniq
 ```
 import basics
 
-func getDefaultName String {
+func getDefaultName() String {
     print("Getting default name...")
     return "Isaac"
 }
