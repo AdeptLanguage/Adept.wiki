@@ -141,6 +141,9 @@ Getting default name...
 Welcome Isaac
 ```
 
+#### POD Parameters
+Arguments that are marked as [`POD` (plain-old-data)](POD-v2.4), are immune to `__pass__` and `__defer__` management procedures.
+
 ### Return Type
 
 The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or `void` can be used in place.
