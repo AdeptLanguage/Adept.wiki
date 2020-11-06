@@ -191,3 +191,22 @@ implicit func __as__(my_number MyNumber) double {
     // 'implicit' makes it so that values of type 'MyNumber' can be converted to 'double' without explicitly using 'cast' or 'as'
 }
 ```
+
+### Special Procedures
+Some functions and methods have special intrinsic purposes. These are:
+- `main`
+- `__as__`
+- `__pass__`
+- `__defer__`
+- `__assign__`
+- `__equals__`
+- `__not_equals__`
+- `__less_than__`
+- `__greater_than__`
+- `__less_than_or_equal__`
+- `__greater_than_or_equal__`
+- `__add__`
+- `__subtract__`
+- `__multiply__`
+- `__divide__`
+- `__modulus__`
