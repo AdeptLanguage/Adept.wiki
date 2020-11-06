@@ -27,8 +27,10 @@ func main(argc int, argv **ubyte) {
 
 }
 ```
+If the return type of the main function is [`void`](void-v2.4) (either by explicitly using `void` or by omitting the return type), then the exit code will be zero.
 
-If both are unnecessary, then both of them can be omitted to form the most concise form
+
+If both the arguments and exit code are unnecessary, then both of them can be omitted to form the most concise form
 ```
 func main {
 
