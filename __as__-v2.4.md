@@ -4,7 +4,7 @@ The `__as__` function is used to create [user defined conversions](User-Defined-
 ### Declaration
 There are two primary ways of declaring `__as__`.
 
-When using a regular definition, the conversion will require explicit use of [`cast`](cast-v2.4) or [`as`](cast-v2.4) to take effect.
+When using a regular definition, the conversion will require explicit use of [`cast`](Casts-v2.4) or [`as`](Casts-v2.4) to take effect.
 ```
 func __as__(from FromType) ToType {
 
