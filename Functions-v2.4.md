@@ -194,10 +194,10 @@ implicit func __as__(my_number MyNumber) double {
 
 ### Special Procedures
 Some functions and methods have special intrinsic purposes. These are:
-- [`main`](Main-Function-v2.4)
-- `__as__`
-- `__pass__`
-- `__defer__`
+- [`main`](main-v2.4)
+- [`__as__`](__as__-v2.4)
+- [`__pass__`](__pass__-v2.4)
+- [`__defer__`](__defer__-v2.4)
 - `__assign__`
 - `__equals__`
 - `__not_equals__`
