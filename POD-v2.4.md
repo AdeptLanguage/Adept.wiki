@@ -3,5 +3,5 @@ The `POD` keyword is used to mark things as "plain-old-data". Generally, when a 
 
 There are three main contexts in which `POD` is used
 - [In function/method parameters](POD-Parameter-v2.4) (e.g. `func __modulus__(lhs POD String, rhs String) String`)
-- In variable declarations (e.g. `my_string POD String`)
+- [In variable declarations](POD-Variable-v2.4) (e.g. `my_string POD String`)
 - In plain-old-data assignment (e.g. `name = POD firstname`)
