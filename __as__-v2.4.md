@@ -13,7 +13,7 @@ func __as__(from FromType) ToType {
 ```
 result ToType = from as ToType
 ```
-When the `implicit` keyword is thrown out in front, then the conversion will not require [`cast`](Casts-v2.4) or [`as`](Casts-v2.4) to take effect. It will perform conversions between types even the cast is never explicitly invoked.
+When the `implicit` keyword is thrown out in front, then the conversion will not require [`cast`](Casts-v2.4) or [`as`](Casts-v2.4) to take effect. It will perform conversions between types even when the cast is never explicitly invoked.
 ```
 implicit func __as__(from FromType) ToType {
 
