@@ -28,3 +28,5 @@ verbatim func __pass__(bomber POD Bomber) Bomber {
     return bomber
 }
 ```
+
+Note that the argument taken into `__pass__` **must** be marked as [`POD`](POD-v2.4). If it wasn't, then it would mean that `__pass__` would be called before itself, which is illogical.
