@@ -253,5 +253,23 @@ func sum(a, b int) int = a + b
 ```
 
 ### Polymorphic Functions
+Polymorphic functions are functions that can operate on multiple types.
+
+They are declared like normal functions, expect they use [polymorphic types](Polymorph-v2.4) within their arguments and/or return type.
+```
+func difference(a, b $T) $T {
+    return a - b 
+}
+```
+
+### Function Aliases
+Function aliases can be used to have multiple names refer to the same function definition
+```
+func alias println(String) => print
+```
+See [function aliases](Function-Aliases-v2.4) for more information.
 
 ### Multiple Possibilities
+When multiple possible functions exist with the same name, then the rules for function resolution will be applied to determine which one is used.
+
+See [function calls](Function-Call-v2.4) for more information.
