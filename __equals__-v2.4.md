@@ -2,17 +2,11 @@
 The `__equals__` function can be defined to allow non-standard types to be used with the equality [`==`](Equals-Operator-v2.4) operator.
 
 ```
-func __assign__(this *T, other T) {
+func __equals__(a $A, b $B) bool {
 
 }
 ```
-or
-```
-func __assign__(this *T, other POD T) {
-
-}
-```
-where `T` is the struct type in question.
+where `$A` and `$B` are any valid types
 
 ### Usage Example
 ```
@@ -20,9 +14,10 @@ import basics
 
 struct UnorderedPair (first, second int)
 
-func __assign__(this *UnorderedPair, other POD UnorderedPair) {
-    this.first = other.second
-    this.second = other.first
+func __equals__(a, b UnorderedPair) bool {
+    if a.first == b.first  && a.second == b.second, return true
+    if a.first == b.second && a.second == b.first,  return true
+    return false
 }
 
 func toString(pair UnorderedPair) String {
@@ -31,15 +26,34 @@ func toString(pair UnorderedPair) String {
 
 func main {
     pair1 UnorderedPair
-    pair1.first = 1
-    pair1.second = 2
-    print(pair1)
+    pair1.first = 8
+    pair1.second = 13
     
-    pair2 UnorderedPair = pair1
-    print(pair2)
+    pair2 UnorderedPair
+    pair2.first = 13
+    pair2.second = 8
+    
+    pair3 UnorderedPair
+    pair3.first = 7
+    pair3.second = 8
+    
+    printComparison(pair1, pair2)
+    printComparison(pair2, pair1)
+    printComparison(pair1, pair3)
+    printComparison(pair3, pair1)
+    printComparison(pair2, pair3)
+    printComparison(pair3, pair2)
+}
+
+func printComparison(a, b UnorderedPair) {
+    printf("%S == %S  =>  %b\n", toString(a), toString(b), a == b)
 }
 ```
 ```
-(1, 2)
-(2, 1)
+(8, 13) == (13, 8)  =>  true
+(13, 8) == (8, 13)  =>  true
+(8, 13) == (7, 8)  =>  false
+(7, 8) == (8, 13)  =>  false
+(13, 8) == (7, 8)  =>  false
+(7, 8) == (13, 8)  =>  false
 ```
