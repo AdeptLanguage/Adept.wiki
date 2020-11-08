@@ -10,7 +10,7 @@
 - Unions
 - Enums
 - Aliases
-- Function Aliases
+- [Function Aliases](Function-Aliases-v2.4)
 - Namespaces
 - Methods
 - Constant Expressions
