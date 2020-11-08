@@ -11,3 +11,5 @@ The `!=` operator can be defined for additional types or type combinations with 
 func __not_equals__(a $A, b $B) bool
 ```
 where `$A` and `$B` are any valid types
+
+See [__not_equals__](__not_equals__-v2.4) for more information.
