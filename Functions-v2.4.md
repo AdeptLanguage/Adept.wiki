@@ -223,7 +223,7 @@ Some functions and methods have special intrinsic purposes. They are:
 - `__modulus__`
 
 ### Foreign Functions
-Functions defined in other programming languages can be declared using the foreign` keyword.
+Functions defined in other programming languages can be declared using the `foreign` keyword.
 ```
 foreign printf(*ubyte, ...) int
 ```
