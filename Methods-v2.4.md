@@ -14,7 +14,7 @@ subject_value.myMethod(argument1, argument2, argumentN)
 ```
 
 ### Struct Domains
-When [functions](Functions-v2.4) are declared inside of struct domains, they are automatically turned into methods and gain an implicit [`this`](this-v2.4) parameter.
+When functions are declared inside of struct domains, they are automatically turned into methods and gain an implicit [`this`](this-v2.4) parameter.
 
 ```
 struct Person (firstname, lastname String) {
