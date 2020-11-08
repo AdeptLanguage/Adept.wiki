@@ -26,5 +26,5 @@ is the same as
 ```
 foreign printf(*ubyte, ...)
 ```
-except that code written in Adept has to respect the `io` namespace that the foreign function is in
+except that code written in Adept has to respect the `io` namespace that the foreign function is in.
 
