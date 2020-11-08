@@ -25,4 +25,4 @@ struct AnyType (kind AnyTypeKind, name *ubyte, is_alias bool, size usize)
 | `subtype` |  | [`*AnyType`](AnyType-v2.4) | Type of subtype |
 
 #### Overlap
-All `*AnyPtrType` values are also valid `*AnyType` values
+All [`*AnyPtrType`](AnyPtrType-v2.4) values are also valid [`*AnyType`](AnyType-v2.4) values
