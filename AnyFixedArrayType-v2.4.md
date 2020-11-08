@@ -23,12 +23,12 @@ struct AnyType (kind AnyTypeKind, name *ubyte, is_alias bool, size usize)
 #### Fields
 | Name | Overlaps `AnyType` | Type | Description |
 |----|----|----|----|
-| `kind` | y |`AnyTypeKind` | What kind of type (`AnyTypeKind::FIXED_ARRAY`) |
-| `name` | y | `*ubyte` | Human readable name of the type |
-| `is_alias` | y | `bool` | Whether the type is an alias |
-| `size` | y |`usize` | Size of the whole type in bytes |
-| `subtype` |  | `*AnyType` | Element type |
-| `length` |  | `usize` | Number of elements |
+| `kind` | y | [`AnyTypeKind`](AnyTypeKind-v2.4) | What kind of type (`AnyTypeKind::FIXED_ARRAY`) |
+| `name` | y | [`*ubyte`](ubyte-v2.4) | Human readable name of the type |
+| `is_alias` | y | [`bool`](bool-v2.4) | Whether the type is an alias |
+| `size` | y | [`usize`](usize-v2.4) | Size of the whole type in bytes |
+| `subtype` |  | [`*AnyType`](AnyType-v2.4) | Element type |
+| `length` |  | [`usize`](usize-v2.4) | Number of elements |
 
 #### Overlap
-All `*AnyFixedArrayType` values are also valid `*AnyType` values
+All [`*AnyFixedArrayType`](AnyFixedArrayType-v2.4) values are also valid [`*AnyType`](AnyType-v2.4) values
