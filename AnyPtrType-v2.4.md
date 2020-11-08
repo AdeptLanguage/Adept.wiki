@@ -18,11 +18,11 @@ struct AnyType (kind AnyTypeKind, name *ubyte, is_alias bool, size usize)
 #### Fields
 | Name | Overlaps `AnyType` | Type | Description |
 |----|----|----|----|
-| `kind` | y |`AnyTypeKind` | What kind of type (`AnyTypeKind::PTR`) |
-| `name` | y | `*ubyte` | Human readable name of the type |
-| `is_alias` | y | `bool` | Whether the type is an alias |
-| `size` | y |`usize` | Size of the type in bytes |
-| `subtype` |  | `*AnyType` | Type of subtype |
+| `kind` | y | [`AnyTypeKind`](AnyTypeKind-v2.4) | What kind of type (`AnyTypeKind::PTR`) |
+| `name` | y | [`*ubyte`](ubyte-v2.4) | Human readable name of the type |
+| `is_alias` | y | [`bool`](bool-v2.4) | Whether the type is an alias |
+| `size` | y | [`usize`](usize-v2.4) | Size of the type in bytes |
+| `subtype` |  | [`*AnyType`](AnyType-v2.4) | Type of subtype |
 
 #### Overlap
 All `*AnyPtrType` values are also valid `*AnyType` values
