@@ -174,7 +174,7 @@ See [data flow annotations](Data-Flow-Annotations-v2.4) for more information.
 
 ### Return Type
 
-The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or `void` can be used in place.
+The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or [`void`](void-v2.4) can be used in place.
 
 ### Modifiers
 The `stdcall` modifier can be used to tell the compiler that a function should use the stdcall calling convention.
