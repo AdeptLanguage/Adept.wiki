@@ -12,7 +12,7 @@
 - Aliases
 - [Function Aliases](Function-Aliases-v2.4)
 - Namespaces
-- Methods
+- [Methods](Methods-v2.4)
 - Constant Expressions
 - Global Variables
 - Memory Management
