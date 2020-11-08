@@ -14,5 +14,5 @@ struct Any (type *AnyType, placeholder ulong)
 #### Fields
 | Name | Type | Description |
 |----|----|----|
-| `type` | `*AnyType` | Type Information |
-| `placeholder` | `ulong` | 64-bits used either for value of primitive or for pointer to non-primitive |
+| `type` | [`*AnyType`](AnyType-v2.4) | Type Information |
+| `placeholder` | [`ulong`](ulong-v2.4) | 64-bits used either for value of primitive or for pointer to non-primitive |
