@@ -24,6 +24,7 @@
 - Compiler Overloads
 - Runtime Type Information
 - Standard Library
+- Non-Adept Code
 
 ## Changes since Adept 2.3
 - Added namespaces
