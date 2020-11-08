@@ -12,4 +12,4 @@ func __equals__(a $A, b $B) bool
 ```
 where `$A` and `$B` are any valid types
 
-See [`__assign__`](__assign__-v2.4) for more information.
+See [`__equals__`](__equals__-v2.4) for more information.
