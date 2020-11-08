@@ -13,6 +13,8 @@ The second looser search will match any methods with the same name, base type, c
 
 Polymorphic methods can match during either stage, after non-polymorphic methods are checked.
 
+If no other factor can be used to select which should be used, then the first possible method declared will be selected.
+
 ### Subject Mutability
 If the supplied subject value isn't mutable, then it will be pushed onto the stack in order to make the method call.
 
