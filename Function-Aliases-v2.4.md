@@ -11,3 +11,12 @@ If the argument types of the function alias are specified, then they will be use
 
 If no argument types are specified and there are multiple implementation possibilities, then a warning will be raised.
 
+### Alternative Syntax
+Alternative syntax can be used with function aliases as expected.
+```
+myFunctionAlias :: func alias => realFunction
+myFunctionAlias :: func alias (ArgType1, ArgType2, ArgTypeN) => realFunction
+```
+
+### Overlap with Existing Functions
+If a real function and a function alias have the same name and arguments, then the first to be declared will be used.
