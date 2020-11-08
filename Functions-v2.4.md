@@ -221,3 +221,10 @@ Some functions and methods have special intrinsic purposes. They are:
 - `__multiply__`
 - `__divide__`
 - `__modulus__`
+
+### Foreign Functions
+Functions defined in other programming languages can be declared using the foreign` keyword.
+```
+foreign printf(*ubyte, ...) int
+```
+See [foreign functions](Foreign-Functions-v2.4) for more information.
