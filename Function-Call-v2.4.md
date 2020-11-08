@@ -13,6 +13,8 @@ The second looser search will match any functions with the same name, compatible
 
 Polymorphic functions can match during either stage, after non-polymorphic functions are checked.
 
+If no other factor can be used to select which should be used, then the first possible function declared will be selected.
+
 ### Argument Passing
 Values that have a corresponding `__pass__` function, will be passed through `__pass__` before the function receives them.
 
