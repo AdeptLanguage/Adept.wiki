@@ -15,7 +15,7 @@ struct AnyFixedArrayType (
     length usize
 )
 ```
-where `AnyType` is defined as 
+where [`AnyType`](AnyType-v2.4) is defined as 
 ```
 struct AnyType (kind AnyTypeKind, name *ubyte, is_alias bool, size usize)
 ```
