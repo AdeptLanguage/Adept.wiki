@@ -35,7 +35,7 @@
 ### Intrinsic Types for Runtime Type Information
 - [Any](Any-v2.4)
 - [AnyType](AnyType-v2.4)
-- [AnyTypeKind](AnyTypeKind)
+- [AnyTypeKind](AnyTypeKind-v2.4)
 - [AnyPtrType](AnyPtrType-v2.4)
 - [AnyStructType](AnyStructType-v2.4)
 - [AnyUnionType](AnyUnionType-v2.4)
