@@ -1,5 +1,5 @@
 # '\_\_assign\_\_' method
-The `__assign__` [method](Methods-v2.4) can be created to override the assignment `=` operator for struct values.
+The `__assign__` [method](Methods-v2.4) can be created to override the assignment [`=`](Assign-Operator-v2.4) operator for struct values.
 
 ```
 func __assign__(this *T, other T) {
