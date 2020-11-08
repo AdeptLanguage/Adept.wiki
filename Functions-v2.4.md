@@ -228,3 +228,30 @@ Functions defined in other programming languages can be declared using the `fore
 foreign printf(*ubyte, ...) int
 ```
 See [foreign functions](Foreign-Functions-v2.4) for more information.
+
+### Externally Visible Functions
+Functions can be made externally visible by using the `external` keyword
+```
+external func sum(a, b int) int {
+    return a + b
+}
+```
+See [externally visible functions](Externally-Visible-Functions-v2.4) for more information.
+
+### Single Line Functions
+When a function only performs a simple operation to return a value, it can be abbreviated by substituting the code block with an `=` sign followed by an expression that represents the return value
+
+For example
+```
+func sum(a, b int) int {
+    return a + b
+}
+```
+can be abbreviated as
+```
+func sum(a, b int) int = a + b
+```
+
+### Polymorphic Functions
+
+### Multiple Possibilities
