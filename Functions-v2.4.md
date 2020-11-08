@@ -161,6 +161,17 @@ func myPrintf(format String, ... arguments) int { /* ... */ }
 
 For most cases, the type of the variadic argument list received, will be the standard library type [`VariadicArray`](VariadicArray-v2.4).
 
+### Parameter Data-Flow Annotations
+The keywords `in`, `out`, and `inout` can be used to help document the data flow of a function.
+```
+func sum(in a, b int, out result *int) {
+    *result = a + b
+}
+```
+They only exist to help the programmer, and do NOT actually enforce data flows.
+
+See [data flow annotations](Data-Flow-Annotations-v2.4) for more information.
+
 ### Return Type
 
 The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or `void` can be used in place.
