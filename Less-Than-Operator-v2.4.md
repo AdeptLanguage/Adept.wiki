@@ -11,3 +11,5 @@ The `<` operator can be defined for additional types or type combinations with t
 func __less_than__(a $A, b $B) bool
 ```
 where `$A` and `$B` are any valid types
+
+See [`__less_than__`](Intrinsic-Procedure-__less_than__-v2.4) for more information.
