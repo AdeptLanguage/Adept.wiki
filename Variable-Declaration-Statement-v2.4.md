@@ -31,3 +31,10 @@ By default, variables are zero-initialized. If this behavior is undesired, you c
 ```
 not_used_yet double = undef
 ```
+
+### POD Variables Declarations
+Variables that are marked as [`POD`](POD-v2.4) (plain-old-data), are immune to [`__defer__`](__defer__-v2.4) management procedures.
+```
+manual_string POD String = "Hello World"
+```
+See [POD variables](POD-Variable-v2.4) for more information.
