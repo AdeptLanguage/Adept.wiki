@@ -18,7 +18,7 @@ func main {
 ```
 
 ### Common Usage
-The most common usage of the `~>` operator, is when manually invoking the special function `__as__`.
+The most common usage of the `~>` operator, is when manually invoking the special function [`__as__`](Intrinsic-Procedure-__as__-v2.4).
 ```
 __as__(from) ~> ToType
 ```
