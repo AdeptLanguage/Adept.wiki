@@ -206,16 +206,16 @@ implicit func __as__(my_number MyNumber) double {
 ### Special Procedures
 Some functions and methods have special intrinsic purposes. They are:
 - [`main`](main-v2.4)
-- [`__as__`](__as__-v2.4)
-- [`__pass__`](__pass__-v2.4)
-- [`__defer__`](__defer__-v2.4)
-- [`__assign__`](__assign__-v2.4)
-- [`__equals__`](__equals__-v2.4)
-- [`__not_equals__`](__not_equals__-v2.4)
-- [`__less_than__`](__less_than__-v2.4)
-- [`__greater_than__`](__greater_than__-v2.4)
-- [`__less_than_or_equal__`](__less_than_or_equal__-v2.4)
-- [`__greater_than_or_equal__`](__greater_than_or_equal__-v2.4)
+- [`__as__`](Intrinsic-Procedure-__as__-v2.4)
+- [`__pass__`](Intrinsic-Procedure-__pass__-v2.4)
+- [`__defer__`](Intrinsic-Procedure-__defer__-v2.4)
+- [`__assign__`](Intrinsic-Procedure-__assign__-v2.4)
+- [`__equals__`](Intrinsic-Procedure-__equals__-v2.4)
+- [`__not_equals__`](Intrinsic-Procedure-__not_equals__-v2.4)
+- [`__less_than__`](Intrinsic-Procedure-__less_than__-v2.4)
+- [`__greater_than__`](Intrinsic-Procedure-__greater_than__-v2.4)
+- [`__less_than_or_equal__`](Intrinsic-Procedure-__less_than_or_equal__-v2.4)
+- [`__greater_than_or_equal__`](Intrinsic-Procedure-__greater_than_or_equal__-v2.4)
 - `__add__`
 - `__subtract__`
 - `__multiply__`
