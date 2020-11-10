@@ -12,4 +12,4 @@ func __subtract__(a $A, b $B) $C
 ```
 where `$A`, `$B` and `$C` are any valid types
 
-See [`__add__`](Intrinsic-Procedure-__subtract__-v2.4) for more information.
+See [`__subtract__`](Intrinsic-Procedure-__subtract__-v2.4) for more information.
