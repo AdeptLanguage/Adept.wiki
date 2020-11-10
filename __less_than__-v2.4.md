@@ -28,7 +28,7 @@ func letter(char_code ubyte) Letter {
 }
 
 func __less_than__(lhs, rhs Letter) bool {
-    eturn lhs.char_code < rhs.char_code
+    return lhs.char_code < rhs.char_code
 }
 
 func toString(letter Letter) String {
