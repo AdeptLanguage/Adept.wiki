@@ -132,8 +132,10 @@ Hello
 
 ### Functions
 - `func string(null_terminated *ubyte) String`
+- `func string(array *ubyte, length usize) String`
 - `func stringConstant(null_terminated *ubyte) String`
-- `func stringView(start *ubyte, length usize) String`
+- `func stringView(null_terminated *ubyte) String`
+- `func stringView(array *ubyte, length usize) String`
 - `func stringTake(null_terminated *ubyte) String`
 - `func stringTake(null_terminated *ubyte, capacity usize) String`
 - `func contains(haystack String, needle String) bool`
