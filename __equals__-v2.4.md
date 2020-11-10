@@ -1,5 +1,5 @@
 # '\_\_equals\_\_' method
-The `__equals__` function can be defined to allow non-standard types to be used with the equality [`==`](Equals-Operator-v2.4) operator.
+The `__equals__` function can be defined to allow additional types to be used with the equality [`==`](Equals-Operator-v2.4) operator.
 
 ```
 func __equals__(a $A, b $B) bool {
