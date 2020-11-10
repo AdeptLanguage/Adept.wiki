@@ -12,6 +12,8 @@ func __add__(a $A, b $B) $C
 ```
 where `$A`, `$B` and `$C` are any valid types
 
+See [`__add__`](Intrinsic-Procedure-__add__-v2.4) for more information.
+
 ### Other Uses
 A common usage of the `+` operator (for non-numeric types) is concatenating [`String`](String-v2.4) values:
 ```
