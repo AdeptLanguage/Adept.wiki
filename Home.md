@@ -21,6 +21,7 @@
 - Pragma Directives
 - Meta Directives
 - Type Casting
+- Comments
 - Compiler Overloads
 - Runtime Type Information
 - Standard Library
