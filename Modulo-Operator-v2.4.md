@@ -12,6 +12,9 @@ func __modulus__(a $A, b $B) $C
 ```
 where `$A`, `$B` and `$C` are any valid types
 
+
+See [`__modulus__`](Intrinsic-Procedure-__modulus__-v2.4) for more information.
+
 ### Other Uses
 A common usage of the `%` operator (for non-numeric types) is simple [`String`](String-v2.4) substitution:
 ```
