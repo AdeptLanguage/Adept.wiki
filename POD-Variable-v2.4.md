@@ -1,5 +1,5 @@
 # POD (variables)
-Variables that are marked as [`POD`](POD-v2.4) (plain-old-data), are immune to [`__defer__`](__defer__-v2.4) management procedures.
+Variables that are marked as [`POD`](POD-v2.4) (plain-old-data), are immune to [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) management procedures.
 
 
 ### Usage Example
