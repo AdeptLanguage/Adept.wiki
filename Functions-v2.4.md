@@ -216,11 +216,11 @@ Some functions and methods have special intrinsic purposes. They are:
 - [`__greater_than__`](Intrinsic-Procedure-__greater_than__-v2.4)
 - [`__less_than_or_equal__`](Intrinsic-Procedure-__less_than_or_equal__-v2.4)
 - [`__greater_than_or_equal__`](Intrinsic-Procedure-__greater_than_or_equal__-v2.4)
-- `__add__`
-- `__subtract__`
-- `__multiply__`
-- `__divide__`
-- `__modulus__`
+- [`__add__`](Intrinsic-Procedure-__add__-v2.4)
+- [`__subtract__`](Intrinsic-Procedure-__subtract__-v2.4)
+- [`__multiply__`](Intrinsic-Procedure-__multiply__-v2.4)
+- [`__divide__`](Intrinsic-Procedure-__divide__-v2.4)
+- [`__modulus__`](Intrinsic-Procedure-__modulus__-v2.4)
 
 ### Foreign Functions
 Functions defined in other programming languages can be declared using the `foreign` keyword.
