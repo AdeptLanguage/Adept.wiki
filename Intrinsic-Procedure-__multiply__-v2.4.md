@@ -2,7 +2,7 @@
 The `__multiply__` function can be defined to allow additional types to be used with the multiply [`*`](Multiply-Operator-v2.4) operator.
 
 ```
-func __multiply__a $A, b $B) $C {
+func __multiply__(a $A, b $B) $C {
 
 }
 ```
