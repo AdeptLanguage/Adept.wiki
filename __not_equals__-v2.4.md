@@ -1,5 +1,5 @@
 # '\_\_not_equals\_\_' method
-The `__not_equals__` function can be defined to allow non-standard types to be used with the inequality [`!=`](Not-Equals-Operator-v2.4) operator.
+The `__not_equals__` function can be defined to allow additional types to be used with the inequality [`!=`](Not-Equals-Operator-v2.4) operator.
 
 ```
 func __not_equals__(a $A, b $B) bool {
