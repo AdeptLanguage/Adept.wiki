@@ -12,4 +12,4 @@ func __not_equals__(a $A, b $B) bool
 ```
 where `$A` and `$B` are any valid types
 
-See [`__not_equals__`](__not_equals__-v2.4) for more information.
+See [`__not_equals__`](Intrinsic-Procedure-__not_equals__-v2.4) for more information.
