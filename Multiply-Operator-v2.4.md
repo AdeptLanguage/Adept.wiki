@@ -12,6 +12,8 @@ func __multiply__(a $A, b $B) $C
 ```
 where `$A`, `$B` and `$C` are any valid types
 
+See [`__multiply__`](Intrinsic-Procedure-__multiply__-v2.4) for more information.
+
 ### Other Uses
 A common usage of the `*` operator (for non-numeric types) is repeating a [`String`](String-v2.4) value:
 ```
