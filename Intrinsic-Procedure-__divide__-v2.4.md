@@ -2,7 +2,7 @@
 The `__divide__` function can be defined to allow additional types to be used with the divide [`/`](Divide-Operator-v2.4) operator.
 
 ```
-func __divide__a $A, b $B) $C {
+func __divide__(a $A, b $B) $C {
 
 }
 ```
