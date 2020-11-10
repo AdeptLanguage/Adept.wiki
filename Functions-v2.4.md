@@ -203,7 +203,7 @@ implicit func __as__(my_number MyNumber) double {
 }
 ```
 
-### Special Procedures
+### Intrinsic Procedures
 Some functions and methods have special intrinsic purposes. They are:
 - [`main`](main-v2.4)
 - [`__as__`](Intrinsic-Procedure-__as__-v2.4)
