@@ -1,5 +1,5 @@
 # '\_\_subtract\_\_' function
-The `__subtract__` function can be defined to allow additional types to be used with the add [`-`](Subtract-Operator-v2.4) operator.
+The `__subtract__` function can be defined to allow additional types to be used with the subtract [`-`](Subtract-Operator-v2.4) operator.
 
 ```
 func __subtract__(a $A, b $B) $C {
