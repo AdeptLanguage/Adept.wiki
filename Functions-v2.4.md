@@ -142,7 +142,7 @@ Welcome Isaac
 ```
 
 #### POD Parameters
-Arguments that are marked as [`POD` (plain-old-data)](POD-v2.4), are immune to `__pass__` and `__defer__` management procedures.
+Arguments that are marked as [`POD`](POD-v2.4) (plain-old-data), are immune to [`__pass__`](Intrinsic-Procedure-__pass__-v2.4) and [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) management procedures.
 
 #### C-style Variadic Arguments
 C-style variadic arguments can be used for a function, using `...`
