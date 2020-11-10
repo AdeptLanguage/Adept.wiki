@@ -11,3 +11,5 @@ The `/` operator can be defined for non-numeric types or type combinations with 
 func __divide__(a $A, b $B) $C 
 ```
 where `$A`, `$B` and `$C` are any valid types
+
+See [`__divide__`](Intrinsic-Procedure-__divide__-v2.4) for more information.
