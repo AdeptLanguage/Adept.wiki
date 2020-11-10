@@ -1,5 +1,5 @@
 # User Defined Casts
-User defined casts can be created by defining a function named [`__as__`](__as__-v2.4), with an argument of the "from" type and a return type of the "to" type:
+User defined casts can be created by defining a function named [`__as__`](Intrinsic-Procedure-__as__-v2.4), with an argument of the "from" type and a return type of the "to" type:
 ```
 func __as__(from FromType) ToType {
     // ...
