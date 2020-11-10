@@ -2,7 +2,7 @@
 The `__greater_than__` function can be defined to allow additional types to be used with the greater-than [`>`](Greater-Than-Operator-v2.4) operator.
 
 ```
-func __less_than__(a $A, b $B) bool {
+func __greater_than__(a $A, b $B) bool {
 
 }
 ```
