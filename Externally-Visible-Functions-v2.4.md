@@ -1,5 +1,5 @@
 # Externally Visible Functions
-Functions can be made externally visible by using the `external` keyword before `func`
+Functions can be made externally visible to other languages by using the `external` keyword before `func`
 ```
 external func sum(a, b int) int {
     return a + b
