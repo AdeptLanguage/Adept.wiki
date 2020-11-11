@@ -6,7 +6,7 @@
 - [Expressions](Expressions-v2.4)
 - [Statements](Statements-v2.4)
 - [Functions](Functions-v2.4)
-- Structures
+- [Structures](Structures-v2.4)
 - Unions
 - Enums
 - Aliases
