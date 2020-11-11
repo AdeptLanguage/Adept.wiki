@@ -31,3 +31,4 @@ func greet(this *Person) {
     printf("Hello, my name is %S %S.\n", this.firstname, this.lastname)
 }
 ```
+See [structures](Structures-v2.4) for more information.
