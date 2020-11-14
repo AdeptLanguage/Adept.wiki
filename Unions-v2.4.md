@@ -40,7 +40,7 @@ func toString(animal Animal) String {
 ```
 
 ### Memory Management
-The [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) management procedure does not apply to union types.
+The [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) and [`__pass__`](Intrinsic-Procedure-__pass__-v2.4) management procedures are not automatically generated for union types, since it cannot be known which fields require operations.
 ```
 import basics
 
@@ -50,7 +50,7 @@ func main {
     soi StringOrInt
     soi.s = "Hello".clone()
     
-    // DANGEROUS: soi.s never freed
+    // DANGEROUS: soi.s never freed, since StringOrInt.__defer__() doesn't exist
 }
 ```
 Because of this, [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) must be manually called on fields when applicable.
@@ -66,7 +66,25 @@ func main {
     // OK: soi.s is always assumed to be valid, and will be freed
     // This is only required since 'String' has a '__defer__' method
     // that is used to clean up
-    soi.__defer__()
+    soi.s.__defer__()
 }
 ```
 When using a different type within a union, the same process applies. Otherwise, dynamic memory references inside the previously used type could be overwritten and then be leaked or incorrectly freed.
+```
+import basics
+
+union StringOrInt (s String, i int)
+
+func main {
+    soi StringOrInt
+    soi.s = "Hello".clone()
+    
+    // We must clean up the string before using 'soi' as a different type
+    soi.s.__defer__()
+    
+    soi.i = 10
+    
+    // We don't need to clean up here, since we know that 'soi' is only an 'int',
+    // which doesn't need to be freed
+}
+```
