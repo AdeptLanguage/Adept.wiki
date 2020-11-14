@@ -210,6 +210,7 @@ Some functions and methods have special intrinsic purposes. They are:
 - [`__pass__`](Intrinsic-Procedure-__pass__-v2.4)
 - [`__defer__`](Intrinsic-Procedure-__defer__-v2.4)
 - [`__access__`](Intrinsic-Procedure-__access__-v2.4)
+- [`__array__`](Intrinsic-Procedure-__array__-v2.4)
 - [`__length__`](Intrinsic-Procedure-__length__-v2.4)
 - [`__assign__`](Intrinsic-Procedure-__assign__-v2.4)
 - [`__equals__`](Intrinsic-Procedure-__equals__-v2.4)
