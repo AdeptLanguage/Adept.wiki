@@ -1,4 +1,4 @@
-# '__access__' method
+# '\_\_access\_\_' method
 The `__access__` method can be defined to allow additional types to be used with the element access [`[]`](Element-Access-v2.4) and pointer element access [`at`](At-Operator-v2.4) operators.
 ```
 func __access__(this *StructValue, index $I) *$T {
