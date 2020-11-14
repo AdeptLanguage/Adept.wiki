@@ -7,7 +7,7 @@
 - [Statements](Statements-v2.4)
 - [Functions](Functions-v2.4)
 - [Structures](Structures-v2.4)
-- Unions
+- [Unions](Unions-v2.4)
 - Enums
 - Aliases
 - [Function Aliases](Function-Aliases-v2.4)
