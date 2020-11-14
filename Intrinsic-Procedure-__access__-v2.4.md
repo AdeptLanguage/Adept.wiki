@@ -21,4 +21,4 @@ struct <$T> Array (items *$T, length usize) {
     func __access__(index usize) *$T = this.items at index
 }
 ```
-This example is taken directly from the standard [`Array`](Array-v2.4) type.
+This example is a reduced version of the `__access__` method for the standard [`Array`](Array-v2.4) type.
