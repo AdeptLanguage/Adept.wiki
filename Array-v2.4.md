@@ -56,5 +56,6 @@ Arrays have no memory management. The programmer is responsible for managing the
 ### Settings
 ```
 #default array_bounds_checks true
+#default array_error_with_type __typeinfo__
 ```
 
