@@ -88,3 +88,24 @@ each every_swordfish_loop : swordfish Swordfish in swordfish_list {
     }
 }
 ```
+
+### Adding Support
+Additional types can be allowed to be used with `each-in` loops by defining the [`__array__`](Intrinsic-Procedure-__array__-v2.4) and [`__length__`](Intrinsic-Procedure-__length__-v2.4) methods for the type in question.
+```
+import basics
+
+struct DummyArrayLike (value int) {
+    func __array__ *int   = &this.value
+    func __length__ usize = 1
+}
+
+func main {
+    array DummyArrayLike
+    array.value = 10
+    
+    each int in array, printf("array[%zu]  =>  %d\n", idx, it)
+}
+```
+```
+array[0]  =>  10
+```
