@@ -8,7 +8,7 @@
 - [Functions](Functions-v2.4)
 - [Structures](Structures-v2.4)
 - [Unions](Unions-v2.4)
-- Enums
+- [Enums](Enums-v2.4)
 - Aliases
 - [Function Aliases](Function-Aliases-v2.4)
 - Namespaces
