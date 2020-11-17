@@ -55,7 +55,7 @@ func main {
     greet(“Isaac”)
 }
 ```
-The resolution of symbols accessed indirectly will be resolved to the first match of the following:
+Symbols accessed indirectly will be resolved to the first match of the following:
 - Unnamespaced Name
 - 1st “Used” Namespaced Name
 - 2nd “Used” Namespaced Name
