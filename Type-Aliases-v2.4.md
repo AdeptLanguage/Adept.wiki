@@ -1,5 +1,5 @@
 # Type Aliases
-Type aliases can be declared using the `alias` keyword with a name followed by an `=`, and a type.
+Type aliases can be declared using the [`alias`](Aliases-v2.4) keyword with a name followed by an `=`, and a type.
 ```
 alias MyTypeAlias = Type
 ```
