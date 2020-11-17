@@ -22,11 +22,11 @@ func main {
     
     exhaustive switch favorite_color {
     case Color::RED
-        print(“Red”)
+        print(“Favorite color is red”)
     case Color::GREEN
-        print(“Green”)
+        print(“Favorite color is green”)
     case Color::BLUE
-        print(“Blue”)
+        print(“Favorite color is blue”)
     }
 }
 ```
