@@ -83,3 +83,18 @@ func main {
     print(“5 = %d\n”, quickmath\sum(2, 3))
 }
 ```
+Symbols declared like this are treated the same as symbols declared within the scope of a namespace. Features such as `using namespace` still work as expected.
+```
+import basics
+
+func quickmath\sum(a, b int) int {
+    return a + b
+}
+
+using namespace quickmath
+
+func main {
+    print(“7 = %d\n”, sum(3, 4))
+}
+```
+
