@@ -55,3 +55,31 @@ func main {
     greet(“Isaac”)
 }
 ```
+
+### Nested namespaces
+Namespaces can be nested by using the name of a namespace within the name of another namespace
+```
+namespace math\quickmath\addition {
+    func sum(a, b int) int {
+        return a + b
+    }
+}
+
+func main {
+    printf(“3 = %d\n”, math\quickmath\addition\sum(1, 2))
+}
+```
+
+### Explicit Namespacing
+Symbols can be contained in a namespace even when they aren’t inside a namespace’s scope. In order to achieve this, you can use the full namespaced name when declaring the symbol.
+```
+import basics
+
+func quickmath\sum(a, b int) int {
+    return a + b
+}
+
+func main {
+    print(“5 = %d\n”, quickmath\sum(2, 3))
+}
+```
