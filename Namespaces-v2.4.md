@@ -9,6 +9,34 @@ namespace my_namespace {
 }
 ```
 
+A scope can optionally be provided by using `{ /* ... */ }`. If none is provided, then the namespace will contain everything until the end of the file or until another namespace is created.
+
+### Utilizing Namespaces
+In order to access symbols defined within a namespace, you can use either
+```
+my_namespace\my_symbol
+```
+or
+```
+my_namespace:my_symbol
+```
+
+### Usage Example
+```
+import basics
+
+namespace quickmath {
+    func sum(a, b int) int {
+        return a + b
+    }
+}
+
+func main {
+    printf(“21 = %d\n“, quickmath\sum(8, 13))
+    printf(“42 = %d\n”, quickmath:sum(19, 23))
+}
+```
+
 ### Incorporating Namespaces
 Namespaces can be incorporated with `using namespace my_namespace`. After a namespace is incorporated, its name is not required for the rest of the file
 ```
