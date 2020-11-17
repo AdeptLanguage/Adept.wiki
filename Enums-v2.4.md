@@ -10,3 +10,23 @@ A specific member of an enum can be obtained using `EnumName::MEMBER_NAME`
 Color::RED
 ```
 See [enum values](Enum-Value-v2.4) for more information
+
+### Usage Example
+```
+import basics
+
+enum Color (RED, GREEN, BLUE)
+
+func main {
+    favorite_color Color = Color::BLUE
+    
+    exhaustive switch favorite_color {
+    case Color::RED
+        print(“Red”)
+    case Color::GREEN
+        print(“Green”)
+    case Color::BLUE
+        print(“Blue”)
+    }
+}
+```
