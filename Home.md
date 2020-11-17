@@ -11,7 +11,7 @@
 - [Enums](Enums-v2.4)
 - [Aliases](Aliases-v2.4)
 - [Function Aliases](Function-Aliases-v2.4)
-- Namespaces
+- [Namespaces](Namespaces-v2.4)
 - [Methods](Methods-v2.4)
 - Constant Expressions
 - Global Variables
