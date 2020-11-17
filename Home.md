@@ -9,7 +9,7 @@
 - [Structures](Structures-v2.4)
 - [Unions](Unions-v2.4)
 - [Enums](Enums-v2.4)
-- Aliases
+- [Aliases](Aliases-v2.4)
 - [Function Aliases](Function-Aliases-v2.4)
 - Namespaces
 - [Methods](Methods-v2.4)
