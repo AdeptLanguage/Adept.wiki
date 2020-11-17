@@ -55,6 +55,11 @@ func main {
     greet(“Isaac”)
 }
 ```
+The resolution of symbols accessed indirectly will be resolved to the first match of the following:
+- Unnamespaced Name
+- 1st “Used” Namespaced Name
+- 2nd “Used” Namespaced Name
+- Nth “Used” Namespaced Name
 
 ### Nested namespaces
 Namespaces can be nested by using the name of a namespace within the name of another namespace
