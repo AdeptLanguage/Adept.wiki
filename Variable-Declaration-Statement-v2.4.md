@@ -19,6 +19,26 @@ const pi double = 3.14159265
 ```
 Variables declared as `const`, cannot have their address taken or be assigned new values
 
+### Static variables
+Variables can have their value persist between calls by declaring them as `static`
+```
+import basics
+
+func main {
+    repeat 3, print(getNextInteger())
+}
+
+func getNextInteger() int {
+    static next int = 1
+    return next++
+}
+```
+```
+1
+2
+3
+```
+
 ### Multiple variables
 Multiple variables can be declared at one, by separating the variable names with commas
 ```
