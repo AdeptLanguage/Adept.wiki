@@ -38,6 +38,7 @@ func getNextInteger() int {
 2
 3
 ```
+Static variables that have a [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) method will have it called when the program exits.
 
 ### Multiple variables
 Multiple variables can be declared at one, by separating the variable names with commas
