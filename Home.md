@@ -13,7 +13,7 @@
 - [Function Aliases](Function-Aliases-v2.4)
 - [Namespaces](Namespaces-v2.4)
 - [Methods](Methods-v2.4)
-- Constant Expression Definitions
+- [Expression Definitions](Expression-Definitions-v2.4)
 - Global Variables
 - Memory Management
 - [Conditionals](Conditional-Statements-v2.4)
