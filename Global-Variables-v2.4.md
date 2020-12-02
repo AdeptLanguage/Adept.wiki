@@ -13,14 +13,14 @@ Global variables can be given an initial value, which will be assigned at the be
 target_fps int = 60
 ```
 
-### Deference
-Global variables that have a [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) will have it called when the program terminates.
-
 ### Disabling Zero-Initialization
 By default, global variables are zero-initialized. If this behavior is undesired, you can set the initial value to `undef` in order to leave the memory uninitialized
 ```
 not_used_yet double = undef
 ```
+
+### Deference
+Global variables that have a [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) will have it called when the program terminates.
 
 ### Usage Example
 ```
