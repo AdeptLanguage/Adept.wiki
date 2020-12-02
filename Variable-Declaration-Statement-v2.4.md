@@ -48,7 +48,7 @@ x, y, z float = 0.0f
 Although multiple variables can be declared on the same line, they all must share an initial value
 
 ### Disabling Zero-Initialization
-By default, variables are zero-initialized. If this behavior is undesired, you can set the initial value to `undef` in order to leave the memory uninitialized
+By default, variables are zero-initialized. If this behavior is undesired, you can set the initial value to [`undef`](undef-v2.4) in order to leave the memory uninitialized
 ```
 not_used_yet double = undef
 ```
