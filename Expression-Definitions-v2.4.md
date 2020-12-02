@@ -1,10 +1,12 @@
 # Expression Definitions
-Expressions can be given a name using the `define` keyword or with `==`
+Expressions can be given a name using the `define`
 ```
 define PI = 3.14159265
 
 TAU :: define = 6.2831853
-
+```
+#### Alternative Legacy Syntax (Only for global expression definitions)
+```
 ROOT2 == 1.4142135
 ```
 
