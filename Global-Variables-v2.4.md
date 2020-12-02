@@ -22,7 +22,7 @@ not_used_yet double = undef
 ### Deference
 Global variables that have a [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) will have it called when the program terminates.
 
-### POD Global Variable
+### POD Global Variables
 Global variables that are marked as [`POD`](POD-v2.4) (plain-old-data), are immune to [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) management procedures.
 ```
 manual_string POD String = "Hello World"
