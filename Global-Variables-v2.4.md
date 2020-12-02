@@ -14,7 +14,7 @@ target_fps int = 60
 ```
 
 ### Disabling Zero-Initialization
-By default, global variables are zero-initialized. If this behavior is undesired, you can set the initial value to `undef` in order to leave the memory uninitialized
+By default, global variables are zero-initialized. If this behavior is undesired, you can set the initial value to [`undef`](undef-v2.4) in order to leave the memory uninitialized
 ```
 not_used_yet double = undef
 ```
