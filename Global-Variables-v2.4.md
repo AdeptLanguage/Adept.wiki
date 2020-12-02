@@ -8,7 +8,7 @@ my_global_variable Type
 ```
 
 ### Initial Value
-Global variables can be given an initial value, which will be assigned at the beginning of the program
+Global variables can be given an initial value, which will be assigned at the beginning of the program.
 ```
 target_fps int = 60
 ```
