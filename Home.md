@@ -22,6 +22,7 @@
 - Meta Directives
 - Type Casting
 - Comments
+- Scope Rules
 - Compiler Overloads
 - Runtime Type Information
 - Standard Library
