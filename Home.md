@@ -14,7 +14,7 @@
 - [Namespaces](Namespaces-v2.4)
 - [Methods](Methods-v2.4)
 - [Expression Definitions](Expression-Definitions-v2.4)
-- Global Variables
+- [Global Variables](Global-Variables-v2.4)
 - Memory Management
 - [Conditionals](Conditional-Statements-v2.4)
 - Function Pointers
