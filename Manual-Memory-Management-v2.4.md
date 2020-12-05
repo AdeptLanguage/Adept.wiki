@@ -7,3 +7,5 @@ There are multiple tools that can be used to manually manage memory:
 - new
 - delete
 - defer
+
+See [new and delete](New-and-Delete-v2.4) for more information
