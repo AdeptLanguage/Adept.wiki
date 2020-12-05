@@ -6,3 +6,4 @@ There are multiple tools that can be used to manually manage memory:
 - free
 - new
 - delete
+- defer
