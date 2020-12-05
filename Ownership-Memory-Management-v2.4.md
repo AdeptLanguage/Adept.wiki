@@ -13,7 +13,7 @@ With some datatypes that use ownership-based memory management, ownership can be
 
 Some datatypes have a method named `clone()`, which can be used to duplicate the datatype. Some datatypes also have a method named `make()`, which will make a value into a duplicate if it doesn't already have ownership.
 
-### Implementation
+### Simple Implementation
 Datatypes that use ownership-based memory management often use the `2.4/Ownership.adept` enum to store an internal state indicating whether a value has responsibility over memory it has access to.
 
 ```
