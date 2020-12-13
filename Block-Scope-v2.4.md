@@ -27,17 +27,17 @@ func main {
     name String
     
     if true {
-        new_name String = scan("Enter your name: ")
+        user_input String = scan("Enter your name: ")
         
-        name = new_name // BAD!!!
+        name = user_input // BAD!!!
     }
     
     print(name)
 }
 ```
-will crash, since `new_name` is destroyed by the time we are trying to use the string view `name` which references `new_name`.
+will crash, since `user_input` is destroyed by the time we are trying to use the string view `name` which references `user_input`.
 
-This can easily be fixed by transferring ownership from `new_name` to `name`, so that the string data will outlive the scope of `new_name`. For [`String`](String-v2.4), we can use the `commit` method.
+This can easily be fixed by transferring ownership from `user_input` to `name`, so that the string data will outlive the scope of `user_input`. For [`String`](String-v2.4), we can use the `commit` method.
 ```
 import basics
 
@@ -45,9 +45,9 @@ func main {
     name String
     
     if true {
-        new_name String = scan("Enter your name: ")
+        user_input String = scan("Enter your name: ")
         
-        name = new_name.commit() // GOOD
+        name = user_input.commit() // GOOD
     }
     
     print(name)
