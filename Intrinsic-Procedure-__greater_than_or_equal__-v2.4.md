@@ -27,7 +27,7 @@ func letter(char_code ubyte) Letter {
     return l
 }
 
-func __less_than_or_equal__(lhs, rhs Letter) bool {
+func __greater_than_or_equal__(lhs, rhs Letter) bool {
     return lhs.char_code >= rhs.char_code
 }
 
