@@ -11,6 +11,7 @@
 - [Enums](Enums-v2.4)
 - [Aliases](Aliases-v2.4)
 - [Function Aliases](Function-Aliases-v2.4)
+- Import
 - [Namespaces](Namespaces-v2.4)
 - [Methods](Methods-v2.4)
 - [Expression Definitions](Expression-Definitions-v2.4)
