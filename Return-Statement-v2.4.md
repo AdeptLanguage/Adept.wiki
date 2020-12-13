@@ -8,4 +8,4 @@ return my_value
 In order to return a value from a function, the value must be of the same or similar type as the function’s return type
 
 ### Deference
-All `defer`ed statements will be unwound when reaching a `return` statement, just as if all parent scopes are closed
+All [`defer`](Defer-Statement-v2.4)ed statements will be unwound when reaching a `return` statement, just as if all parent scopes are closed
