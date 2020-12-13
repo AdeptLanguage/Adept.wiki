@@ -20,7 +20,7 @@
 - Function Pointers
 - Pragma Directives
 - Meta Directives
-- Type Casting
+- [Type Casting](Type-Casting-v2.4)
 - Comments
 - Scope Rules
 - Compiler Overloads
