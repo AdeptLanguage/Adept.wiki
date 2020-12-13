@@ -24,4 +24,4 @@ These procedures are meant to be defined by the programmer, in order to allow fo
 - [`__divide__`](Intrinsic-Procedure-__divide__-v2.4)
 - [`__modulus__`](Intrinsic-Procedure-__modulus__-v2.4)
 - [`__variadic_array__`](Intrinsic-Procedure-__variadic_array__-v2.4)
-- `__initializer_list__`
+- [`__initializer_list__`](Intrinsic-Procedure-__initializer_list__-v2.4)
