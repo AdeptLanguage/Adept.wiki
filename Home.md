@@ -23,7 +23,7 @@
 - [Type Casting](Type-Casting-v2.4)
 - Comments
 - [Scope Rules](Scope-Rules-v2.4)
-- Compiler Overloads
+- [Intrinsic Procedures](Intrinsic-Procedures-v2.4)
 - Runtime Type Information
 - Standard Library
 - Non-Adept Code
