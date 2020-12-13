@@ -11,13 +11,13 @@
 - [Enums](Enums-v2.4)
 - [Aliases](Aliases-v2.4)
 - [Function Aliases](Function-Aliases-v2.4)
-- Import
 - [Namespaces](Namespaces-v2.4)
 - [Methods](Methods-v2.4)
 - [Expression Definitions](Expression-Definitions-v2.4)
 - [Global Variables](Global-Variables-v2.4)
 - [Memory Management](Memory-Management-v2.4)
 - [Conditionals](Conditional-Statements-v2.4)
+- Imports
 - Function Pointers
 - Pragma Directives
 - Meta Directives
