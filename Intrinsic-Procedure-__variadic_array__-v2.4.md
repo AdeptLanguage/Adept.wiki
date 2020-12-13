@@ -13,4 +13,4 @@ where `$V` is the type that will be used for variadic arrays
 - `length` - Total number of variadic arguments
 - `_maybe_types` - Temporary stack allocated array of type `**AnyType`, will be null if RTTI is disabled
 
-This is usually not defined by the user, instead [`2.4/VariadicArray.adept`](Variadic-Array-v2.4) provides the common definition used by most programmers
+This is usually not defined by the user, instead [`2.4/VariadicArray.adept`](VariadicArray-v2.4) provides the common definition used by most programmers
