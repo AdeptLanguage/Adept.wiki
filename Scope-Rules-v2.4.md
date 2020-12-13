@@ -1,6 +1,6 @@
 # Scope Rules
 There are four main types of scopes:
-- Global scope
+- [Global scope](Global-Scope-v2.4)
 - Function scope
 - Block scope
 - Statement scope
