@@ -1,9 +1,9 @@
 # Scope Rules
 There are four main types of scopes:
-- [Global scope](Global-Scope-v2.4)
-- Function scope
-- Block scope
-- Statement scope
+- [Global Scope](Global-Scope-v2.4)
+- Function Scope
+- Block Scope
+- Statement Scope
 
 ### Scope Termination
 Scopes end when:
