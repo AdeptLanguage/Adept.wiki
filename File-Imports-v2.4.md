@@ -10,6 +10,8 @@ import “local_file.adept”
 import ‘local_file.adept’
 ```
 
+Attempts to import an already imported file are ignored
+
 ### Import Search Path
 By default, Adept will look for files inside the local directory and the global `import` folder
 
