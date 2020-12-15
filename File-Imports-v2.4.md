@@ -71,4 +71,4 @@ adept -std=2.3 main.adept
 ```
 pragma default_stdlib ‘2.4-custom-stdlib’
 ```
-See command line arguments and/or `pragma default_stdlib` for more information.
+See [command line arguments](Command-Line-Usage-v2.4) and/or `pragma default_stdlib` for more information.
