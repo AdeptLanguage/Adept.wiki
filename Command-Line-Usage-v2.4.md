@@ -251,3 +251,11 @@ This is equivalent to doing the following inside a source file:
 ```
 foreign "hello" library
 ```
+
+## `-std=`
+Sets the standard library folder
+```bash
+-std=<folder inside global import folder>
+adept -std=2.3
+```
+See `pragma default_stdlib` for equivalent pragma directive
