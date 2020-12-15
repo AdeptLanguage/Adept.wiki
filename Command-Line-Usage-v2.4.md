@@ -80,7 +80,7 @@ See packages section for more information
 Disables all compiler warnings.
 
 ```bash
-adept main.adept
+adept main.adept -w
 ```
 
 
