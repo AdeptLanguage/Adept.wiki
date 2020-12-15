@@ -64,9 +64,9 @@ Stblib Folder:	"/Users/isaac/Projects/Adept/bin/import/2.4"
 The standard library folder can be changed either with `-std=` or `pragma default_stdlib`.
 
 ```
-adept -std=my-custom-stdlib main.adept
+adept -std=2.3 main.adept
 ```
 ```
-pragma default_stdlib ‘my-custom-stdlib’
+pragma default_stdlib ‘2.4-custom-stdlib’
 ```
 See command line arguments and/or `pragma default_stdlib` for more information.
