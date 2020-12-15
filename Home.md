@@ -17,7 +17,7 @@
 - [Global Variables](Global-Variables-v2.4)
 - [Memory Management](Memory-Management-v2.4)
 - [Conditionals](Conditional-Statements-v2.4)
-- File Imports
+- [File Imports](File-Imports-v2.4)
 - Function Pointers
 - Pragma Directives
 - Meta Directives
