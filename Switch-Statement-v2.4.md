@@ -1,5 +1,5 @@
 # Switch Statement
-Switch statements are used execute one of many different blocks depending on a single value
+Switch statements are used to execute one of many different blocks depending on a single value
 ```
 switch integer_like {
 case 1
