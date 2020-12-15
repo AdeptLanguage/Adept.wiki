@@ -41,16 +41,28 @@ func greet(name String) {
 }
 ```
 
-### Standard Library Component Imports
-Components of the standard library can be imported without specifying a version by doing:
+### Standard Library Components
+Standard library components can be imported without specifying a version by doing:
 ```
-import captain
+import String
 ```
-When looking for standard library component, Adept will only search in the stdlib folder, which by default is the current version `2.4`.
 
-For example, the above would resolve to `2.4/captain.adept`
+### Standard Library Folder
+When looking for standard library component, only the standard library folder will be searched.
 
-The stdlib folder can be changed either with `-std=` or `pragma default_stdlib`.
+The default standard library folder is `2.4`. You can see where it lives on your system by running `adept --version` which will include your `Stblib Folder`.
+```
+Platform:     	MacOS
+
+Adept Build:	Adept 2.4 - Build Nov 24 2020 15:28:07 CDT
+Adept Version:	2.4
+Pkg Manager:	disabled
+
+Import Folder:	"/Users/isaac/Projects/Adept/bin/import/"
+Stblib Folder:	"/Users/isaac/Projects/Adept/bin/import/2.4"
+```
+The standard library folder can be changed either with `-std=` or `pragma default_stdlib`.
+
 ```
 adept -std=2.4-custom
 ```
