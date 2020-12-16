@@ -8,7 +8,7 @@ Every transcendent value is one of the following:
 - [`false`](transcendent-value-false-v2.4)
 - [integer value](transcendent-value-integer-v2.4)
 - [floating-point value](transcendent-value-float-v2.4)
-- string value
+- [string value](transcendent-value-string-v2.4)
 - transcendant variable
 
 ### Meta Expressions
