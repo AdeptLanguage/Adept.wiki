@@ -8,4 +8,4 @@ pragma compiler_supports '2.4'
 Versions are indicated by string literals.
 
 ### Difference from 'pragma compiler_version'
-This should only be used by ​libraries​. Use [​`compiler_version`](pragma-compiler_version-v2.4)​ instead when targeting which version of Adept to use for the entire project.
+`compiler_supports` should only be used by ​libraries​. Use [​`compiler_version`](pragma-compiler_version-v2.4)​ instead when targeting which version of Adept to use for the entire project.
