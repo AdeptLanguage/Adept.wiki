@@ -41,3 +41,5 @@ The value of a transcendent variable can be injected into source code using the 
 is_on_macos bool = #get __macos__
 use_fullscreen_window bool = #get fullscreen
 ```
+
+See [meta directives](Meta-Directives-v2.4) for more information
