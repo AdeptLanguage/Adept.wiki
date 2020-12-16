@@ -10,12 +10,20 @@ Meta directives can be used to invoke the preprocessor
 ```
 See [meta directives](Meta-Directives-v2.4) for a full list of meta directives
 
-# Transcendent Variables and Values
-Transcendent variables/values are values that only exist at compile-time.
+# Transcendent Values
+Transcendent values are values that are used by the preprocessor and only exist at compile-time.
 
-They can be used in combination with [meta directives](Meta-Directives-v2.4) to change which sections of code are compiled.
+They can be used in combination with [meta directives](Meta-Directives-v2.4) to interact with the preprocessor.
 ```
-should_use_libcurl
+#if include_secret_feature
+    // ...
+#end
+
+#set view_area 3.14159265 * view_radius ** 2
+
+#unless is_posix || has_pthread
+    // ...
+#end
 ```
 See [transcendent values](Transcendent-Values-v2.4) for more information
 
