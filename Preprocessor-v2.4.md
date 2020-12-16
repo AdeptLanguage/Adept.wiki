@@ -13,7 +13,7 @@ See [meta directives](Meta-Directives-v2.4) for a full list of meta directives
 # Transcendent Variables and Values
 Transcendent variables/values are values that only exist at compile-time.
 
-They can be used to change which sections of code are compiled.
+They can be used in combination with [meta directives](Meta-Directives-v2.4) to change which sections of code are compiled.
 ```
 should_use_libcurl
 ```
