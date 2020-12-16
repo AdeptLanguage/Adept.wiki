@@ -176,3 +176,16 @@ Gets the value of a transcendent variable and injects it into the surrounding co
 ```adept
 print(#get version_string)
 ```
+
+### #pragma
+Alternative syntax for pragma directives
+```adept
+#pragma compiler_supports '2.4'
+```
+
+### #import
+Alternative syntax for file imports
+```adept
+#import <basics>
+#import "greet.adept"
+```
