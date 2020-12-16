@@ -1,5 +1,5 @@
 # > Meta Expression
-Gets whether one [transcendent value](Transcendent-Values-v2.4) is greater than another. Results in a value of either [true](transcendent-value-true-v2.4) or [false](transcendent-value-false-v2.4).
+Gets whether one [transcendent value](Transcendent-Values-v2.4) is greater than another. Results in a value of either [`true`](transcendent-value-true-v2.4) or [`false`](transcendent-value-false-v2.4).
 ```
 name > "John"
 ```
