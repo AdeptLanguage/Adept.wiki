@@ -18,7 +18,7 @@
 - [Memory Management](Memory-Management-v2.4)
 - [Conditionals](Conditional-Statements-v2.4)
 - [File Imports](File-Imports-v2.4)
-- Function Pointers
+- [Function Pointers](Function-Pointers-v2.4)
 - Pragma Directives
 - Meta Directives
 - [Type Casting](Type-Casting-v2.4)
