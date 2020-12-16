@@ -20,6 +20,8 @@ See [meta expressions](Meta-Expressions-v2.4) for more information
 
 # Intrinsic Transcendent Variables
 The compiler defines some special transcendent variables
+- [`__compiler__`](transcendent-__compiler__-v2.4)
+- [`__compiler_version__`](transcendent-__compiler_version__-v2.4)
 - [`__windows__`](transcendent-__windows__-v2.4)
 - [`__macos__`](transcendent-__macos__-v2.4)
 - [`__unix__`](transcendent-__unix__-v2.4)
