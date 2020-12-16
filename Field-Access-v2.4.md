@@ -17,7 +17,7 @@ func main {
 ```
 
 ### Automatic Dereference
-When the `.` operator is used on pointer to struct types, no dereference is required:
+When the `.` operator is used on pointers to struct types, no dereference is required:
 ```
 point *Point = new Point
 defer delete point
