@@ -9,7 +9,7 @@ condition ? value1 : value2
 - The first and second value must be of similar types
 
 ### Short Circuiting
-One of the two possible values will be evaluated. If the condition is true, the first will be, otherwise the second will be. Never will both be.
+Only one of the two possible values will be evaluated. If the condition is true, the first will be, otherwise the second will be. Never will both be.
 
 ### Usage Example
 ```
