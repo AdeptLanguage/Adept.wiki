@@ -1,5 +1,5 @@
 # undef (transcendent value)
-`undef` is the value of transcendent variables that haven't been assigned a value
+`undef` is the value of [transcendent variables](transcendent-variable-v2.4) that haven't been assigned a value
 ```
 #print non_existent_transcendent_variable
 ```
