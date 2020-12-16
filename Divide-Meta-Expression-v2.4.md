@@ -5,7 +5,7 @@ Divides two [transcendent values](Transcendent-Values-v2.4)
 ```
 
 This table shows the resulting type for dividing two transcendent values
-| (A * B)     | A = Integer Value | A = Floating Point Value | A = String Value |
+| (A / B)     | A = Integer Value | A = Floating Point Value | A = String Value |
 | ----------- | ----------- | ----------- | ----------- |
 | B = Integer Value        | [Integer](transcendent-value-integer-v2.4) | [Floating Point](transcendent-value-float-v2.4) | [Floating Point](transcendent-value-float-v2.4) |
 | B = Floating Point Value | [Floating Point](transcendent-value-float-v2.4) | [Floating Point](transcendent-value-float-v2.4) | [Floating Point](transcendent-value-float-v2.4) |
