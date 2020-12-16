@@ -37,5 +37,5 @@ Hello Andy
 ### Usage
 Transcendent variables can be accessed by using their name inside of a meta expression
 ```
-#print build_string
+#print "Building in " + build_type + " mode"
 ```
