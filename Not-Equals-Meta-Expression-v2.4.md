@@ -1,5 +1,5 @@
 # != Meta Expression
-Gets whether two [transcendent values](Transcendent-Values-v2.4) are not equal. Results in a value of either true or false.
+Gets whether two [transcendent values](Transcendent-Values-v2.4) are not equal. Results in a value of either [`true`](transcendent-value-true-v2.4) or [`false`](transcendent-value-false-v2.4).
 ```
 name != "John"
 ```
