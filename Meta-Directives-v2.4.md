@@ -102,7 +102,7 @@ Conditionally compiles a section of code
 ```
 
 ### #elif
-Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met and the given condition is `true`
+Conditionally compiles a section of code if none of the previous `#if`/`#elif` conditions were met and the given condition is `true`
 
 ```adept
 #if condition1
