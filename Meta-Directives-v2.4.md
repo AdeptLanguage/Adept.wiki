@@ -1,0 +1,150 @@
+# Meta Directives
+Meta directives allow conditional compilation and basic compile-time computation.
+
+### Usage
+Meta directives start with a `#` followed by the directive and its parameters.
+
+```adept
+#directive // ... parameters ...
+```
+
+### Directives
+
+### #default
+Sets the value of a transcendent variable if it is undefined. Used to declare transcendent variables.
+
+```adept
+#default transcendent_variable value
+```
+
+#### #set
+Sets the value of a transcendent variable.
+
+```adept
+#set transcendent_variable value
+```
+
+#### #print
+Prints the value of a transcendent expression.
+
+```adept
+#print "Hello World!"
+#print "Welcome  + name
+```
+
+#### #print_error
+Prints the value of a transcendent expression as an error.
+
+```adept
+#print_error "Something went wrong"
+#print_error "Compilation failed due to " + fail_reason
+```
+
+#### #print_warning
+Prints the value of a transcendent expression as a warning.
+
+```adept
+#print_warning "Wet floor!"
+#print_warning "Assuming version to be " + version
+```
+
+#### #place
+Prints the value of a transcendent epression without a trailing newline.
+
+```adept
+#place "Hello World"
+#place "Welcome " + name
+```
+
+#### #place_error
+Prints the value of a transcendent expression without a trailing newline as an error.
+
+```adept
+#place_error "Something went wrong"
+#place_error "Compilation failed due to " + fail_reason
+```
+
+#### #place_warning
+Prints the value of a transcendent expression without a trailing newline as a warning.
+
+```adept
+#place_warning "Wet floor!"
+#place_warning "Assuming version to be " + version
+```
+
+#### #input
+Reads from standard input into a transcendent variable.
+
+```adept
+#input name
+```
+
+#### #halt
+Stops compilation.
+
+```adept
+#halt
+```
+
+#### #if
+Conditionally compiles a section of code.
+
+```adept
+#if condition
+    #print "condition is true"
+#end
+```
+
+#### #elif
+Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met and the given condition is `true`.
+
+```adept
+#if condition1
+    #print "condition1 is true"
+#elif condition2
+    #print "condition1 is false, but condition2 is true"
+#end
+```
+
+#### #else
+Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met.
+
+```adept
+#if condition1
+    #print "condition1 is true"
+#else
+    #print "condition1 is false"
+#end
+```
+
+#### #end
+Ends a meta conditional.
+
+```adept
+#if condition
+    #print "condition is true"
+#end
+```
+
+#### #unless
+Compiles a section of code if the condition given isn't `true`.
+
+```adept
+#unless condition
+    #print "condition is false"
+#end
+```
+
+#### #import
+Imports the value of a transcendent expression.
+
+```adept
+#import necessary_folder + "necessary.adept"
+```
+
+#### #get
+Gets the value of a transcendent variable and injects it into the surrounding code.
+
+```adept
+print(#get version_string)
+```
