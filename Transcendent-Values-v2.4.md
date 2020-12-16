@@ -2,10 +2,10 @@
 Transcendent values are values used by the [preprocessor](Preprocessor-v2.4) that only exist at compile-time
 
 Every transcendent value is one of the following:
-- `undef`
-- `null`
-- `true`
-- `false`
+- [`undef`](transcendent-value-undef-v2.4)
+- [`null`](transcendent-value-null-v2.4)
+- [`true`](transcendent-value-true-v2.4)
+- [`false`](transcendent-value-false-v2.4)
 - integer value
 - floating-point value
 - string value
