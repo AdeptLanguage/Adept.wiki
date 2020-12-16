@@ -1,7 +1,10 @@
 # pragma compiler_supports
-`pragma compiler_supports` is a [pragma directive](Pragma-Directives-v2.4) that's used to ensure that the compiler support a specific version.
+`pragma compiler_supports` is a [pragma directive](Pragma-Directives-v2.4) that's used to ensure that a particular version of Adept is supported by the current compiler.
 
 ```
 pragma compiler_supports '2.4'
 ```
 
+Versions are indicated by string literals.
+
+This should only be used by ​libraries​. Use [​`compiler_version`](pragma-compiler_version-v2.4)​ instead when targeting which version of Adept to use for the entire project.
