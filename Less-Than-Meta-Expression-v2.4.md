@@ -5,7 +5,7 @@ name < "John"
 ```
 
 This table shows what type is used to compare the two transcendent values
-| (A > B)     | A = Integer Value | A = Floating Point Value | A = String Value |
+| (A < B) compared as...     | A = Integer Value | A = Floating Point Value | A = String Value |
 | ----------- | ----------- | ----------- | ----------- |
 | B = Integer Value        | [Integer](transcendent-value-integer-v2.4) | [Floating Point](transcendent-value-float-v2.4) | [Integer](transcendent-value-integer-v2.4) |
 | B = Floating Point Value | [Floating Point](transcendent-value-float-v2.4) | [Floating Point](transcendent-value-float-v2.4) | [Floating Point](transcendent-value-float-v2.4) |
