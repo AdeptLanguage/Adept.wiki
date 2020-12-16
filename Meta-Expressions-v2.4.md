@@ -3,16 +3,16 @@ Meta expressions can be used to combine and operate on [transcendent values](Tra
 - [`+`](Add-Meta-Expression-v2.4)
 - [`-`](Subtract-Meta-Expression-v2.4)
 - [`*`](Multiply-Meta-Expression-v2.4)
-- `/`
-- `%`
-- `**`
-- `==`
-- `!=`
-- `>`
-- `>=`
-- `<`
-- `<=`
-- `!`
-- `&&`, `and`
-- `||`, `or`
-- `^`
+- [`/`](Divide-Meta-Expression-v2.4)
+- [`%`](Modulus-Meta-Expression-v2.4)
+- [`**`](Power-Meta-Expression-v2.4)
+- [`==`](Equals-Meta-Expression-v2.4)
+- [`!=`](Not-Equals-Meta-Expression-v2.4)
+- [`>`](Greater-Than-Meta-Expression-v2.4)
+- [`>=`](Greater-Than-Or-Equal-Meta-Expression-v2.4)
+- [`<`](Less-Than-Meta-Expression-v2.4)
+- [`<=`](Less-Than-Or-Equal-Meta-Expression-v2.4)
+- [`!`](Negate-Meta-Expression-v2.4)
+- [`&&`, `and`](And-Meta-Expression-v2.4)
+- [`||`, `or`](Or-Meta-Expression-v2.4)
+- [`^`](Xor-Meta-Expression-v2.4)
