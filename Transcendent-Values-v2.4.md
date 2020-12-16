@@ -31,7 +31,14 @@ Transcendent values can be combined and operated on using meta expressions
 - `^`
 
 # Intrinsic Transcendent Variables
-The compiler defines some special transcendent variables, which are computed each time they're used
+The compiler defines some special transcendent variables
+- `__windows__`
+- `__macos__`
+- `__unix__`
+- `__linux__`
+- `__little_endian__`
+- `__big_endian__`
+- `__endianness__`
 - `__typeinfo__`
 - `__no_typeinfo__`
 - `__file__`
@@ -39,4 +46,9 @@ The compiler defines some special transcendent variables, which are computed eac
 - `__column__`
 - `__randmax__`
 
-None of the above transcendent variables can be set by the programmer
+# Injecting Transcendent Values
+Some transcendent values can be injected into source code using the `#get` meta directive
+```
+is_on_macos bool = #get __macos__
+use_fullscreen_window bool = #get fullscreen
+```
