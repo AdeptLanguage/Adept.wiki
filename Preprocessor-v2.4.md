@@ -10,7 +10,7 @@ Meta directives can be used to invoke the preprocessor
 ```
 See [meta directives](Meta-Directives-v2.4) for a full list of meta directives
 
-# Transcendant Variables and Values
+# Transcendent Variables and Values
 Transcendant variables/values are values that only exist at compile-time.
 
 They can be used to change which sections of code are compiled.
