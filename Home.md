@@ -20,7 +20,7 @@
 - [File Imports](File-Imports-v2.4)
 - [Function Pointers](Function-Pointers-v2.4)
 - [Pragma Directives](Pragma-Directives-v2.4)
-- [Meta Directives](Meta-Directives-v2.4)
+- [Preprocessor](Preprocessor-v2.4)
 - [Type Casting](Type-Casting-v2.4)
 - Comments
 - [Scope Rules](Scope-Rules-v2.4)
