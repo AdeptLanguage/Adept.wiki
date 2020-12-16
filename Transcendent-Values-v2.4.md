@@ -6,8 +6,8 @@ Every transcendent value is one of the following:
 - [`null`](transcendent-value-null-v2.4)
 - [`true`](transcendent-value-true-v2.4)
 - [`false`](transcendent-value-false-v2.4)
-- integer value
-- floating-point value
+- [integer value](transcendent-value-integer-v2.4)
+- [floating-point value](transcendent-value-float-v2.4)
 - string value
 - transcendant variable
 
