@@ -44,7 +44,7 @@ Until the [`idx`](idx-v2.4) of the `each-in` loop reaches or exceeds the specifi
 By default, the count expression and array value are re-evaluated before each iteration.
 
 
-If this is undesired, it can be disabled by inserting the `static` keyword after `in`. When `each ElementType in static` is used, then the count expression and array value will both only be evaluated once.
+If this is undesired, it can be disabled by inserting the `static` keyword after `in`. When `each ElementType in static` is used, the count expression and array value will both only be evaluated once.
 ```
 each String in static getNames() {
     print("Hello " + it + "!")
