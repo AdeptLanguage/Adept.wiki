@@ -13,22 +13,10 @@ Every transcendent value is one of the following:
 
 ### Meta Expressions
 Transcendent values can be combined and operated on using meta expressions
-- `+`
-- `-`
-- `*`
-- `/`
-- `%`
-- `**`
-- `==`
-- `!=`
-- `>`
-- `>=`
-- `<`
-- `<=`
-- `!`
-- `&&`, `and`
-- `||`, `or`
-- `^`
+```
+3.14159265 * view_radius ** 2
+```
+See [meta expressions](Meta-Expressions-v2.4) for more information
 
 # Intrinsic Transcendent Variables
 The compiler defines some special transcendent variables
