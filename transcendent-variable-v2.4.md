@@ -37,5 +37,5 @@ Hello Andy
 ### Usage
 Transcendent variables can be accessed by using their name inside of a meta expression
 ```
-#print "Building in " + build_type + " mode"
+#print "Building with assets path: " + assets_path
 ```
