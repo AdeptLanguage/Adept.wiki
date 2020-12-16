@@ -10,21 +10,27 @@ Meta directives start with a `#` followed by the directive and its parameters.
 
 ### Directives
 
+### #define
+Defines a transcendent variable with an initial value
+```
+#define enable_secret_feature true
+```
+
 ### #default
-Sets the value of a transcendent variable if it is undefined. Used to declare transcendent variables.
+Sets the value of a transcendent variable if it's undefined
 
 ```adept
 #default transcendent_variable value
 ```
 
-#### #set
+### #set
 Sets the value of a transcendent variable.
 
 ```adept
 #set transcendent_variable value
 ```
 
-#### #print
+### #print
 Prints the value of a transcendent expression.
 
 ```adept
@@ -32,7 +38,7 @@ Prints the value of a transcendent expression.
 #print "Welcome  + name
 ```
 
-#### #print_error
+### #print_error
 Prints the value of a transcendent expression as an error.
 
 ```adept
@@ -40,7 +46,7 @@ Prints the value of a transcendent expression as an error.
 #print_error "Compilation failed due to " + fail_reason
 ```
 
-#### #print_warning
+### #print_warning
 Prints the value of a transcendent expression as a warning.
 
 ```adept
@@ -48,7 +54,7 @@ Prints the value of a transcendent expression as a warning.
 #print_warning "Assuming version to be " + version
 ```
 
-#### #place
+### #place
 Prints the value of a transcendent epression without a trailing newline.
 
 ```adept
@@ -56,7 +62,7 @@ Prints the value of a transcendent epression without a trailing newline.
 #place "Welcome " + name
 ```
 
-#### #place_error
+### #place_error
 Prints the value of a transcendent expression without a trailing newline as an error.
 
 ```adept
@@ -64,7 +70,7 @@ Prints the value of a transcendent expression without a trailing newline as an e
 #place_error "Compilation failed due to " + fail_reason
 ```
 
-#### #place_warning
+### #place_warning
 Prints the value of a transcendent expression without a trailing newline as a warning.
 
 ```adept
@@ -72,21 +78,21 @@ Prints the value of a transcendent expression without a trailing newline as a wa
 #place_warning "Assuming version to be " + version
 ```
 
-#### #input
+### #input
 Reads from standard input into a transcendent variable.
 
 ```adept
 #input name
 ```
 
-#### #halt
+### #halt
 Stops compilation.
 
 ```adept
 #halt
 ```
 
-#### #if
+### #if
 Conditionally compiles a section of code.
 
 ```adept
@@ -95,7 +101,7 @@ Conditionally compiles a section of code.
 #end
 ```
 
-#### #elif
+### #elif
 Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met and the given condition is `true`.
 
 ```adept
@@ -106,7 +112,7 @@ Conditionally compiles a section of code if none of the previous `if`/`elif` con
 #end
 ```
 
-#### #else
+### #else
 Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met.
 
 ```adept
@@ -117,7 +123,7 @@ Conditionally compiles a section of code if none of the previous `if`/`elif` con
 #end
 ```
 
-#### #end
+### #end
 Ends a meta conditional.
 
 ```adept
@@ -126,7 +132,7 @@ Ends a meta conditional.
 #end
 ```
 
-#### #unless
+### #unless
 Compiles a section of code if the condition given isn't `true`.
 
 ```adept
@@ -135,14 +141,14 @@ Compiles a section of code if the condition given isn't `true`.
 #end
 ```
 
-#### #import
+### #import
 Imports the value of a transcendent expression.
 
 ```adept
 #import necessary_folder + "necessary.adept"
 ```
 
-#### #get
+### #get
 Gets the value of a transcendent variable and injects it into the surrounding code.
 
 ```adept
