@@ -22,7 +22,7 @@
 - [Pragma Directives](Pragma-Directives-v2.4)
 - [Preprocessor](Preprocessor-v2.4)
 - [Type Casting](Type-Casting-v2.4)
-- Comments
+- [Comments](Comments-v2.4)
 - [Scope Rules](Scope-Rules-v2.4)
 - [Intrinsic Procedures](Intrinsic-Procedures-v2.4)
 - [Runtime Type Information](Runtime-Type-Information-v2.4)
