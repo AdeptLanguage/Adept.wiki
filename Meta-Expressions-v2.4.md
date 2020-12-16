@@ -1,0 +1,18 @@
+# Meta Expressions
+Meta expressions can be used to combine and operate on [transcendent values](Transcendent-Values-v2.4)
+- `+`
+- `-`
+- `*`
+- `/`
+- `%`
+- `**`
+- `==`
+- `!=`
+- `>`
+- `>=`
+- `<`
+- `<=`
+- `!`
+- `&&`, `and`
+- `||`, `or`
+- `^`
