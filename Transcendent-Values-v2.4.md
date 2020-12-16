@@ -45,6 +45,7 @@ The compiler defines some special transcendent variables
 - `__line__`
 - `__column__`
 - `__randmax__`
+- `__stdlib__`
 
 # Injecting Transcendent Values
 The value of a transcendent variable can be injected into source code using the `#get` meta directive
