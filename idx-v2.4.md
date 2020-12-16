@@ -1,5 +1,5 @@
 # Idx
-[`idx`](idx-v2.4) is a variable created by the compiler, which is a mutable reference to the current iteration index within `repeat` and `each-in` loops
+[`idx`](idx-v2.4) is a variable created by the compiler, which is a mutable reference to the current iteration index within [`repeat`](Repeat-Statement-v2.4) and [`each-in`](Each-in-Statement-v2.4) loops
 ```
 repeat 10 {
     print(idx)
