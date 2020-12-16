@@ -1,0 +1,12 @@
+# + Meta Expression
+Adds or concatenates two [transcendent values](Transcendent-Values-v2.4)
+```
+12345 + 3.14159
+```
+
+This table shows the resulting type for adding two transcendent values
+| (A + B)     | A = Integer Value | A = Floating Point Value | A = String Value |
+| ----------- | ----------- | ----------- | ----------- |
+| B = Integer Value        | [Integer](transcendent-value-integer-v2.4) | [Floating Point](transcendent-value-float-v2.4) | [String](transcendent-value-string-v2.4) |
+| B = Floating Point Value | [Floating Point](transcendent-value-float-v2.4) | [Floating Point](transcendent-value-float-v2.4) | [String](transcendent-value-string-v2.4) |
+| B = String Value         | [Integer](transcendent-value-integer-v2.4)        | [Floating Point](transcendent-value-float-v2.4) | [String](transcendent-value-string-v2.4) |
