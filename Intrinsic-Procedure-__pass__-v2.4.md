@@ -9,7 +9,7 @@ func __pass__(value POD TheType) TheType {
 }
 ```
 
-By default, children of struct-like values will automatically have their `__pass__` function called within the parent `__pass__` function. If this behavior is undesired, then it can be disabled by throwing the `verbatim` keyword out in front of the parent's declaration.
+By default, children of struct-like values will automatically have their `__pass__` function called within the parent `__pass__` function. If this behavior is undesired, then it can be disabled by throwing the `verbatim` keyword out in front of the parent's `__pass__` declaration.
 ```
 struct Bomb ()
 struct Bomber (a, b, c, d, e, f, g Bomb)
