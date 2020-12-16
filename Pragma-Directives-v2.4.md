@@ -1,7 +1,7 @@
 # Pragma Directives
 Pragma directives can be used to configure compiler settings
 
-- `pragma __builtin_warn_bad_printf_format`
+- [`pragma __builtin_warn_bad_printf_format`](pragma-__builtin_warn_bad_printf_format-v2.4)
 - `pragma compiler_supports`
 - `pragma compiler_version`
 - `pragma default_stdlib`
