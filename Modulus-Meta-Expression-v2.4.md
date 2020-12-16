@@ -1,7 +1,7 @@
 # % Meta Expression
 Gets the remainder of two [transcendent values](Transcendent-Values-v2.4)
 ```
-12345 / 3.14159
+12345 % 3.14159
 ```
 
 This table shows the resulting type for performing the modulo operation two transcendent values
