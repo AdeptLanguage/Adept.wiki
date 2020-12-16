@@ -6,7 +6,7 @@ Every transcendent value is one of the following:
 - `null`
 - `true`
 - `false`
-- integer
+- integer value
 - floating-point value
 - string value
 - transcendant variable
