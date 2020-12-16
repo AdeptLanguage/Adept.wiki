@@ -7,6 +7,7 @@
 undef
 ```
 
+### undef vs null
 `undef` should NOT be assigned to transcendent variables by the programmer, instead [`null`](transcendent-value-null-v2.4) should be used
 ```
 #set has_feature undef // BAD
