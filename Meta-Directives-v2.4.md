@@ -1,8 +1,8 @@
 # Meta Directives
-Meta directives allow conditional compilation and basic compile-time computation.
+Meta directives allow conditional compilation and basic compile-time computation
 
 ### Usage
-Meta directives start with a `#` followed by the directive and its parameters.
+Meta directives start with a `#` followed by the directive and its parameters
 
 ```adept
 #directive // ... parameters ...
@@ -24,14 +24,14 @@ Sets the value of a transcendent variable if it's undefined
 ```
 
 ### #set
-Sets the value of a transcendent variable.
+Sets the value of a transcendent variable
 
 ```adept
 #set transcendent_variable value
 ```
 
 ### #print
-Prints the value of a transcendent expression.
+Prints the value of a transcendent expression
 
 ```adept
 #print "Hello World!"
@@ -39,7 +39,7 @@ Prints the value of a transcendent expression.
 ```
 
 ### #print_error
-Prints the value of a transcendent expression as an error.
+Prints the value of a transcendent expression as an error
 
 ```adept
 #print_error "Something went wrong"
@@ -47,7 +47,7 @@ Prints the value of a transcendent expression as an error.
 ```
 
 ### #print_warning
-Prints the value of a transcendent expression as a warning.
+Prints the value of a transcendent expression as a warning
 
 ```adept
 #print_warning "Wet floor!"
@@ -55,7 +55,7 @@ Prints the value of a transcendent expression as a warning.
 ```
 
 ### #place
-Prints the value of a transcendent epression without a trailing newline.
+Prints the value of a transcendent epression without a trailing newline
 
 ```adept
 #place "Hello World"
@@ -63,7 +63,7 @@ Prints the value of a transcendent epression without a trailing newline.
 ```
 
 ### #place_error
-Prints the value of a transcendent expression without a trailing newline as an error.
+Prints the value of a transcendent expression without a trailing newline as an error
 
 ```adept
 #place_error "Something went wrong"
@@ -71,7 +71,7 @@ Prints the value of a transcendent expression without a trailing newline as an e
 ```
 
 ### #place_warning
-Prints the value of a transcendent expression without a trailing newline as a warning.
+Prints the value of a transcendent expression without a trailing newline as a warning
 
 ```adept
 #place_warning "Wet floor!"
@@ -79,7 +79,7 @@ Prints the value of a transcendent expression without a trailing newline as a wa
 ```
 
 ### #input
-Reads from standard input into a transcendent variable.
+Reads from standard input into a transcendent variable
 
 ```adept
 #input name
@@ -93,7 +93,7 @@ Stops compilation.
 ```
 
 ### #if
-Conditionally compiles a section of code.
+Conditionally compiles a section of code
 
 ```adept
 #if condition
@@ -102,7 +102,7 @@ Conditionally compiles a section of code.
 ```
 
 ### #elif
-Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met and the given condition is `true`.
+Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met and the given condition is `true`
 
 ```adept
 #if condition1
@@ -113,7 +113,7 @@ Conditionally compiles a section of code if none of the previous `if`/`elif` con
 ```
 
 ### #else
-Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met.
+Conditionally compiles a section of code if none of the previous `if`/`elif` conditions were met
 
 ```adept
 #if condition1
@@ -124,7 +124,7 @@ Conditionally compiles a section of code if none of the previous `if`/`elif` con
 ```
 
 ### #end
-Ends a meta conditional.
+Ends a meta conditional
 
 ```adept
 #if condition
@@ -133,7 +133,7 @@ Ends a meta conditional.
 ```
 
 ### #unless
-Compiles a section of code if the condition given isn't `true`.
+Compiles a section of code if the condition given isn't `true`
 
 ```adept
 #unless condition
@@ -142,7 +142,7 @@ Compiles a section of code if the condition given isn't `true`.
 ```
 
 ### #import
-Imports the value of a transcendent expression.
+Imports the value of a transcendent expression
 
 ```adept
 #import necessary_folder + "necessary.adept"
@@ -171,7 +171,7 @@ main.adept:2:1: warning: Missing information
 ```
 
 ### #get
-Gets the value of a transcendent variable and injects it into the surrounding code.
+Gets the value of a transcendent variable and injects it into the surrounding code
 
 ```adept
 print(#get version_string)
