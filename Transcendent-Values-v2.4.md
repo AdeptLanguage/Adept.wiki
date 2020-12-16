@@ -20,20 +20,20 @@ See [meta expressions](Meta-Expressions-v2.4) for more information
 
 # Intrinsic Transcendent Variables
 The compiler defines some special transcendent variables
-- `__windows__`
-- `__macos__`
-- `__unix__`
-- `__linux__`
-- `__little_endian__`
-- `__big_endian__`
-- `__endianness__`
-- `__typeinfo__`
-- `__no_typeinfo__`
-- `__file__`
-- `__line__`
-- `__column__`
-- `__randmax__`
-- `__stdlib__`
+- [`__windows__`](transcendent-__windows__-v2.4)
+- [`__macos__`](transcendent-__macos__-v2.4)
+- [`__unix__`](transcendent-__unix__-v2.4)
+- [`__linux__`](transcendent-__linux__-v2.4)
+- [`__little_endian__`](transcendent-__little_endian__-v2.4)
+- [`__big_endian__`](transcendent-__big_endian__-v2.4)
+- [`__endianness__`](transcendent-__endianness__-v2.4)
+- [`__typeinfo__`](transcendent-__typeinfo__-v2.4)
+- [`__no_typeinfo__`](transcendent-__no_typeinfo__-v2.4)
+- [`__file__`](transcendent-__file__-v2.4)
+- [`__line__`](transcendent-__line__-v2.4)
+- [`__column__`](transcendent-__column__-v2.4)
+- [`__stdlib__`](transcendent-__stdlib__-v2.4)
+- [`__randmax__`](transcendent-__randmax__-v2.4)
 
 # Injecting Transcendent Values
 The value of a transcendent variable can be injected into source code using the `#get` meta directive
