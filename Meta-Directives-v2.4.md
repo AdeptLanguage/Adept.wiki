@@ -162,11 +162,11 @@ main.adept:2:1: error: Requirements not met!
 ### #warning
 Raises a warning (with a code snippet)
 ```adept
-#warning "Missing information, guessing system information"
+#warning "Missing information"
 ```
 ```
-main.adept:2:1: warning: Missing information, guessing system information
-  2| #warning "Missing information, guessing system information"
+main.adept:2:1: warning: Missing information
+  2| #warning "Missing information"
      ^^^^^^^^
 ```
 
