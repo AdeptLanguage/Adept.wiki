@@ -9,7 +9,7 @@ Every transcendent value is one of the following:
 - [integer value](transcendent-value-integer-v2.4)
 - [floating-point value](transcendent-value-float-v2.4)
 - [string value](transcendent-value-string-v2.4)
-- transcendant variable
+- [transcendant variable](transcendent-value-variable-v2.4)
 
 ### Meta Expressions
 Transcendent values can be combined and operated on using meta expressions
