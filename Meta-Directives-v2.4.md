@@ -148,6 +148,28 @@ Imports the value of a transcendent expression.
 #import necessary_folder + "necessary.adept"
 ```
 
+### #error
+Raises an error (with a code snippet) and halts compilation
+```adept
+#error "Requirements not met!"
+```
+```
+main.adept:2:1: error: Requirements not met!
+  2| #error "Requirements not met!"
+     ^^^^^^
+```
+
+### #warning
+Raises a warning (with a code snippet)
+```adept
+#warning "Missing information, guessing system information"
+```
+```
+main.adept:2:1: warning: Missing information, guessing system information
+  2| #warning "Missing information, guessing system information"
+     ^^^^^^^^
+```
+
 ### #get
 Gets the value of a transcendent variable and injects it into the surrounding code.
 
