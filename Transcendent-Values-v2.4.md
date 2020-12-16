@@ -1,5 +1,5 @@
 # Transcendent Values
-Transcendent values are values that only exist at compile-time
+Transcendent values are values that only exist at compile-time within meta expressions
 - `undef` transcendant value
 - `null` transcendant value
 - `true` transcendant value
