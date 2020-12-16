@@ -12,4 +12,4 @@ The `*` operator is used for dereferencing pointer values.
 ```
 
 ### Other Uses
-The `*` operator has other uses, such as in pointer types, and the [multiplication operator](Multiply-Operator-v2.4).
+The `*` operator has other uses, such as in [pointer types](Pointer-Type-v2.4), and the [multiplication operator](Multiply-Operator-v2.4).
