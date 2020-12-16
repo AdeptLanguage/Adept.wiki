@@ -4,7 +4,7 @@ Subtracts two transcendent [transcendent values](Transcendent-Values-v2.4)
 12345 - 3.14159
 ```
 
-This table shows the resulting type for adding two transcendent values
+This table shows the resulting type for subtracting two transcendent values
 | (A - B)     | A = Integer Value | A = Floating Point Value | A = String Value |
 | ----------- | ----------- | ----------- | ----------- |
 | B = Integer Value        | [Integer](transcendent-value-integer-v2.4) | [Floating Point](transcendent-value-float-v2.4) | [Floating Point](transcendent-value-float-v2.4) |
