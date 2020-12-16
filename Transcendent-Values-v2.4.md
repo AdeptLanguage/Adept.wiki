@@ -1,12 +1,14 @@
 # Transcendent Values
-Transcendent values are values that only exist at compile-time within meta expressions
-- `undef` transcendant value
-- `null` transcendant value
-- `true` transcendant value
-- `false` transcendant value
-- integer transcendant value
-- floating-point transcendant value
-- string transcendant value
+Transcendent values are values used by the [preprocessor](Preprocessor-v2.4) that only exist at compile-time
+
+Every transcendent value is one of the following:
+- `undef`
+- `null`
+- `true`
+- `false`
+- integer
+- floating-point value
+- string value
 - transcendant variable
 
 ### Meta Expressions
@@ -36,4 +38,5 @@ The compiler defines some special transcendent variables, which are computed eac
 - `__line__`
 - `__column__`
 - `__randmax__`
-They cannot be set by the programmer
+
+None of the above transcendent variables can be set by the programmer
