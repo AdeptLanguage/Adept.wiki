@@ -1,5 +1,5 @@
 # Meta Directives
-Meta directives allow conditional compilation and basic compile-time computation
+Meta directives allow for conditional compilation and basic compile-time computation
 
 ### Usage
 Meta directives start with a `#` followed by the directive and its parameters
