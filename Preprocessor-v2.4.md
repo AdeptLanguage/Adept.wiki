@@ -11,7 +11,7 @@ Meta directives can be used to invoke the preprocessor
 See [meta directives](Meta-Directives-v2.4) for a full list of meta directives
 
 # Transcendent Values
-Transcendent values are values that are used by the preprocessor and only exist at compile-time.
+[Transcendent values](Transcendent-Values-v2.4) are values that are used by the preprocessor and only exist at compile-time.
 
 They can be used in combination with [meta directives](Meta-Directives-v2.4) to interact with the preprocessor.
 ```
