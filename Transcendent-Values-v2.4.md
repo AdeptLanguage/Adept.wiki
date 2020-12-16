@@ -47,7 +47,7 @@ The compiler defines some special transcendent variables
 - `__randmax__`
 
 # Injecting Transcendent Values
-Some transcendent values can be injected into source code using the `#get` meta directive
+The value of a transcendent variable can be injected into source code using the `#get` meta directive
 ```
 is_on_macos bool = #get __macos__
 use_fullscreen_window bool = #get fullscreen
