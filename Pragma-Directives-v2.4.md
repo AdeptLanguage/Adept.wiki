@@ -5,7 +5,7 @@ Pragma directives can be used to configure compiler settings
 - [`pragma compiler_supports`](pragma-compiler_supports-v2.4)
 - [`pragma compiler_version`](pragma-compiler_version-v2.4)
 - [`pragma default_stdlib`](pragma-default_stdlib-v2.4)
-- `pragma deprecated`
+- [`pragma deprecated`](pragma-depreceated-v2.4)
 - `pragma disable_warnings`
 - `pragma enable_warnings`
 - `pragma entry_point`
