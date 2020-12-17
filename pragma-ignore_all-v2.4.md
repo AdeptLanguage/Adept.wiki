@@ -5,4 +5,4 @@
 pragma ignore_all
 ```
 
-See `--ignore-all` in [command-line usage](Command-Line-Usage-v2.4) for command-line argument
+See `--ignore-all` in [command-line usage](Command-Line-Usage-v2.4) for compiler argument
