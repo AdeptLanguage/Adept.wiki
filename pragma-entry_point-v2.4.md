@@ -16,3 +16,5 @@ func myEntryPoint {
     print("Hello World!")
 }
 ```
+
+See `--entry` in [command-line usage](Command-Line-Usage-v2.4) for compiler argument
