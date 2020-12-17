@@ -4,3 +4,5 @@
 ```
 pragma enable_warnings
 ```
+
+Warnings are enabled by default, but this directive can counteract [`pragma disable_warnings`](pragma-disable_warnings-v2.4)
