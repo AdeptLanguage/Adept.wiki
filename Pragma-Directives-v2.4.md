@@ -32,7 +32,7 @@ Pragma directives can be used to configure compiler settings
 - `pragma short_warnings`
 - `pragma unsafe_meta`
 - `pragma unsafe_new`
-- `pragma unsupported`
+- [`pragma unsupported`](pragma-unsupported-v2.4)
 - `pragma warn_as_error`
 - `pragma warn_short`
 - `pragma windows_only`
