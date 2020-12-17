@@ -10,7 +10,7 @@ Pragma directives can be used to configure compiler settings
 - [`pragma enable_warnings`](pragma-enable_warnings-v2.4)
 - [`pragma entry_point`](pragma-entry_point-v2.4)
 - [`pragma help`](pragma-help-v2.4)
-- `pragma ignore_all`
+- [`pragma ignore_all`](pragma-ignore_all-v2.4)
 - `pragma ignore_deprecation`
 - `pragma ignore_early_return`
 - `pragma ignore_obsolete`
