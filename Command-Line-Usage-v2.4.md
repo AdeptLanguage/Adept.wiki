@@ -219,6 +219,7 @@ adept main.adept --ignore-early-return # Ignore statements after 'return' warnin
 adept main.adept --ignore-obsolete # Ignore warnings from using obsolete features
 adept main.adept --ignore-partial-support # Ignore partial compiler support warning
 adept main.adept --ignore-unrecognized-directives # Ignore "bad" pragma directives
+adept main.adept --ignore-unused # Ignore used variables
 ```
 
 See `pragma ignore_*` for equivalent pragma directives
