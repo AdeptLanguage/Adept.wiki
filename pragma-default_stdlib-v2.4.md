@@ -6,3 +6,5 @@ pragma default_stdlib '2.2'
 ```
 
 See [file imports](File-Imports-v2.4) for more information
+
+See `--std=` in [command-line usage](Command-Line-Usage-v2.4) for compiler argument
