@@ -8,7 +8,7 @@ Pragma directives can be used to configure compiler settings
 - [`pragma deprecated`](pragma-depreceated-v2.4)
 - [`pragma disable_warnings`](pragma-disable_warnings-v2.4)
 - [`pragma enable_warnings`](pragma-enable_warnings-v2.4)
-- `pragma entry_point`
+- [`pragma entry_point`](pragma-entry_point-v2.4)
 - `pragma help`
 - `pragma ignore_all`
 - `pragma ignore_deprecation`
