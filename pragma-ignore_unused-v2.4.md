@@ -10,5 +10,5 @@ See `--ignore-unused` in [command-line usage](Command-Line-Usage-v2.4) for compi
 ### Other Methods
 Specific unused variable warnings can be ignored by prefixing the unused variable with an underscore
 ```
-_my_unused_variable
+_my_unused_variable int
 ```
