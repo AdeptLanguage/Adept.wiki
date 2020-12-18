@@ -138,7 +138,7 @@ See `pragma no_undef` for equivalent pragma directive
 
 ## --unsafe-meta
 
-Disables the requirement for transcendent variables to be declared using #default before they are used.
+Disables the requirement for transcendent variables to be defined before being used.
 
 ```bash
 adept main.adept --unsafe-meta
