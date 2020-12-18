@@ -169,6 +169,12 @@ Whenever a null pointer is dereferenced, used, or accessed, a runtime error will
 
 See `pragma null_checks` for equivalent pragma directive
 
+## --fussy
+Enables typically insignificant warnings
+```bash
+adept --fussy
+```
+
 ## --entry
 Sets the entry point of the program
 
@@ -260,3 +266,27 @@ Sets the standard library folder
 adept -std=2.3
 ```
 See `pragma default_stdlib` for equivalent pragma directive
+
+## -Werror
+Turns all warnings into errors
+```bash
+adept -Werror
+```
+
+## --short-warnings
+Disables code fragments for warnings
+```bash
+adept --short-warnings
+```
+
+## --windows
+Cross compile to Windows (Requires cross-compilation extension, only available for MacOS to Windows)
+```
+adept --windows
+```
+
+## --macos
+Cross compile to MacOS (Only results in object file, linking must be done manually)
+```
+adept --macos
+```
