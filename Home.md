@@ -26,8 +26,7 @@
 - [Scope Rules](Scope-Rules-v2.4)
 - [Intrinsic Procedures](Intrinsic-Procedures-v2.4)
 - [Runtime Type Information](Runtime-Type-Information-v2.4)
-- Standard Library
-- Non-Adept Code
+- Foreign Function Interface
 
 ## Changes since Adept 2.3
 - Added namespaces
