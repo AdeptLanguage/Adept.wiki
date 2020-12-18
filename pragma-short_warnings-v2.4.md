@@ -1,7 +1,7 @@
-# pragma search_path
-`pragma search_path` is a [pragma directive](Pragma-Directives-v2.4) that adds a directory to [import search path](Import-Search-Path-v2.4)
+# pragma short_warnings
+`pragma short_warnings` is a [pragma directive](Pragma-Directives-v2.4) that disables code fragments for warnings
 ```
-pragma search_path '~/common_adept_files/'
+pragma short_warnings
 ```
 
-See `-I` in [command-line usage](Command-Line-Usage-v2.4) for compiler argument
+See `--short-warnings` in [command-line usage](Command-Line-Usage-v2.4) for compiler argument
