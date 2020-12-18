@@ -35,4 +35,4 @@ Pragma directives can be used to configure compiler settings
 - [`pragma unsupported`](pragma-unsupported-v2.4)
 - `pragma warn_as_error`
 - `pragma warn_short`
-- `pragma windows_only`
+- [`pragma windows_only`](pragma-windows_only-v2.4)
