@@ -7,3 +7,5 @@ In order to use the standard library, all you have to do is clone the `AdeptImpo
 - `git clone https://github.com/IsaacShelton/AdeptImport`
 - `mv AdeptImport import` (For Unix)
 - `rename AdeptImport import` (For Windows)
+
+Where `bin` is the folder which the Adept executable resides in
