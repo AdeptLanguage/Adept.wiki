@@ -148,7 +148,7 @@ See `pragma unsafe_meta` for equivalent pragma directive
 
 ## --unsafe-new
 
-Disables the automatic zero-initialization of memory allocated with new.
+Disables the automatic zero-initialization of memory allocated with [`new`](new-v2.4).
 
 ```bash
 adept main.adept --unsafe-new
