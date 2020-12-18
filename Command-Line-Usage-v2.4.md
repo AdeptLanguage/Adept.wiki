@@ -117,14 +117,14 @@ Prints compiler version information
 
 ## --no-typeinfo
 
-Disables all runtime type information.
+Disables all [runtime type information](Runtime-Type-Information-v2.4).
 
 ```bash
 adept main.adept --no-typeinfo
 ```
 
 
-See runtime type information for more information
+See [runtime type information](Runtime-Type-Information-v2.4) for more information
 
 See [`pragma no_typeinfo`](pragma-no_typeinfo-v2.4) for equivalent pragma directive
 
