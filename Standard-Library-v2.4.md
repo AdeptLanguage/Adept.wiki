@@ -8,74 +8,74 @@ See [how to manually install the standard library](Standard-Library-Installation
 
 ## Documentation
 - `2.4/`
-  - `AABB.adept` (Generic Axis-Aligned Bounding Box)
-  - `Anything.adept`
-  - `Array.adept`
+  - `AABB.adept` - Generic Axis-Aligned Bounding Box
+  - `Anything.adept` - Value Capable of being Anything
+  - `Array.adept` - Minimal Array
   - `InitializerList.adept`
-  - `List.adept`
-  - `Matrix4f.adept`
-  - `Optional.adept`
-  - `Ownership.adept`
-  - `Pair.adept`
-  - `String.adept`
-  - `TypeInfo.adept`
+  - `List.adept` - Automatically Expanding List
+  - `Matrix4f.adept` - 4x4 Float Matrix
+  - `Optional.adept` - Standard Optional Wrapper
+  - `Ownership.adept` - Standard Ownership Enum
+  - `Pair.adept` - Pair and AsymmetricPair Structs
+  - `String.adept` - Standard String
+  - `TypeInfo.adept` - Experimental high-level RTTI
   - `VariadicArray.adept`
-  - `Vector2f.adept`
-  - `Vector3f.adept`
-  - `array_util.adept`
-  - `audio.adept`
-  - `basics.adept`
-  - `captain.adept`
-  - `cerrno.adept`
-  - `cmath.adept`
-  - `csignal.adept`
-  - `cstdlib.adept`
-  - `cstring.adept`
-  - `ctime.adept`
-  - `list_util.adept`
-  - `math.adept`
-  - `mt19937.adept`
-  - `parse.adept`
-  - `random.adept`
-  - `string_util.adept`
-  - `terminal.adept`
-  - `where.adept`
+  - `Vector2f.adept` - 2 Float Vector
+  - `Vector3f.adept` - 3 Float Vector
+  - `array_util.adept` - Array Utilities
+  - `audio.adept` - Cross-Platform Audio for .wav/.ogg
+  - `basics.adept` - Bundle of commonly-used files
+  - `captain.adept` - Easy to use 2D Graphics
+  - `cerrno.adept` - Superset of `sys/cerrno.adept` with friendlier functions
+  - `cmath.adept` - Superset of `sys/cmath.adept` with friendlier functions
+  - `csignal.adept` - Superset of `sys/csignal.adept` with friendlier functions
+  - `cstdlib.adept` - Superset of `sys/cstdlib.adept` with friendlier functions
+  - `cstring.adept` - Superset of `sys/cstring.adept` with friendlier functions
+  - `ctime.adept` - Superset of `sys/ctime.adept` with friendlier functions
+  - `list_util.adept` - List Utilities
+  - `math.adept` - Common Math Definitions
+  - `mt19937.adept` - MT19937 Pseudo Random Number Generator
+  - `parse.adept` - String Conversion Routines
+  - `random.adept` - Random Numbers
+  - `string_util.adept` - String Utilities
+  - `terminal.adept` - Terminal IO
+  - `where.adept` - Cross-platform way of getting Executable's Location
 - `alut/`
-  - `alut.adept`
+  - `alut.adept` - OpenAL Utility Toolkit Wrapper (Windows & MacOS)
 - `glfw/`
-  - `glfw.adept`
+  - `glfw.adept` - GLFW Wrapper
 - `machine/`
-  - `endian.adept`
+  - `endian.adept` - Endianness Utilities
 - `openal/`
-  - `openal.adept`
+  - `openal.adept` - OpenAL Wrapper
 - `opengl/`
-  - `opengl.adept`
+  - `opengl.adept` - OpenGL Wrapper
 - `posix/`
-  - `pthread.adept`
+  - `pthread.adept` - POSIX pthread_t Wrapper
 - `stb/`
-  - `image.adept`
-  - `vorbis.adept`
+  - `image.adept` - std_image Wrapper
+  - `vorbis.adept` - std_vorbis Wrapper
 - `sys/`
-  - `cerrno.adept`
-  - `cfloat.adept`
-  - `cmath.adept`
-  - `csignal.adept`
-  - `cstdio.adept`
-  - `cstdlib.adept`
-  - `cstring.adept`
-  - `ctime.adept`
+  - `cerrno.adept` - `<errno.h>` Definitions
+  - `cfloat.adept` - `<float.h>` Definitions
+  - `cmath.adept` - `<math.h>` Definitions
+  - `csignal.adept` - `<signal.h>` Definitions
+  - `cstdio.adept` - `<stdio.h>` Definitions
+  - `cstdlib.adept` - `<stdlib.h>` Definitions
+  - `cstring.adept` - `<string.h>` Definitions
+  - `ctime.adept` - `<time.h>` Definitions
 - `tinyobj/`
-  - `tinyobj.adept`
+  - `tinyobj.adept` - TinyOBJ Port
 - `unix/`
   - `arpa/`
-    - `inet.adept`
+    - `inet.adept` - `<arpa/inet.h>` Definitions
   - `netinet/`
-    - `in.adept`
-    - `tcp.adept`
+    - `in.adept` - `<netinet/in.h>` Definitions
+    - `tcp.adept` - `<netinet/tcp.h>` Definitions
   - `sys/`
-    - `ioctl.adept`
-    - `select.adept`
-    - `socket.adept`
+    - `ioctl.adept` - `<sys/ioctl.h>` Definitions
+    - `select.adept` - `<sys/select.h>` Definitions
+    - `socket.adept` - `<sys/socket.h>` Definitions
   - `dlfcn.adept`
   - `fd_set.adept`
   - `gid_t.adept`
