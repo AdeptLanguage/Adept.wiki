@@ -65,7 +65,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - `cstring.adept` - `<string.h>` Definitions
   - `ctime.adept` - `<time.h>` Definitions
 - `tinyobj/`
-  - `tinyobj.adept` - TinyOBJ Port
+  - `tinyobj.adept` - TinyOBJLoader-C Port
 - `unix/`
   - `arpa/`
     - `inet.adept` - `<arpa/inet.h>` Definitions
