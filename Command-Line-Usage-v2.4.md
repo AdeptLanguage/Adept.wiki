@@ -109,7 +109,7 @@ adept main.adept -O3
 
 Levels range from 0 being no optimizations, to 3 being aggressive optimizations.
 
-See [`pragma optimization`][pragma-optimization-v2.4) for equivalent pragma directive
+See [`pragma optimization`](pragma-optimization-v2.4) for equivalent pragma directive
 
 ## --version
 
@@ -126,7 +126,7 @@ adept main.adept --no-typeinfo
 
 See runtime type information for more information
 
-See [`pragma no_typeinfo`][pragma-no_typeinfo-v2.4) for equivalent pragma directive
+See [`pragma no_typeinfo`](pragma-no_typeinfo-v2.4) for equivalent pragma directive
 
 ## --no-undef
 
@@ -137,7 +137,7 @@ adept main.adept --no-undef
 ```
 
 
-See [`pragma no_undef`][pragma-no_undef-v2.4) for equivalent pragma directive
+See [`pragma no_undef`](pragma-no_undef-v2.4) for equivalent pragma directive
 
 ## --unsafe-meta
 
@@ -147,7 +147,7 @@ Disables the requirement for [transcendent variables](transcendent-variable-v2.4
 adept main.adept --unsafe-meta
 ```
 
-See [`pragma unsafe_meta`][pragma-unsafe_meta-v2.4) for equivalent pragma directive
+See [`pragma unsafe_meta`](pragma-unsafe_meta-v2.4) for equivalent pragma directive
 
 ## --unsafe-new
 
@@ -158,7 +158,7 @@ adept main.adept --unsafe-new
 ```
 
 
-See [`pragma unsafe_new`][pragma-unsafe_new-v2.4) for equivalent pragma directive
+See [`pragma unsafe_new`](pragma-unsafe_new-v2.4) for equivalent pragma directive
 
 ## --null-checks
 
@@ -170,7 +170,7 @@ adept main.adept --null-checks
 
 Whenever a null pointer is dereferenced, used, or accessed, a runtime error will be triggered.
 
-See [`pragma null_checks`][pragma-null_checks-v2.4) for equivalent pragma directive
+See [`pragma null_checks`](pragma-null_checks-v2.4) for equivalent pragma directive
 
 ## --fussy
 Enables typically insignificant warnings
@@ -186,7 +186,7 @@ Sets the entry point of the program
 adept --entry myFunction main.adept
 ```
 
-See [`pragma entry_point`][pragma-entry_point-v2.4) for equivalent pragma directive
+See [`pragma entry_point`](pragma-entry_point-v2.4) for equivalent pragma directive
 
 ## --PIC
 
@@ -215,7 +215,7 @@ adept main.adept --libm
 
 This is equivalent to -lm when linking on linux.
 
-See [`pragma libm`][pragma-libm-v2.4) for equivalent pragma directive
+See [`pragma libm`](pragma-libm-v2.4) for equivalent pragma directive
 
 ## --ignore-*
 
@@ -231,7 +231,7 @@ adept main.adept --ignore-unrecognized-directives # Ignore "bad" pragma directiv
 adept main.adept --ignore-unused # Ignore used variables
 ```
 
-See [`pragma ignore_*`][Pragma-Directives-v2.4) for equivalent pragma directives
+See [`pragma ignore_*`](Pragma-Directives-v2.4) for equivalent pragma directives
 
 ## `-I`
 Adds a directory to import search path. Whenever files are imported afterwards, this directory will be searched.
@@ -243,7 +243,7 @@ adept -I"~/common_adept_files/"
 
 See [import search path](Import-Search-Path-v2.4) for more information.
 
-See [`pragma search_path`][pragma-search_path-v2.4) for equivalent pragma directive
+See [`pragma search_path`](pragma-search_path-v2.4) for equivalent pragma directive
 
 ## `-L`
 Add directory to native library search path.
@@ -270,7 +270,7 @@ Sets the standard library folder
 -std=<folder inside global import folder>
 adept -std=2.3
 ```
-See [`pragma default_stdlib`][pragma-default_stdlib-v2.4) for similar pragma directive
+See [`pragma default_stdlib`](pragma-default_stdlib-v2.4) for similar pragma directive
 
 ## -Werror
 Turns all warnings into errors
@@ -284,7 +284,7 @@ Disables code fragments for warnings
 adept --short-warnings
 ```
 
-See [`pragma short_warnings`][pragma-short_warnings-v2.4) for equivalent pragma directive
+See [`pragma short_warnings`](pragma-short_warnings-v2.4) for equivalent pragma directive
 
 ## --windows
 Cross compile to Windows (Requires cross-compilation extension, only available for MacOS to Windows)
