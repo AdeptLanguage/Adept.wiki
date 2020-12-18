@@ -9,3 +9,87 @@ See [how to manually install the standard library](Standard-Library-Installation
 ## Documentation
 - `2.4/`
   - `AABB.adept` (Generic Axis-Aligned Bounding Box)
+  - `Anything.adept`
+  - `Array.adept`
+  - `InitializerList.adept`
+  - `List.adept`
+  - `Matrix4f.adept`
+  - `Optional.adept`
+  - `Ownership.adept`
+  - `Pair.adept`
+  - `String.adept`
+  - `TypeInfo.adept`
+  - `VariadicArray.adept`
+  - `Vector2f.adept`
+  - `Vector3f.adept`
+  - `array_util.adept`
+  - `audio.adept`
+  - `basics.adept`
+  - `captain.adept`
+  - `cerrno.adept`
+  - `cmath.adept`
+  - `csignal.adept`
+  - `cstdlib.adept`
+  - `cstring.adept`
+  - `ctime.adept`
+  - `list_util.adept`
+  - `math.adept`
+  - `mt19937.adept`
+  - `parse.adept`
+  - `random.adept`
+  - `string_util.adept`
+  - `terminal.adept`
+  - `where.adept`
+- `alut/`
+  - `alut.adept`
+- `glfw/`
+  - `glfw.adept`
+- `machine/`
+  - `endian.adept`
+- `openal/`
+  - `openal.adept`
+- `opengl/`
+  - `opengl.adept`
+- `posix/`
+  - `pthread.adept`
+- `stb/`
+  - `image.adept`
+  - `vorbis.adept`
+- `sys/`
+  - `cerrno.adept`
+  - `cfloat.adept`
+  - `cmath.adept`
+  - `csignal.adept`
+  - `cstdio.adept`
+  - `cstdlib.adept`
+  - `cstring.adept`
+  - `ctime.adept`
+- `tinyobj/`
+  - `tinyobj.adept`
+- `unix/`
+  - `arpa/`
+    - `inet.adept`
+  - `netinet/`
+    - `in.adept`
+    - `tcp.adept`
+  - `sys/`
+    - `ioctl.adept`
+    - `select.adept`
+    - `socket.adept`
+  - `dlfcn.adept`
+  - `fd_set.adept`
+  - `gid_t.adept`
+  - `in_addr_t.adept`
+  - `in_port_t.adept`
+  - `iovec_t.adept`
+  - `netdb.adept`
+  - `off_t.adept`
+  - `pid_t.adept`
+  - `sa_family_t.adept`
+  - `socklen_t.adept`
+  - `timeval.adept`
+  - `uid_t.adept`
+  - `unistd.adept`
+  - `useconds_t.adept`
+- `windows/`
+  - `winsock.adept`
