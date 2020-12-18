@@ -73,7 +73,7 @@ adept main.adept -p
 
 This feature may be removed in the future.
 
-See [`pragma package`][pragma-package-v2.4) for equivalent pragma directive
+See [`pragma package`](pragma-package-v2.4) for equivalent pragma directive
 
 ## -w
 
