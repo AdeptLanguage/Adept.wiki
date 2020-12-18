@@ -1,5 +1,5 @@
 # pragma no_type_info (deprecated)
-`pragma no_type_info` is a [pragma directive](Pragma-Directives-v2.4) that disables runtime type information
+`pragma no_type_info` is a [pragma directive](Pragma-Directives-v2.4) that disables [runtime type information](Runtime-Type-Information-v2.4)
 ```
 pragma no_type_info
 ```
