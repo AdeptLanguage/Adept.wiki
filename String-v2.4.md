@@ -7,10 +7,13 @@
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
 | `String` | 32 bytes | All strings | Ownership | [`2.4/String.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.4/String.adept) |
+| `StringView` | ^ | ^ | ^ | ^ |
 
 #### Definition
 ```
 struct String (array *ubyte, length usize, capacity usize, ownership StringOwnership)
+
+alias StringView = String
 ```
 
 #### Fields
