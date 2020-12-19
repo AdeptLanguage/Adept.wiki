@@ -29,6 +29,14 @@ Children are freed when they run out of scope.
 ### Functions
 - `func AABB(x, y, w, h $T) <$T> AABB`
 
+  Constructs an AABB
+
 ### Methods
 - `func intersecting(this *<$T> AABB, other POD <$T> AABB) bool`
+
+  Returns whether two AABBs are intersecting. Touching isn't considered intersecting.
+
 - `func intersectingPoint(this *<$T> AABB, point_x, point_y POD $T) bool`
+
+  Returns whether an AABB intersects a point. Touching is considered intersecting.
+
