@@ -17,7 +17,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`Optional.adept`](Optional-v2.4) - Standard Optional Wrapper
   - [`Ownership.adept`](Ownership-v2.4) - Standard Ownership Enum
   - [`Pair.adept`](Pair-v2.4) - Pair and AsymmetricPair Structs
-  - `String.adept` - Standard String
+  - [`String.adept`](String-v2.4) - Standard String
   - `TypeInfo.adept` - Experimental high-level RTTI
   - `VariadicArray.adept`
   - `Vector2f.adept` - 2 Float Vector
