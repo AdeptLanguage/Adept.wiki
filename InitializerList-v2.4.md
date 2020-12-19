@@ -39,3 +39,22 @@ The `array` points to a buffer on the stack, and all memory management of the co
 
 ### Multiple Uses
 Recycling `InitializerList` values is not recommended, because user-defined implicit conversions are informally allowed to restructure the values inside an `InitializerList`. An example of this, is the implicit conversion that allows `<long> InitializerList` to be implicitly converted to [`<int> List`](List-v2.4).
+
+### Creation
+`InitializerList` values can be created using [initializer list literals](InitializerList-literal-v2.4)
+```
+import basics
+
+func main {
+    list_of_names <String> List = {
+        "Isaac",
+        "Andy",
+        "Zack",
+        "Ellie"
+    }
+    
+    each String in list_of_names {
+        print("Hi " + it)
+    }
+}
+```
