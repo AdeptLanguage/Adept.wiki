@@ -11,7 +11,7 @@
 ```
 struct Anything (struct Any, ownership Ownership, defer_func func(ptr) void)
 ```
-where `Any` is defined as
+where [`Any`](Any-v2.4) is defined as
 ```
 struct Any (type *AnyType, placeholder ulong)
 ```
