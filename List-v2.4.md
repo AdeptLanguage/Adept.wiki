@@ -5,7 +5,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `List` | 32 bytes | Lists of a Single Type | Ownership | `2.4/List.adept` |
+| `List` | 32 bytes | Lists of a Single Type | Ownership | [`2.4/List.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept) |
 
 #### Definition
 ```
@@ -19,10 +19,10 @@ $T is any valid type
 #### Fields
 | Name | Type | Description |
 |----|----|----|
-| `items` | `*$T` | Pointer to raw array of items |
-| `length` | `usize` | Length of `items` in units |
-| `capacity` | `usize` | Capacity of `items` in units |
-| `ownership` | `Ownership` | Whether this list is responsible for freeing `items` |
+| `items` | [`*$T`](Polymorph-v2.4) | Pointer to raw array of items |
+| `length` | [`usize`](usize-v2.4) | Length of `items` in units |
+| `capacity` | [`usize`](usize-v2.4) | Capacity of `items` in units |
+| `ownership` | [`Ownership`](Ownership-v2.4) | Whether this list is responsible for freeing `items` |
 
 #### Value Management Definitions
 - `func __defer__(this *<$T> List)`
@@ -36,7 +36,7 @@ $T is any valid type
 - `implicit func __as__(initializer <double> InitializerList) <float> List`
 
 ### List Literals
-Lists can be created from initializer lists:
+Lists can be created from [initializer lists](InitializerList-literal-v2.4):
 ```
 food <String> List = {"Spaghetti", "Pizza", "Garlic Bread"}
 
@@ -54,7 +54,7 @@ Lists are automatically freed when they run out of scope.
 import basics
 
 func main {
-    names <String>
+    names <String> List
     names.add("Isaac")
     names.add("Andy")
     names.add("Zack")
@@ -96,27 +96,107 @@ func getList() <String> List {
 
 ### Functions
 - `func list(items *$T, length usize, ownership Ownership = Ownership::REFERENCE) <$T> List`
+
+  Constructs a list from individual components.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L33-L40)
+
 - `func list(items *$T, length, capacity usize, ownership Ownership = Ownership::REFERENCE) <$T> List`
+  
+  Constructs a list from individual components.
+      
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L42-L49)
 
 ### Methods
 - `func add(this *<$T> List, item POD $~T) void`
+  
+  Adds an item to a list.
+      
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L74-L77)
+
 - `func add(this *<$T> List) *$T`
+  
+  Adds a blank zero-initialized item to a list and returns a pointer to the new item.
+      
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L79-L118)
+
 - `func insert(this *<$T> List, index usize) *$T`
+
+  Inserts a blank zero-initialized item into a list and returns a pointer to the new item.
+      
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L120-L128)
+
+- `func insert(this *<$T> List, index usize, item POD $~T) void`
+
+  Inserts an item into a list.
+      
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L130-L133)
+
 - `func append(this *<$T> List, item POD $~T) void`
-- `func prepend(this *<$T> List, item POD $~T)`
+
+  Appends an item to a list.
+      
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L135-L137)
+
+- `func prepend(this *<$T> List, item POD $~T) void`
+
+  Prepends an item to a list.
+      
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L139-L144)
+
 - `func remove(this *<$T> List, index usize) void`
+
+  Removes an item from a list.
+      
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L146-L181)
+
 - `func reserve(this *<$T> List, count usize) void`
+
+  Ensures a list can hold at least `count` items before having to expand.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L294-L330)
+
 - `func get(this *<$T> List, index usize) $T`
+
+  Gets an item from a list.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L332-L345)
+
 - `func getPointer(this *<$T> List, index usize) *$T`
+
+  Gets a pointer to an item in a list. The pointer may be invalidated when the list is modified.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L347-L360)
+
 - `func clear(this *<$T> List)`
+
+  Clears a list.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L362-L372)
+
 - `func empty(this *<$T> List) bool`
+
+  Returns whether `this.length == 0`
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L374)
+
 - `func commit(this *<$T> List) <$T> List`
+
+  Changes the ownership of a list to be `Ownership::REFERENCE`. If the list previously had ownership, then a list value will be returned with `Ownership::GIVEN`, otherwise the original list will be returned. This method is used for transferring ownership of internal array data of list values to other list values.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L389-L405)
+
+- `func donate(this *<$T> List) <$T> List`
+  
+  If the list has ownership, then the list's ownership will be changed to `Ownership::DONOR` and a list value will be returned with `Ownership::GIVEN`, otherwise the original list will be returned. This method is used for transferring ownership of internal array data of list values to other list values. If ownership was transferred, then the subject value will be completely invalidated and will be unable to be used afterwards.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L450-L466)
+
 - `func reverse(this *<$T> List) void`
 - `func reduce(this *<$T> List) void`
 - `func reduce(this *<$T> List, amount usize) void`
 - `func first(this *<$T> List) *$T`
 - `func last(this *<$T> List) *$T`
-- `func donate(this *<$T> List) <$T> List`
 - `func contains(this *<$T> List, value $~T) bool`
 - `func map(this *<$T> List, function func($~T) $S) <$S> List`
 
