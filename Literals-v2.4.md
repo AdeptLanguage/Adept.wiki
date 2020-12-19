@@ -1,5 +1,6 @@
 # Literals
 ### Specific Literals
+- [`null` literal](null-v2.4)
 - [`byte` literal](byte-literal-v2.4)
 - [`ubyte` literal](ubyte-literal-v2.4)
 - [`short` literal](short-literal-v2.4)
