@@ -16,7 +16,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`Matrix4f.adept`](Matrix4f-v2.4) - 4x4 Float Matrix
   - [`Optional.adept`](Optional-v2.4) - Standard Optional Wrapper
   - [`Ownership.adept`](Ownership-v2.4) - Standard Ownership Enum
-  - `Pair.adept` - Pair and AsymmetricPair Structs
+  - [`Pair.adept`](Pair-v2.4) - Pair and AsymmetricPair Structs
   - `String.adept` - Standard String
   - `TypeInfo.adept` - Experimental high-level RTTI
   - `VariadicArray.adept`
