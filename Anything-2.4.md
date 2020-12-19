@@ -26,8 +26,22 @@ struct Any (type *AnyType, placeholder ulong)
 
 #### Value Management Definitions
 - `func __defer__(this *Anything) void`
+
+  Calls `this.defer_func` if it isn't [`null`](null-v2.4). Used to deconstruct objects that require it.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L55-L63)
+
 - `func __assign__(this *Anything, other POD Anything) void`
+
+  Transfers ownership of values with `this.ownership == Ownership::GIVEN`, otherwise assigns self to be a weak reference to the data of `other`.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L92-L99)
+
 - `func __pass__(anything POD Anything) Anything`
+
+  Transfers ownership of values with `this.ownership == Ownership::GIVEN`, otherwise returns value with weak reference to data of passed value.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L102-L106)
 
 ### Memory Management
 `Anything` values are automatically freed when they run out of scope and have ownership.
