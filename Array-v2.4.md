@@ -18,8 +18,8 @@ $T is any valid type
 #### Fields
 | Name | Type | Description |
 |----|----|----|
-| `items` | `*$T` | Pointer to raw array of items |
-| `length` | `usize` | Length of `items` in units |
+| `items` | [`*$T`](Polymorph-v2.4) | Pointer to raw array of items |
+| `length` | [`usize`](usize-v2.4) | Length of `items` in units |
 
 #### Overloads
 - `func __array__(this *<$T> Array) *$T`
