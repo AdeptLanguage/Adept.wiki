@@ -126,10 +126,50 @@ struct Matrix4f (array 16 float)
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L234-L280)
   
 - `func rotateFromIdentity(this *Matrix4f, angle, x, y, z float) void`
+
+  Rotates a matrix by `angle` in radians after setting it to the identity matrix.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L282-L285)
+  
 - `func rotateFromIdentity(this *Matrix4f, angle float, axis Vector3f) void`
+
+  Rotates a matrix by `angle` in radians after setting it to the identity matrix.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L287-L290)
+  
 - `func frustum(this *Matrix4f, left, right, bottom, top, near, far float) void`
+
+  Sets a matrix to a perspective matrix from a frustum.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L292-L313)
+  
 - `func perspective(this *Matrix4f, fovy, aspect, near, far float) void`
+
+  Sets a matrix to a perspective matrix.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L315-L319)
+  
 - `func ortho(this *Matrix4f, left, right, bottom, top, near, far float) void`
+
+  Sets a matrix to an orthographic matrix.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L321-L342)
+  
 - `func lookAt(this *Matrix4f, eye Vector3f, center Vector3f, up Vector3f) void`
+
+  Sets a matrix to a perspective matrix via lookAt.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L344-L416)
+  
 - `func toString(this *Matrix4f) String`
+
+  Converts a matrix to a [`String`](String-v2.4)
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L418-L425)
+  
 - `func print(this *Matrix4f) void`
+
+  Prints a matrix to stdout
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L427-L433)
+  
