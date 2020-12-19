@@ -12,4 +12,4 @@
 #set has_feature null
 ```
 
-[`undef`](transcendent-value-undef-v2.4) is only meant as the value for transcendent variables that haven't been assigned a value
+[`undef`](transcendent-value-undef-v2.4) is only meant as the value for [transcendent variables](transcendent-variables-v2.4) that haven't been assigned a value
