@@ -29,14 +29,19 @@ Children are freed when they run out of scope.
 ### Functions
 - `func AABB(x, y, w, h $T) <$T> AABB`
 
-  Constructs an AABB
+  Constructs an AABB.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/AABB.adept#L4-L8)
 
 ### Methods
 - `func intersecting(this *<$T> AABB, other POD <$T> AABB) bool`
 
   Returns whether two AABBs are intersecting. Touching isn't considered intersecting.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/AABB.adept#L10-L12)
 
 - `func intersectingPoint(this *<$T> AABB, point_x, point_y POD $T) bool`
 
   Returns whether an AABB intersects a point. Touching is considered intersecting.
-
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/AABB.adept#L14-L16)
