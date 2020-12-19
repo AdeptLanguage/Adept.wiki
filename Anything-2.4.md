@@ -5,7 +5,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `Anything` | 32 bytes | Everything | Ownership | `2.4/Anything.adept` |
+| `Anything` | 32 bytes | Everything | Ownership | [`2.4/Anything.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Anything.adept) |
 
 #### Definition
 ```
