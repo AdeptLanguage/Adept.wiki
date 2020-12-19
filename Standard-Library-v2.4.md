@@ -11,7 +11,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`AABB.adept`](AABB-v2.4) - Generic Axis-Aligned Bounding Box
   - [`Anything.adept`](Anything-2.4) - Value Capable of being Anything
   - [`Array.adept`](Array-v2.4) - Minimal Array
-  - `InitializerList.adept`
+  - [`InitializerList.adept`](InitializerList-v2.4) - Initializer List
   - `List.adept` - Automatically Expanding List
   - `Matrix4f.adept` - 4x4 Float Matrix
   - `Optional.adept` - Standard Optional Wrapper
