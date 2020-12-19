@@ -24,6 +24,7 @@
 - [Pair](Pair-v2.4)
 - [Anything](Anything-2.4)
 - [Optional](Optional-v2.4)
+- [Ownership](Ownership-v2.4)
 - [AABB](AABB-v2.4)
 - [Vector2f](Vector2f-v2.4)
 - [Vector3f](Vector3f-v2.4)
