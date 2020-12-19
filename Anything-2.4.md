@@ -19,10 +19,10 @@ struct Any (type *AnyType, placeholder ulong)
 #### Fields
 | Name | Type | Description |
 |----|----|----|
-| `type` | `*AnyType` | Pointer to type information |
-| `placeholder` | `ulong` | 64-bits used either for value of primitive or for pointer to non-primitive |
-| `ownership` | `Ownership` | Whether responsible for cleanup |
-| `defer_func` | `func(ptr) void` | `__defer__` function of held value. Can be null. |
+| `type` | [`*AnyType`](AnyType-v2.4) | Pointer to type information |
+| `placeholder` | [`ulong`](ulong-v2.4) | 64-bits used either for value of primitive or for pointer to non-primitive |
+| `ownership` | [`Ownership`](Ownership-v2.4) | Whether responsible for cleanup |
+| `defer_func` | [`func(ptr) void`](Function-Pointer-Type-v2.4) | [`__defer__`](Intrinsic-Procedure-__defer__-v2.4) function of held value. Can be [null](null-v2.4). |
 
 #### Value Management Definitions
 - `func __defer__(this *Anything) void`
