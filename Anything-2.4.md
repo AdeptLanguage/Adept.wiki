@@ -48,10 +48,34 @@ struct Any (type *AnyType, placeholder ulong)
 
 ### Functions
 - `func Anything(primitive $T~__primitive__) Anything`
+
+  Constructs an `Anything` containing a primitive value
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L9-L16)
+
 - `func Anything(pointer *$T) Anything`
+
+  Constructs an `Anything` containing a pointer to a value
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L18-L25)
+
 - `func Anything(thing POD $T) Anything`
+
+  Constructs an `Anything` containing a new zero-initialized value of type `$T` and then assigns `thing` to new contained value
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L27-L35)
+
 - `func AnythingFromAny(any Any) Anything`
+
+  Constructs an `Anything` from an `Any` by weakly referencing the data referenced in the `Any`
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L37-L43)
+
 - `func Anything(data ptr, type *AnyType, ownership Ownership, __defer__ func(ptr) void) Anything`
+
+  Constructs an `Anything` from individual fields
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L45-L52)
 
 ### Methods
 - `func set(this *Anything, object *$T, ownership Ownership) void`
