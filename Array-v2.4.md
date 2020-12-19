@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `Array` | 32 bytes | Arrays of a Single Type | None | `2.4/Array.adept` |
+| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.4/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Array.adept) |
 
 #### Definition
 ```
@@ -47,6 +47,10 @@ Arrays have no memory management. The programmer is responsible for managing the
 
 ### Functions
 - `func array(items *$T, length usize) <$T> Array`
+
+  Constructs an AABB.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/AABB.adept#L4-L8)
 
 ### Methods
 - `func get(this *<$T> Array, index usize) $T`
