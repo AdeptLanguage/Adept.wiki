@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `AABB` | ? bytes | Scoped | `2.4/AABB.adept` |
+| `AABB` | ? bytes | Scoped | [`2.4/AABB.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/AABB.adept) |
 
 #### Definition
 ```
