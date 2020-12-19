@@ -30,7 +30,7 @@ $T is any valid type
 - `implicit func __as__(initializer <double> InitializerList) <float> Array`
 
 ### Array Literals
-Arrays can be created from initializer lists:
+Arrays can be created from [initializer lists](InitializerList-literal-v2.4):
 ```
 food <String> Array = {"Spaghetti", "Pizza", "Garlic Bread"}
 
