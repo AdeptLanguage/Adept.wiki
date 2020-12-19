@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.4/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Array.adept) |
+| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.4/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Array.adept) |
 
 #### Definition
 ```
@@ -50,17 +50,26 @@ Arrays have no memory management. The programmer is responsible for managing the
 
   Constructs an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Array.adept#L26-L31)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Array.adept#L26-L31)
 
 ### Methods
 - `func get(this *<$T> Array, index usize) $T`
 
   Gets an item from an Array.
   
-  [\[view src\]]()
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Array.adept#L33-L46)
 
 - `func getPointer(this *<$T> Array, index usize) *$T`
+
+  Gets a pointer to an item in an Array.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Array.adept#L48-L61)
+
 - `func contains(this *<$T> Array, value $~T) bool`
+
+  Returns whether an Array contains an item that is equal to value.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Array.adept#L63-L66)
 
 ### Settings
 ```
