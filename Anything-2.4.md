@@ -35,13 +35,13 @@ struct Any (type *AnyType, placeholder ulong)
 
   Transfers ownership of values with `this.ownership == Ownership::GIVEN`, otherwise assigns self to be a weak reference to the data of `other`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Anything.adept#L92-L99)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Anything.adept#L98-L105)
 
 - `func __pass__(anything POD Anything) Anything`
 
   Transfers ownership of values with `this.ownership == Ownership::GIVEN` to be `Ownership::OWN`, otherwise if the passed value doesn't have `this.ownership == Ownership::OWN`, then a value will be returned with a weak reference to data of the passed value.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Anything.adept#L102-L106)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Anything.adept#L108-L112)
 
 ### Memory Management
 `Anything` values are automatically freed when they run out of scope and have ownership.
