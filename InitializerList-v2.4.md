@@ -19,8 +19,8 @@ $T is any valid type
 #### Fields
 | Name | Type | Description |
 |----|----|----|
-| `array` | `*$T` | Pointer to array of stack-allocated elements |
-| `length` | `usize` | Number of elements |
+| `array` | [`*$T`](Polymorph-v2.4) | Pointer to array of stack-allocated elements |
+| `length` | [`usize`](usize-v2.4) | Number of elements |
 
 #### Value Management Definitions
 - `func __initializer_list__(array *$T, length usize) <$T> InitializerList`
@@ -39,6 +39,3 @@ The `array` points to a buffer on the stack, and all memory management of the co
 
 ### Multiple Uses
 Recycling `InitializerList` values is not recommended, because user-defined implicit conversions are informally allowed to restructure the values inside an `InitializerList`. An example of this, is the implicit conversion that allows `<long> InitializerList` to be implicitly converted to [`<int> List`](List-v2.4).
-
-### Functions
-- `func toString(fixed_array $#N $T) String`
