@@ -67,7 +67,7 @@ Arrays have no memory management. The programmer is responsible for managing the
 
 - `func contains(this *<$T> Array, value $~T) bool`
 
-  Returns whether an Array contains an item that is equal to value.
+  Returns whether an Array contains an item that is equal to `value`.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Array.adept#L63-L66)
 
