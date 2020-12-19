@@ -61,7 +61,7 @@ struct Any (type *AnyType, placeholder ulong)
 
 - `func Anything(thing POD $T) Anything`
 
-  Constructs an `Anything` containing a new zero-initialized value of type `$T` and then assigns `thing` to new contained value
+  Constructs an `Anything` containing a new zero-initialized value of type `$T` and then assigns `thing` to the new contained value
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L27-L35)
 
