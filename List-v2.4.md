@@ -182,23 +182,57 @@ func getList() <String> List {
 
 - `func commit(this *<$T> List) <$T> List`
 
-  Changes the ownership of a list to be `Ownership::REFERENCE`. If the list previously had ownership, then a list value will be returned with `Ownership::GIVEN`, otherwise the original list will be returned. This method is used for transferring ownership of internal array data of list values to other list values.
+  Changes the ownership of a list to be `Ownership::REFERENCE`. If the list previously had ownership, then a list value will be returned with `Ownership::GIVEN`, otherwise the original list will be returned. This method is used for transferring ownership of internal array data of lists to other lists.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L389-L405)
 
 - `func donate(this *<$T> List) <$T> List`
   
-  If the list has ownership, then the list's ownership will be changed to `Ownership::DONOR` and a list value will be returned with `Ownership::GIVEN`, otherwise the original list will be returned. This method is used for transferring ownership of internal array data of list values to other list values. If ownership was transferred, then the subject value will be completely invalidated and will be unable to be used afterwards.
+  If the list has ownership, then the list's ownership will be changed to `Ownership::DONOR` and a list value will be returned with `Ownership::GIVEN`, otherwise the original list will be returned. This method is used for transferring ownership of internal array data of lists to other lists. If ownership was transferred, then the subject value will be completely invalidated and will be unable to be used afterwards.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L450-L466)
 
 - `func reverse(this *<$T> List) void`
+  
+  Reverses a list.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L407-L413)
+
 - `func reduce(this *<$T> List) void`
+  
+  Removes the last item from a list.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L415-L417)
+
 - `func reduce(this *<$T> List, amount usize) void`
+
+  Removes the last `amount` items from a list.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L419-L421)
+
 - `func first(this *<$T> List) *$T`
+
+  Returns a pointer to the first item in the list. Will return [`null`](null-v2.4) if the list is empty.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L423-L426)
+
 - `func last(this *<$T> List) *$T`
+
+  Returns a pointer to the last item in the list. Will return [`null`](null-v2.4) if the list is empty.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L428-L431)
+
 - `func contains(this *<$T> List, value $~T) bool`
+
+  Returns whether a list contains an item that is equal to `value`.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L468-L471)
+
 - `func map(this *<$T> List, function func($~T) $S) <$S> List`
+
+  Applies `function` to every item in a list to form another list.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L473-L478)
 
 ### Settings
 ```
