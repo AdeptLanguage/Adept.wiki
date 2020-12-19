@@ -19,7 +19,7 @@ struct Matrix4f (array 16 float)
 ### Methods
 - `func zero(this *Matrix4f) void`
   
-  Sets all elements of matrix to 0.0f.
+  Sets all elements of matrix to `0.0f`.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Matrix4f.adept#L7-L9)
 
