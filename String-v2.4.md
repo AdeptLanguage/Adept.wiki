@@ -6,7 +6,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `String` | 32 bytes | All strings | Ownership | `2.4/String.adept` |
+| `String` | 32 bytes | All strings | Ownership | [`2.4/String.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a873f3bd71993e7587c4afd6ee3a031069999d0a/2.4/String.adept) |
 
 #### Definition
 ```
@@ -132,28 +132,137 @@ Hello
 
 ### Functions
 - `func string(null_terminated *ubyte) String`
+
+  Creates a `String` value from a null-terminated string. The returned value will have ownership of a copy of the string.
+  
+  [\[view src\]]()
+
 - `func string(array *ubyte, length usize) String`
+
+  Creates a `String` value from a character array. The returned value will have ownership of a copy of the string.
+  
+  [\[view src\]]()
+
 - `func stringConstant(null_terminated *ubyte) String`
+
+  Creates a `String` value from a null-terminated string. The returned value will reference the memory supplied.
+  
+  [\[view src\]]()
+
 - `func stringView(null_terminated *ubyte) String`
+
+  Creates a `String` value from a null-terminated string. The returned value will be a view of the memory supplied.
+  
+  [\[view src\]]()
+
 - `func stringView(array *ubyte, length usize) String`
+
+  Creates a `String` value from a character array. The returned value will be a view of the memory supplied.
+  
+  [\[view src\]]()
+
 - `func stringTake(null_terminated *ubyte) String`
+
+  Creates a `String` value from a null-terminated string and takes ownership of freeing the supplied string. The returned value will have ownership of the memory supplied.
+  
+  [\[view src\]]()
+
 - `func stringTake(null_terminated *ubyte, capacity usize) String`
+
+  Creates a `String` value from a null-terminated string and takes ownership of freeing the supplied string. The returned value will have ownership of the memory supplied.
+
+  [\[view src\]]()
+
 - `func contains(haystack String, needle String) bool`
+
+  Returns whether a string is contained within another string.
+
+  [\[view src\]]()
+
 - `func contains(haystack String, needle ubyte) bool`
+
+  Returns whether a string contains a certain character.
+
+  [\[view src\]]()
+
 - `func startsWith(string String, other POD String) bool`
+
+  Returns whether a string starts with the contents of another string.
+
+  [\[view src\]]()
+
 - `func endsWith(string String, other POD String) bool`
+
+  Returns whether a string ends with the contents of another string.
+
+  [\[view src\]]()
+
 - `func longestLength(string String) usize`
+
+  Returns the longest line length in a string. Lines are separated by `'\n'` characters.
+
+  [\[view src\]]()
+
 - `func count(string String, character ubyte) usize`
+
+  Returns the number of occurrences of a certain character within a string.
+
+  [\[view src\]]()
+
 - `func count(string String, substring String) usize`
+
+  Returns the number of occurrences of a substring within a string.
+
+  [\[view src\]]()
+
 - `func uppercase(string String) String`
+
+  Returns an uppercased copy of a string.
+
+  [\[view src\]]()
+
 - `func lowercase(string String) String`
+
+  Returns a lowercased copy of a string.
+
+  [\[view src\]]()
+
 - `func trim(string String) String`
+
+  Returns a trimmed copy of a string.
+
+  [\[view src\]]()
+
 - `func toString(value POD String) String`
+
+  Identity function that returns the supplied string.
+
+  [\[view src\]]()
+
 
 ### Methods
 - `func compare(this *String, other String) int`
+
+  Compares two strings.
+  - Returns `-1` if `this` should come first alphabetically.
+  - Returns ` 1` if `this` should come second alphabetically.
+  - Returns ` 0` if `this` is equal to `other`.
+
+  [\[view src\]]()
+
 - `func commit(this *String) String`
+
+  Changes the ownership of a `String` to be `StringOwnership::REFERENCE`. If the `String` previously had ownership, then a `String` value will be returned with `StringOwnership::GIVEN`, otherwise the original `String` will be returned. This method is used for transferring ownership of internal data of `String` values to other `String` values.
+  
+  [\[view src\]]()
+
 - `func donate(this *String) String`
+
+  If the `String` has ownership, then the subject's ownership will be changed to `StringOwnership::DONOR` and a `String` value will be returned with `StringOwnership::GIVEN`, otherwise the original `String` will be returned. This method is used for transferring ownership of internal data of `String` values to other `String` values. If ownership was transferred, then the subject value will be completely invalidated and will be unable to be used afterwards.
+  
+  [\[view src\]]()
+
+
 - `func first(this *String, character ubyte) long`
 - `func first(this *String, sub String) long`
 - `func last(this *String, character ubyte) long`
