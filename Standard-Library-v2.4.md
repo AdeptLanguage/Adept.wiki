@@ -14,7 +14,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`InitializerList.adept`](InitializerList-v2.4) - Initializer List
   - [`List.adept`](List-v2.4) - Automatically Expanding List
   - [`Matrix4f.adept`](Matrix4f-v2.4) - 4x4 Float Matrix
-  - `Optional.adept` - Standard Optional Wrapper
+  - [`Optional.adept`](Optional-v2.4) - Standard Optional Wrapper
   - `Ownership.adept` - Standard Ownership Enum
   - `Pair.adept` - Pair and AsymmetricPair Structs
   - `String.adept` - Standard String
