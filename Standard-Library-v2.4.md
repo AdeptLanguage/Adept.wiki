@@ -8,7 +8,7 @@ See [how to manually install the standard library](Standard-Library-Installation
 
 ## Documentation
 - `2.4/`
-  - `AABB.adept` - Generic Axis-Aligned Bounding Box
+  - [`AABB.adept`](stdlib-2.4-AABB-v2.4) - Generic Axis-Aligned Bounding Box
   - `Anything.adept` - Value Capable of being Anything
   - `Array.adept` - Minimal Array
   - `InitializerList.adept`
