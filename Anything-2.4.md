@@ -100,7 +100,7 @@ struct Any (type *AnyType, placeholder ulong)
 
   If the `Anything` has ownership, then the subject's ownership will be changed to `Ownership::DONOR` and an `Anything` value will be returned with `Ownership::GIVEN`, otherwise the original `Anything` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values. If ownership was transferred, then the subject value will be completely invalidated and will be unable to be used afterwards.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Anything.adept#L87-L96)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/List.adept#L450-L466)
 
 ### Notes
 - This file requires [runtime type information](Runtime-Type-Information-v2.4)
