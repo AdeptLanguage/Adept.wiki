@@ -92,7 +92,7 @@ struct Any (type *AnyType, placeholder ulong)
 
 - `func commit(this *Anything) Anything`
 
-  Changes the ownership of an `Anything` to be `Ownership::REFERENCE`. If the `Anything` previous had ownership, then an `Anything` value will be returned with `Ownership::GIVEN`, otherwise the original `Anything` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values.
+  Changes the ownership of an `Anything` to be `Ownership::REFERENCE`. If the `Anything` previously had ownership, then an `Anything` value will be returned with `Ownership::GIVEN`, otherwise the original `Anything` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/953f44d71cfd50fbe848d6ddec13116a5d0efc2c/2.4/Anything.adept#L77-L85)
 
