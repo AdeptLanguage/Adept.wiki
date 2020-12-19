@@ -92,13 +92,13 @@ struct Any (type *AnyType, placeholder ulong)
 
 - `func commit(this *Anything) Anything`
 
-  Changes the ownership of an `Anything` to be `Ownership::REFERENCE`. If the `Anything` previous had ownership, then an `Anything` value will be returned with `Ownership::GIVEN`, otherwise an `Anything` with `Ownership::REFERENCE` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values.
+  Changes the ownership of an `Anything` to be `Ownership::REFERENCE`. If the `Anything` previous had ownership, then an `Anything` value will be returned with `Ownership::GIVEN`, otherwise the original `Anything` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Anything.adept#L77-L85)
 
 - `func donate(this *Anything) Anything`
 
-  If the `Anything` has ownership, then the subject's ownership will be changed to `Ownership::DONOR` and an `Anything` value will be returned with `Ownership::GIVEN`, otherwise an `Anything` with `Ownership::REFERENCE` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values. If ownership was transferred, then the subject value will be completely invalidated an unable to be used afterwards.
+  If the `Anything` has ownership, then the subject's ownership will be changed to `Ownership::DONOR` and an `Anything` value will be returned with `Ownership::GIVEN`, otherwise the original `Anything` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values. If ownership was transferred, then the subject value will be completely invalidated an unable to be used afterwards.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Anything.adept#L87-L96)
 
