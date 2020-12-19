@@ -39,7 +39,7 @@ struct Any (type *AnyType, placeholder ulong)
 
 - `func __pass__(anything POD Anything) Anything`
 
-  Transfers ownership of values with `this.ownership == Ownership::GIVEN`, otherwise returns value with weak reference to data of passed value.
+  Transfers ownership of values with `this.ownership == Ownership::GIVEN` to be `Ownership::OWN`, otherwise if the passed value doesn't have `this.ownership == Ownership::OWN`, then a value will be returned with weak reference to data of passed value.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L102-L106)
 
