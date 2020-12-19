@@ -12,7 +12,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`Anything.adept`](Anything-2.4) - Value Capable of being Anything
   - [`Array.adept`](Array-v2.4) - Minimal Array
   - [`InitializerList.adept`](InitializerList-v2.4) - Initializer List
-  - `List.adept` - Automatically Expanding List
+  - [`List.adept`](List-v2.4) - Automatically Expanding List
   - `Matrix4f.adept` - 4x4 Float Matrix
   - `Optional.adept` - Standard Optional Wrapper
   - `Ownership.adept` - Standard Ownership Enum
