@@ -48,12 +48,17 @@ Arrays have no memory management. The programmer is responsible for managing the
 ### Functions
 - `func array(items *$T, length usize) <$T> Array`
 
-  Constructs an AABB.
+  Constructs an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/AABB.adept#L4-L8)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Array.adept#L26-L31)
 
 ### Methods
 - `func get(this *<$T> Array, index usize) $T`
+
+  Gets an item from an Array.
+  
+  [\[view src\]]()
+
 - `func getPointer(this *<$T> Array, index usize) *$T`
 - `func contains(this *<$T> Array, value $~T) bool`
 
