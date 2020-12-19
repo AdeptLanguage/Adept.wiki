@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `Optional` | ? bytes | Scoped | [`2.4/Optional.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Optional.adept) |
+| `Optional` | ? bytes | Scoped | [`2.4/Optional.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a873f3bd71993e7587c4afd6ee3a031069999d0a/2.4/Optional.adept) |
 
 #### Definition
 ```
@@ -27,30 +27,44 @@ $T is any valid type
 ### Memory Management
 `optional.value` is freed at the end of the scope if `optional.has` is true.
 
+### Functions
+- `func none() <$T> Optional`
+
+  Returns an empty optional. Should be used with [`~>`](Gives-Operator-v2.4) operator like `none() ~> <int> Optional`.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a873f3bd71993e7587c4afd6ee3a031069999d0a/2.4/Optional.adept#L44-L48)
+
+- `func some(contained POD $T) <$T> Optional`
+
+  Returns an optional with a contained value. The contained value is copied byte for byte, so some values may need modifications before being given to this function.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a873f3bd71993e7587c4afd6ee3a031069999d0a/2.4/Optional.adept#L50-L55)
+
+
 ### Methods
 - `func set(this *<$T> Optional, value POD $T) void`
 
-  Sets an optional to a value.
+  Sets an optional to a value. The value is copied byte for byte, so some values may need modifications before being given to this function.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Optional.adept#L10-L14)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a873f3bd71993e7587c4afd6ee3a031069999d0a/2.4/Optional.adept#L10-L14)
 
 - `func get(this *<$T> Optional) $T`
 
   Gets the contained value of an optional.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Optional.adept#L16-L25)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a873f3bd71993e7587c4afd6ee3a031069999d0a/2.4/Optional.adept#L16-L25)
 
 - `func getPointer(this *<$T> Optional) *$T`
 
   Gets a pointer to the contained value of an optional.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Optional.adept#L27-L36)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a873f3bd71993e7587c4afd6ee3a031069999d0a/2.4/Optional.adept#L27-L36)
 
 - `func rid(this *<$T> Optional) void`
 
   Sets an optional to not contain anything.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f8a05e9bb5ecc3dc4b460c28b49b6a64bf7dddd2/2.4/Optional.adept#L38-L42)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a873f3bd71993e7587c4afd6ee3a031069999d0a/2.4/Optional.adept#L38-L42)
 
 
 ### Settings
