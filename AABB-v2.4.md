@@ -18,10 +18,10 @@ $T is any numeric type
 #### Fields
 | Name | Type | Description |
 |----|----|----|
-| `x` | `$T` | X Coordinate |
-| `y` | `$T` | Y Coordinate |
-| `w` | `$T` | Width |
-| `h` | `$T` | Height |
+| `x` | [`$T`](Polymorph-v2.4) | X Coordinate |
+| `y` | [`$T`](Polymorph-v2.4) | Y Coordinate |
+| `w` | [`$T`](Polymorph-v2.4) | Width |
+| `h` | [`$T`](Polymorph-v2.4) | Height |
 
 ### Memory Management
 Children are freed when they run out of scope.
