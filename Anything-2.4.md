@@ -79,9 +79,28 @@ struct Any (type *AnyType, placeholder ulong)
 
 ### Methods
 - `func set(this *Anything, object *$T, ownership Ownership) void`
+
+  Sets an `Anything` to an object. If the supplied `ownership` is `Ownership::OWN` or `Ownership::GIVEN`, then the `Anything` will gain ownership of the heap-allocated memory pointed to by `object` and responsibility for `__defer__`. Otherwise, the `Anything` will weakly referenced the data pointed to by `object`.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L65-L67)
+
 - `func set(this *Anything, data ptr, type *AnyType, ownership Ownership, defer_func func(ptr) void) void`
+
+  Sets an `Anything` to an object. If the supplied `ownership` is `Ownership::OWN` or `Ownership::GIVEN`, then the `Anything` will gain ownership of the heap-allocated memory pointed to by `object` and responsibility for `__defer__`. Otherwise, the `Anything` will weakly referenced the data pointed to by `object`. The `__defer__` function must be manually specified as `defer_func` and may be [null](null-v2.4).
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f19c70e8ea7566831ee3b092fd660fba125cfba5/2.4/Anything.adept#L69-L75)
+
 - `func commit(this *Anything) Anything`
+
+  Changes the ownership of an `Anything` to be `Ownership::REFERENCE`. If the `Anything` previous had ownership, then an `Anything` value will be returned with `Ownership::GIVEN`, otherwise an `Anything` with `Ownership::REFERENCE` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Anything.adept#L77-L85)
+
 - `func donate(this *Anything) Anything`
 
+  If the `Anything` has ownership, then the subject's ownership will be changed to `Ownership::DONOR` and an `Anything` value will be returned with `Ownership::GIVEN`, otherwise an `Anything` with `Ownership::REFERENCE` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values. If ownership was transferred, then the subject value will be completely invalidated an unable to be used afterwards.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/47335850c63dd6397d85f1789565718de0218673/2.4/Anything.adept#L87-L96)
+
 ### Notes
-- This file requires runtime type information
+- This file requires [runtime type information](Runtime-Type-Information-v2.4)
