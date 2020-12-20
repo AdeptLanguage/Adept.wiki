@@ -55,7 +55,7 @@ The `items` array points to a byte buffer on the stack, and all memory managemen
 ```
 - `func getNextType(this *VariadicArray) ptr = null`
  
-  Returns the type of the next item in a variadic array. When [runtime type information](Runtime-Type-Information-v2.4) is disabled, [`null`](null-v2.4) is returned.
+  Returns the type of the next item in a variadic array. When `variadic_array_use_typeinfo` is [`false`](transcendent-value-false-v2.4), [`null`](null-v2.4) is returned.
 
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.4/VariadicArray.adept#L67)
 
