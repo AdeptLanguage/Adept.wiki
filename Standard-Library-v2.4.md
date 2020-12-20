@@ -20,8 +20,8 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`String.adept`](String-v2.4) - Standard String
   - [`TypeInfo.adept`](TypeInfo-v2.4) - Experimental high-level RTTI
   - [`VariadicArray.adept`](VariadicArray-v2.4) - Standard Variadic Array
-  - `Vector2f.adept` - 2 Float Vector
-  - `Vector3f.adept` - 3 Float Vector
+  - [`Vector2f.adept`](Vector2f-v2.4) - 2 Float Vector
+  - [`Vector3f.adept`](Vector3f-v2.4) - 3 Float Vector
   - `array_util.adept` - Array Utilities
   - `audio.adept` - Cross-Platform Audio for .wav/.ogg
   - `basics.adept` - Bundle of commonly-used files
