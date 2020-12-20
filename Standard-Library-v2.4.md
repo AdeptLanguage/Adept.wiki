@@ -18,7 +18,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`Ownership.adept`](Ownership-v2.4) - Standard Ownership Enum
   - [`Pair.adept`](Pair-v2.4) - Pair and AsymmetricPair Structs
   - [`String.adept`](String-v2.4) - Standard String
-  - `TypeInfo.adept` - Experimental high-level RTTI
+  - [`TypeInfo.adept`](TypeInfo-v2.4) - Experimental high-level RTTI
   - `VariadicArray.adept`
   - `Vector2f.adept` - 2 Float Vector
   - `Vector3f.adept` - 3 Float Vector
