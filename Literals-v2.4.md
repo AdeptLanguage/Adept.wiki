@@ -23,6 +23,7 @@
 - [`InitializerList` literal](InitializerList-literal-v2.4)
 
 ### Raw Data
+- [C-String Literal](C-String-Literal-v2.4)
 - [Static Struct Literal](Static-Struct-Literal-v2.4)
 - [Static Array Literal](Static-Array-Literal-v2.4)
 
