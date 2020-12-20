@@ -19,7 +19,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`Pair.adept`](Pair-v2.4) - Pair and AsymmetricPair Structs
   - [`String.adept`](String-v2.4) - Standard String
   - [`TypeInfo.adept`](TypeInfo-v2.4) - Experimental high-level RTTI
-  - `VariadicArray.adept`
+  - [`VariadicArray.adept`](VariadicArray-v2.4) - Standard Variadic Array
   - `Vector2f.adept` - 2 Float Vector
   - `Vector3f.adept` - 3 Float Vector
   - `array_util.adept` - Array Utilities
