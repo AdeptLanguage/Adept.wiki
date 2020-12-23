@@ -1,5 +1,5 @@
 # Optional
-`Optional` represents the type that of a value that might exist.
+`Optional` represents the type of a value that might exist.
 
 ### Specifications
 | Type | Size | Memory Management Model | File |
