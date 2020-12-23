@@ -291,3 +291,32 @@ enum SoundMixerFade (NONE, IN, OUT)
 #default audio_print_errors true
 #default audio_use_stb_vorbis true
 ```
+
+### Usage Example
+```
+
+import audio
+import where
+import basics
+
+func main {
+    // Initialize the audio API
+    audioInit()
+
+    // Don't forget to de-initialize the audio API
+    defer audioTerminate()
+
+    // Load the sound as a directly playable sound
+    sound PlayableSound
+    sound.load(where() + "file.wav", /*looping*/ false, /*initial volume*/ 1.0f)
+
+    // Don't forget to destroy the sound when we're done
+    defer sound.destroy()
+
+    // Play the sound
+    sound.play()
+
+    // Wait for the sound to finish playing
+    while sound.isPlaying() {}
+}
+```
