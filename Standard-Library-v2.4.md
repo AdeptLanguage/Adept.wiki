@@ -24,7 +24,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`Vector3f.adept`](Vector3f-v2.4) - 3 Float Vector
   - [`array_util.adept`](array_util-v2.4) - Array Utilities
   - [`audio.adept`](audio-v2.4) - Cross-Platform Audio for .wav/.ogg
-  - `basics.adept` - Bundle of commonly-used files
+  - [`basics.adept`](basics-v2.4) - Bundle of commonly-used files
   - `captain.adept` - Easy to use 2D Graphics
   - `cerrno.adept` - Superset of `sys/cerrno.adept` with friendlier functions
   - `cmath.adept` - Superset of `sys/cmath.adept` with friendlier functions
