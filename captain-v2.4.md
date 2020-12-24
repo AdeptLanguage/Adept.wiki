@@ -3,6 +3,37 @@
 
 This file is only supported on Windows, MacOS, and x86_64-ELF GNU-Linux.
 
+### Overview
+```
+import basics
+import captain
+
+func main {
+    // Configure Window
+    captAlwaysOnTop(true)
+    
+    // Hook Callbacks
+    captOnSetup(func &onSetup)
+    captOnExit(func &onExit)
+    captOnDraw(func &onDraw)
+    
+    // Start main application loop
+    captStart('Window Title', 640, 480, false)
+}
+
+func onSetup {
+    // Called before first iteration of main application loop
+}
+
+func onExit {
+    // Called when main application loop exits
+}
+
+func onDraw {
+    // Called once per frame to draw graphics
+}
+```
+
 ### Functions
 - `func captPrepare() successful`
 
