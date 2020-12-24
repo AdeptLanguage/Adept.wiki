@@ -1,7 +1,7 @@
 # captain
 [`2.4/captain.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept) is an API for doing basic 2D graphics.
 
-This file is only supported on Windows, x86_64 MacOS, and x86_64 ELF GNU-Linux.
+This file is only supported on Windows, MacOS, and x86_64-ELF GNU-Linux.
 
 ### Functions
 - `func captPrepare() successful`
