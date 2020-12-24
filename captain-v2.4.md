@@ -5,10 +5,45 @@ This file is only supported on Windows, MacOS, and x86_64-ELF GNU-Linux.
 
 ### Functions
 - `func captPrepare() successful`
+
+  Initializes the captain API.
+  
+  Invoking this is optional, since other setup-related procedures for captain will automatically take care of it.
+  
+  De-initialization of the API is handled automatically inside of `captStart`.
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L43-L66)
+
+- `func captStart(in fullscreen bool = false) void`
+
+  Starts captain by initializing the window.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L68-L71)
+
 - `func captStart(in title *ubyte = '', in fullscreen bool = false) void`
+
+  Starts captain by initializing the window.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L73-L76)
+
 - `func captStart(in title *ubyte, in width, height int, in fullscreen bool)`
+
+  Starts captain by initializing the window.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L84-L187)
+
 - `func captEnsurePrepared() void`
+
+  Ensures the captain API is initialized.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L78-L82)
+
 - `func captDefaultView() void`
+
+  Sets the view to the default view. The default view is a view with a height of `480.0f` units.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L189-L191)
+
 - `func captViewWidth() float`
 - `func captViewHeight() float`
 - `func captFrameWidth() int`
