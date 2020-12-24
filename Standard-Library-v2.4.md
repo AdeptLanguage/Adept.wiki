@@ -25,7 +25,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`array_util.adept`](array_util-v2.4) - Array Utilities
   - [`audio.adept`](audio-v2.4) - Cross-Platform Audio for .wav/.ogg
   - [`basics.adept`](basics-v2.4) - Bundle of commonly-used files
-  - `captain.adept` - Easy to use 2D Graphics
+  - [`captain.adept`](captain-v2.4) - Easy to use 2D Graphics
   - `cerrno.adept` - Superset of `sys/cerrno.adept` with friendlier functions
   - `cmath.adept` - Superset of `sys/cmath.adept` with friendlier functions
   - `csignal.adept` - Superset of `sys/csignal.adept` with friendlier functions
