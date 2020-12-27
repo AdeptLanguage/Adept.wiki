@@ -147,25 +147,139 @@ func onDraw {
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L189-L191)
 
 - `func captViewWidth() float`
+
+  Returns the width (in units) of the current view.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L221-L223)
+
 - `func captViewHeight() float`
+
+  Returns the height (in units) of the current view.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L225-L227)
+
 - `func captFrameWidth() int`
+
+  Returns the width (in pixels) of the window.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L229-L233)
+
 - `func captFrameHeight() int`
+
+  Returns the height (in pixels) of the window.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L235-L239)
+
 - `func captCustomView(width, height float) void`
+
+  Sets the view to a custom view that has a fixed width and height.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L241-L247)
+
 - `func captCustomViewBasedOnHeight(height float) void`
+
+  Sets the view to a custom view that has a fixed height and variable width.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L249-L255)
+
 - `func captMouseFramePosition(out x, y *float) void`
+
+  Sets `x` and `y` to the current mouse position (in pixels).
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L257-L261)
+
 - `func captMouseFramePosition(out x, y *double) void`
+
+  Sets `x` and `y` to the current mouse position (in pixels).
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L257-L261)
+
 - `func captMouseViewPosition(out x, y *float) void`
+
+  Sets `x` and `y` to the current mouse position (in units) with respect to the current view.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L267-L271)
+
 - `func captResizable(resizable bool) void`
+
+  Sets whether the window will be resizable. Must be done before `captStart`.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L273-L276)
+
 - `func captAlwaysOnTop(always_on_top bool) void`
+
+  Sets whether the window will be always be on top. Must be done before `captStart`.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L278-L281)
+
 - `func captMultisample(multisample_rate int) void`
+
+  Sets the target multisample rate of the window. Must be done before `captStart`.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L283-L286)
+
 - `func captHideCursor(hide bool) void`
+
+  Hides the mouse cursor. Cannot be done before `captStart`.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L288-L291)
+
 - `func captOnSetup(in on_setup_func func() void) void`
+
+  Sets the on-setup function for the app.
+  
+  The on-setup function will be called before the any other callbacks. It should be used for loading textures and other operations that require captain to be running. Resources allocated in the on-setup function that need to be destroyed should be destroyed in the on-exit function.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L293-L296)
+
 - `func captOnExit(in on_exit_func func() void) void`
+
+  Sets the on-exit function for the app.
+  
+  The on-exit function will be the last callback invoked. It should be used to destroy resources that need to be destroyed before captain exits.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L298-L301)
+
 - `func captOnDraw(in on_draw_func func() void) void`
+
+  Sets the on-draw function for the app.
+  
+  The on-draw function will be called each frame after the on-step function. It should be used to draw textures and other drawables.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L303-L306)
+
 - `func captOnStep(in on_step_func func() void) void`
-- `func captOnStep(in on_step_func func() void, in step_fps uint) void`
+
+  Sets the on-step function for the app.
+  
+  The on-step function will be called each frame before the on-draw function. It should be used to perform app logic.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L308-L312)
+
+- `func captOnStep(in on_step_func func() void, in step_fps uint) void
+
+  Sets the on-step function for the app.
+  
+  The on-step function will be called each frame (`step_fps` times a second) before the on-draw function. It should be used to perform app logic. If `step_fps` is zero, then the step fps will be practically unbounded.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L314-L318)
+
 - `func captOnClick(in on_click_func func(float, float, int) void, use_mouse_view_coords bool) void`
+
+  Sets the on-click function for the app.
+  
+  The on-click function will be called when a mouse button is clicked. The first two parameters of the callback are the `x` and `y` of the mouse click. The third parameter of the callback is which mouse button was pressed (1 is left, 2 is right, 3 is middle, etc.). If `use_mouse_view_coords` is `true`, then the mouse coordinates supplied to the callback will be in view coords (units) instead of frame coords (pixels).
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L320-L324)
+
 - `func captOnRelease(in on_release_func func(float, float, int) void, use_mouse_view_coords bool) void`
+
+  Sets the on-release function for the app.
+  
+  The on-release function will be called when a mouse button is released. The first two parameters of the callback are the `x` and `y` of the mouse. The third parameter of the callback is which mouse button was released (1 is left, 2 is right, 3 is middle, etc.). If `use_mouse_view_coords` is `true`, then the mouse coordinates supplied to the callback will be in view coords (units) instead of frame coords (pixels).
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L326-L330)
+
 - `func captOnKey(in on_key_func func(int, int, int, int) void) void`
 - `func captOnChar(in on_char_func func(uint) void) void`
 - `func captOnScroll(in on_scroll_func func(float, float) void) void`
