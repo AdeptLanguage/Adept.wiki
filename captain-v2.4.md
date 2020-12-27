@@ -256,7 +256,7 @@ func onDraw {
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f7fc6784ab7941e58d11d4974278becc254987c7/2.4/captain.adept#L308-L312)
 
-- `func captOnStep(in on_step_func func() void, in step_fps uint) void
+- `func captOnStep(in on_step_func func() void, in step_fps uint) void`
 
   Sets the on-step function for the app.
   
