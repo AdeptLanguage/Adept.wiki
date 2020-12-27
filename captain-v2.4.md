@@ -14,7 +14,7 @@ func main {
 }
 ```
 #### Example App
-This app draws a texture where the mouse cursor is.
+This app loads a texture `sprite.png` and draws it where the mouse cursor is.
 ```
 pragma compiler_version '2.4'
 
