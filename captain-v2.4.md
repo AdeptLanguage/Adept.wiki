@@ -4,9 +4,30 @@
 This file is only supported on Windows, MacOS, and x86_64-ELF GNU-Linux.
 
 ### Overview
+#### Smallest App
+This app creates an empty window with no title.
 ```
+import captain
+
+func main {
+    captStart()
+}
+```
+#### Example App
+This app draws a texture where the mouse cursor is.
+```
+pragma compiler_version '2.4'
+
+import where
 import basics
 import captain
+
+struct GlobalApplicationData (
+    sprite CaptTexture,
+    target_x float,
+    target_y float
+)
+globals GlobalApplicationData
 
 func main {
     // Configure Window
@@ -15,22 +36,72 @@ func main {
     // Hook Callbacks
     captOnSetup(func &onSetup)
     captOnExit(func &onExit)
+    captOnStep(func &onStep)
     captOnDraw(func &onDraw)
     
     // Start main application loop
-    captStart('Window Title', 640, 480, false)
+    captStart('My Window Title', 640, 480, /*fullscreen*/ false)
 }
 
 func onSetup {
-    // Called before first iteration of main application loop
+    // (Called before first iteration of main application loop)
+
+    // Load texture from "sprite.png" in the current directory
+    // NOTE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+    // For small pixel art,     using 'captTexture(filename, false)' is better
+    // For large non-pixel art, using 'captTexture(filename, true) ' is better
+    // We'll assume 'sprite.png' is pixel art, so we'll disable smooth blending with 'false'
+
+    globals.sprite = captTexture(where() + "sprite.png", /*true == smooth blending, false == nearest pixel*/ false)
+    
+    // Show an error message if the texture couldn't be loaded
+    unless globals.sprite.isValid() {
+        printf("ERROR: Failed to load '%Ssprite.png'\n", where())
+    }
+
+    // Change the view to a custom view if desired
+    // The most common is 'captCustomViewBasedOnHeight', which will
+    // have a fixed amount of units represent the height of the view
+    // and a variable number of units represent the width of the view.
+    // So
+    //    captViewWidth()  == 480.0f * aspect_ratio
+    //    captViewHeight() == 480.0f
+    captCustomViewBasedOnHeight(480.0f)
+
+    // NOTE: 'captDefaultView()' is the same as
+    // 'captCustomViewBasedOnHeight(480.0f)' when using '2.4/captain.adept'.
+    // Other options include:
+    // - captCustomView(width, height)
+
+    // If no custom view is set, then captDefaultView() will be used.
+    // The view can be changed even after `onSetup`.
 }
 
 func onExit {
     // Called when main application loop exits
+    globals.sprite.destroy()
+}
+
+func onStep {
+    // (Called once per frame before rendering)
+
+    // Set globals.target_x and globals.target_y to the mouse position (in view coords)
+    // We will use these values later inside `onDraw`
+    captMouseViewPosition(&globals.target_x, &globals.target_y)
+
+    // Don't allow globals.target_x and globals.target_y to be outside the window
+    globals.target_x = clamp(globals.target_x, 0.0f, captViewWidth() as float)
+    globals.target_y = clamp(globals.target_y, 0.0f, captViewHeight() as float)
 }
 
 func onDraw {
     // Called once per frame to draw graphics
+    center_x float = globals.target_x
+    center_y float = globals.target_y
+    width float = 256.0f
+    height float = 256.0f
+    captDrawTexture(globals.sprite, center_x - width / 2.0f, center_y - height / 2.0f, width, height)
 }
 ```
 
