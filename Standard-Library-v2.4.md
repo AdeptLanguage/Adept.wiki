@@ -57,7 +57,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - `vorbis.adept` - std_vorbis Wrapper
 - `sys/`
   - [`cerrno.adept`](sys-cerrno-v2.4) - `<errno.h>` Definitions
-  - `cfloat.adept` - `<float.h>` Definitions
+  - [`cfloat.adept`](sys-cfloat-v2.4) - `<float.h>` Definitions
   - [`cmath.adept`](sys-cmath-v2.4) - `<math.h>` Definitions
   - `csignal.adept` - `<signal.h>` Definitions
   - `cstdio.adept` - `<stdio.h>` Definitions
