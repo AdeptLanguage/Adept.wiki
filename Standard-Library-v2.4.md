@@ -59,7 +59,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`cerrno.adept`](sys-cerrno-v2.4) - `<errno.h>` Definitions
   - [`cfloat.adept`](sys-cfloat-v2.4) - `<float.h>` Definitions
   - [`cmath.adept`](sys-cmath-v2.4) - `<math.h>` Definitions
-  - `csignal.adept` - `<signal.h>` Definitions
+  - [`csignal.adept`](sys-csignal-v2.4) - `<signal.h>` Definitions
   - `cstdio.adept` - `<stdio.h>` Definitions
   - `cstdlib.adept` - `<stdlib.h>` Definitions
   - `cstring.adept` - `<string.h>` Definitions
