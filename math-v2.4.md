@@ -53,4 +53,4 @@ define SQRT2 = 1.41421356237309504880168872420969807856967187537694807317667974
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.4/math.adept#L24-L28)
 
 ### Other Symbols
-Other symbols are imported indirectly from `2.4/cmath.adept`
+Other symbols are imported indirectly from [`2.4/cmath.adept`](cmath-v2.4)
