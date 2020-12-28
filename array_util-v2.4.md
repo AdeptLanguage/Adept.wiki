@@ -53,6 +53,12 @@ It mainly defines several `toString` functions for converting arrays to [`String
 
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/cfcba7e36154fdd2c71f7edfeb3e903af3f68f1b/2.4/array_util.adept#L36-L38)
 
+- `func asList(this *<$T> Array) <$T> List`
+
+  Converts an [`Array`](Array-v2.4) to a [`List`](Array-v2.4) that references the data of the array.
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/cfcba7e36154fdd2c71f7edfeb3e903af3f68f1b/2.4/array_util.adept#L48-L50)
+
 - `func map(this *<$T> Array, function func($~T) $S) <$S> List`
   
   Applies `function` to every item in an array to form a list.
