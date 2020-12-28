@@ -41,6 +41,6 @@
 
 - `func asArray(this *<$T> List) <$T> Array`
 
-  Converts a [`List`](List-v2.4) to a [`Array`](Array-v2.4) that references the data of the list.
+  Converts a [`List`](List-v2.4) to an [`Array`](Array-v2.4) that references the data of the list.
 
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/cfcba7e36154fdd2c71f7edfeb3e903af3f68f1b/2.4/list_util.adept#L30-L32)
