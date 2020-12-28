@@ -26,7 +26,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`audio.adept`](audio-v2.4) - Cross-Platform Audio for .wav/.ogg
   - [`basics.adept`](basics-v2.4) - Bundle of commonly-used files
   - [`captain.adept`](captain-v2.4) - Easy to use 2D Graphics
-  - `cerrno.adept` - Superset of `sys/cerrno.adept` with friendlier functions
+  - [`cerrno.adept`](cerrno-v2.4) - Superset of [`sys/cerrno.adept`](sys-cerrno-v2.4) with friendlier functions
   - [`cmath.adept`](cmath-v2.4) - Superset of [`sys/cmath.adept`](sys-cmath-v2.4) with friendlier functions
   - `csignal.adept` - Superset of `sys/csignal.adept` with friendlier functions
   - `cstdlib.adept` - Superset of `sys/cstdlib.adept` with friendlier functions
