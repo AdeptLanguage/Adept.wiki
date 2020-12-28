@@ -1,5 +1,5 @@
 # sys/cfloat
-Partial definitions for symbols from `<float.h>`
+[`sys/cfloat.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/sys/csignal.adept) contains partial definitions for symbols from `<float.h>`
 
 ```
 define FLT_MANT_DIG = /* ??? */
