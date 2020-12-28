@@ -22,6 +22,8 @@ define FLT_MIN = /* ??? */
 define DBL_MIN = /* ??? */
 ```
 
+Some symbols are omitted from the above since they are platform-specific.
+
 ### Settings
 ```
 #default sys_cfloat_ignore_warning false
