@@ -33,7 +33,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - `cstring.adept` - Superset of `sys/cstring.adept` with friendlier functions
   - `ctime.adept` - Superset of `sys/ctime.adept` with friendlier functions
   - [`list_util.adept`](list_util-v2.4) - List Utilities
-  - [`math.adept`] - Common Math Definitions - Superset of `2.4/cmath.adept`
+  - [`math.adept`](math-v2.4) - Common Math Definitions - Superset of `2.4/cmath.adept`
   - `mt19937.adept` - MT19937 Pseudo Random Number Generator
   - `parse.adept` - String Conversion Routines
   - `random.adept` - Random Numbers
