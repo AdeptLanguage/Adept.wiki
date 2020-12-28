@@ -27,7 +27,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`basics.adept`](basics-v2.4) - Bundle of commonly-used files
   - [`captain.adept`](captain-v2.4) - Easy to use 2D Graphics
   - `cerrno.adept` - Superset of `sys/cerrno.adept` with friendlier functions
-  - `cmath.adept` - Superset of `sys/cmath.adept` with friendlier functions
+  - [`cmath.adept`](cmath-v2.4) - Superset of `sys/cmath.adept` with friendlier functions
   - `csignal.adept` - Superset of `sys/csignal.adept` with friendlier functions
   - `cstdlib.adept` - Superset of `sys/cstdlib.adept` with friendlier functions
   - `cstring.adept` - Superset of `sys/cstring.adept` with friendlier functions
