@@ -62,7 +62,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`cmath.adept`](sys-cmath-v2.4) - `<math.h>` Definitions
   - [`csignal.adept`](sys-csignal-v2.4) - `<signal.h>` Definitions
   - [`cstdio.adept`](sys-cstdio-v2.4) - `<stdio.h>` Definitions
-  - `cstdlib.adept` - `<stdlib.h>` Definitions
+  - [`cstdlib.adept`](sys-cstdlib-v2.4) - `<stdlib.h>` Definitions
   - `cstring.adept` - `<string.h>` Definitions
   - `ctime.adept` - `<time.h>` Definitions
 - `tinyobj/`
