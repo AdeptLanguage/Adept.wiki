@@ -8,7 +8,7 @@ $Key
 $Value
 ```
 
-In order for polymorphs to be used, they must exist within the declaration of a function/method.
+In order for polymorphs to be used, they must exist within the declaration of a function/method or struct.
 
 ```
 func sum(a $T, b $T) $T {
