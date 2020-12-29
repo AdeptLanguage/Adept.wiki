@@ -16,7 +16,7 @@ The functions defined are variants of functions from [`sys/cstdio.adept`](sys-cs
 - `func fgets(max_line int, file *FILE) String`
 - `func fgets(max_line int, file *FILE, out result *String) successful`
 - `func fputs(string String, file *FILE) int`
-- `func gets String`
+- `func gets() String`
 
 ### Other Symbols
 Other symbols are imported indirectly from [`sys/cstdio.adept`](sys-cstdio-v2.4)
