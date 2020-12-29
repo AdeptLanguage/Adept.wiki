@@ -29,7 +29,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`cerrno.adept`](cerrno-v2.4) - Superset of [`sys/cerrno.adept`](sys-cerrno-v2.4) with friendlier functions
   - [`cmath.adept`](cmath-v2.4) - Superset of [`sys/cmath.adept`](sys-cmath-v2.4) with friendlier functions
   - [`csignal.adept`](csignal-v2.4) - Superset of [`sys/csignal.adept`](sys-csignal-v2.4) with friendlier functions
-  - `cstdio.adept` - Superset of `sys/cstdio.adept` with friendlier functions
+  - [`cstdio.adept`](cstdio-v2.4) - Superset of [`sys/cstdio.adept`](sys-cstdio-v2.4) with friendlier functions
   - `cstdlib.adept` - Superset of `sys/cstdlib.adept` with friendlier functions
   - `cstring.adept` - Superset of `sys/cstring.adept` with friendlier functions
   - `ctime.adept` - Superset of `sys/ctime.adept` with friendlier functions
