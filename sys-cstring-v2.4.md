@@ -2,25 +2,25 @@
 [`sys/cstring.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/sys/cstring.adept) contains symbols from `<string.h>`.
 
 ### Functions
-- `foreign memcpy(out ptr, in ptr, in usize) ptr`
-- `foreign memmove(out ptr, in ptr, in usize) ptr`
-- `foreign strcpy(out *ubyte, in *ubyte) *ubyte`
-- `foreign strncpy(out *ubyte, in *ubyte, in usize) *ubyte`
-- `foreign strcat(out *ubyte, in *ubyte) *ubyte`
-- `foreign strncat(out *ubyte, in *ubyte, in usize) *ubyte`
-- `foreign memcmp(in ptr, in ptr, in usize) int`
-- `foreign strcmp(in *ubyte, in *ubyte) int`
-- `foreign strcoll(in *ubyte, in *ubyte) int`
-- `foreign strncmp(in *ubyte, in *ubyte, in usize) int`
-- `foreign memchr(in ptr, in int, in usize) ptr`
-- `foreign strchr(in *ubyte, in int) *ubyte`
-- `foreign strcspn(in *ubyte, in *ubyte) usize`
-- `foreign strpbrk(in *ubyte, in *ubyte) *ubyte`
-- `foreign strrchr(in *ubyte, in ubyte) *ubyte`
-- `foreign strspn(in *ubyte, in *ubyte) usize`
-- `foreign strstr(in *ubyte, in *ubyte) *ubyte`
-- `foreign strtok(inout *ubyte, in *ubyte) *ubyte`
-- `foreign memset(out ptr, in ubyte, in usize) ptr`
-- `foreign strlen(in *ubyte) usize`
-- `foreign strerror(in int) *ubyte`
+- `foreign memcpy(out ptr, ptr, usize) ptr`
+- `foreign memmove(out ptr, ptr, usize) ptr`
+- `foreign strcpy(out *ubyte, *ubyte) *ubyte`
+- `foreign strncpy(out *ubyte, *ubyte, usize) *ubyte`
+- `foreign strcat(out *ubyte, *ubyte) *ubyte`
+- `foreign strncat(out *ubyte, *ubyte, usize) *ubyte`
+- `foreign memcmp(ptr, ptr, usize) int`
+- `foreign strcmp(*ubyte, *ubyte) int`
+- `foreign strcoll(*ubyte, *ubyte) int`
+- `foreign strncmp(*ubyte, *ubyte, usize) int`
+- `foreign memchr(ptr, int, usize) ptr`
+- `foreign strchr(*ubyte, int) *ubyte`
+- `foreign strcspn(*ubyte, *ubyte) usize`
+- `foreign strpbrk(*ubyte, *ubyte) *ubyte`
+- `foreign strrchr(*ubyte, ubyte) *ubyte`
+- `foreign strspn(*ubyte, *ubyte) usize`
+- `foreign strstr(*ubyte, *ubyte) *ubyte`
+- `foreign strtok(inout *ubyte, *ubyte) *ubyte`
+- `foreign memset(out ptr, ubyte, usize) ptr`
+- `foreign strlen(*ubyte) usize`
+- `foreign strerror(int) *ubyte`
 - `foreign strdup(*ubyte) *ubyte`
