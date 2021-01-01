@@ -37,7 +37,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`math.adept`](math-v2.4) - Common Math Definitions - Superset of [`2.4/cmath.adept`](cmath-v2.4)
   - [`mt19937.adept`](mt19937-v2.4) - MT19937 Pseudo Random Number Generator
   - [`parse.adept`](parse-v2.4) - String Conversion Routines
-  - `random.adept` - Random Numbers
+  - [`random.adept`](random-v2.4) - Random Numbers
   - `string_util.adept` - String Utilities
   - `terminal.adept` - Terminal IO
   - `where.adept` - Cross-platform way of getting Executable's Location
