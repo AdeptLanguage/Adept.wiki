@@ -1,5 +1,5 @@
 # terminal
-[`2.4/terminal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/cfcba7e36154fdd2c71f7edfeb3e903af3f68f1b/2.4/terminal.adept) defines several utilities for working with terminal input/output.
+[`2.4/terminal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/2.4/terminal.adept) defines several utilities for working with terminal input/output.
 
 ### Functions
 - `func print(string String) void`
