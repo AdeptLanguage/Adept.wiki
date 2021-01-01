@@ -63,7 +63,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`csignal.adept`](sys-csignal-v2.4) - `<signal.h>` Definitions
   - [`cstdio.adept`](sys-cstdio-v2.4) - `<stdio.h>` Definitions
   - [`cstdlib.adept`](sys-cstdlib-v2.4) - `<stdlib.h>` Definitions
-  - `cstring.adept` - `<string.h>` Definitions
+  - [`cstring.adept`](sys-cstring-v2.4) - `<string.h>` Definitions
   - [`ctime.adept`](sys-ctime-v2.4) - `<time.h>` Definitions
 - `tinyobj/`
   - `tinyobj.adept` - TinyOBJLoader-C Port
