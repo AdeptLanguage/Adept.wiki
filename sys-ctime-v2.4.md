@@ -20,7 +20,7 @@ define CLOCKS_PER_SEC = 1000
 ### Functions
 - `foreign clock() clock_t`
 - `foreign difftime(time_t, time_t) double`
-- `foreign mkdir(*tm) time_t`
+- `foreign mktime(*tm) time_t`
 - `foreign time(*time_t) time_t`
 - `foreign asctime(*tm) *ubyte`
 - `foreign ctime(*time_t) *ubyte`
