@@ -1,5 +1,5 @@
 # sys/ctime
-[`sys/ctime.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/sys/ctime.adept) contains symbols from `<time.h>`.
+[`sys/ctime.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/4dccba968feb91157ecf697696adf1564b0bde0d/sys/ctime.adept) contains symbols from `<time.h>`.
 
 ### Type Aliases
 ```
