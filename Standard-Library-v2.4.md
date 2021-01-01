@@ -32,7 +32,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`cstdio.adept`](cstdio-v2.4) - Superset of [`sys/cstdio.adept`](sys-cstdio-v2.4) with friendlier functions
   - [`cstdlib.adept`](cstdlib-v2.4) - Superset of [`sys/cstdlib.adept`](sys-cstdlib-v2.4) with friendlier functions
   - [`cstring.adept`](cstring-v2.4) - Superset of [`sys/cstring.adept`](sys-cstring-v2.4) with friendlier functions
-  - `ctime.adept` - Superset of `sys/ctime.adept` with friendlier functions
+  - [`ctime.adept`](ctime-v2.4) - Superset of [`sys/ctime.adept`](sys-ctime-v2.4) with friendlier functions
   - [`list_util.adept`](list_util-v2.4) - List Utilities
   - [`math.adept`](math-v2.4) - Common Math Definitions - Superset of `2.4/cmath.adept`
   - `mt19937.adept` - MT19937 Pseudo Random Number Generator
@@ -64,7 +64,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`cstdio.adept`](sys-cstdio-v2.4) - `<stdio.h>` Definitions
   - [`cstdlib.adept`](sys-cstdlib-v2.4) - `<stdlib.h>` Definitions
   - `cstring.adept` - `<string.h>` Definitions
-  - `ctime.adept` - `<time.h>` Definitions
+  - [`ctime.adept`](sys-ctime-v2.4) - `<time.h>` Definitions
 - `tinyobj/`
   - `tinyobj.adept` - TinyOBJLoader-C Port
 - `unix/`
