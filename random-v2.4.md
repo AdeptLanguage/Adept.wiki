@@ -16,7 +16,7 @@ define RANDOM_RANGE = /* ??? */
 
 - `func random() uint`
 
-  Returns a random [`uint`](uint-v2.4) in the range `[0, RANDOM_MAX]`.
+  Returns a random [`uint`](uint-v2.4) in the range `[0, RANDOM_RANGE)`.
 
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/4dccba968feb91157ecf697696adf1564b0bde0d/2.4/random.adept#L17-L23)
 
