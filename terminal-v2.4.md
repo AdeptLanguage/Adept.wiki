@@ -28,7 +28,7 @@
   
   Each value must be either a [`String`](String-v2.4) or primitive.
   
-  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be `true`
+  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.4)
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/2.4/terminal.adept#L21-L23)
 
@@ -58,7 +58,7 @@
   
   Each value must be either a [`String`](String-v2.4) or primitive.
   
-  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be `true`.
+  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.4).
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/2.4/terminal.adept#L95-L97)
 
@@ -68,7 +68,7 @@
   
   Each value must be either a [`String`](String-v2.4) or primitive.
   
-  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be `true`.
+  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.4).
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/2.4/terminal.adept#L91-L93)
 
@@ -251,7 +251,7 @@
   
   Prints a collection of values in a [`VariadicArray`](VariadicArray-v2.4) to standard output.
   
-  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be `true`.
+  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.4).
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/2.4/terminal.adept#L39-L85)
 
@@ -259,7 +259,7 @@
 
   Prints a collection of values in to standard output.
   
-  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be `true`.
+  Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.4).
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/2.4/terminal.adept#L87-L89)
 
