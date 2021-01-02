@@ -98,4 +98,3 @@ By default, structures contain padding in order to improve access performance. T
 ```
 packed struct MyFileHeader (magic ushort, version uint, offset1, offset2 usize)
 ```
-Packed structures will not have padding in-between fields. This is good for values that will be stored on disk or sent over the network.
