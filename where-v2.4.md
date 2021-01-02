@@ -1,7 +1,5 @@
 # where
-`2.4/where.adept` defines a cross-platform way of getting the running executable's location.
-
-Only Windows and MacOS are supported.
+`2.4/where.adept` defines a cross-platform way of getting the running executable's location on Windows and MacOS.
 
 ### Functions
 - `func where() String`
