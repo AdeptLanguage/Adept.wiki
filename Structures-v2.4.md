@@ -94,7 +94,7 @@ Person's name is: Isaac Shelton
 ```
 
 ### Packed Structures
-By default, structures contain padding in order to improve access performance. This can be disabled using the `packed` keyword.
+By default, structures contain padding in order to improve access performance. This can be disabled using the [`packed`](packed-v2.4) keyword.
 ```
 packed struct MyFileHeader (magic ushort, version uint, offset1, offset2 usize)
 ```
