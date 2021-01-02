@@ -40,7 +40,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`random.adept`](random-v2.4) - Random Numbers
   - [`string_util.adept`](string_util-v2.4) - String Utilities
   - [`terminal.adept`](terminal-v2.4) - Terminal IO
-  - `where.adept` - Cross-platform way of getting Executable's Location
+  - [`where.adept`](where-v2.4) - Cross-platform way of getting Executable's Location
 - `alut/`
   - `alut.adept` - OpenAL Utility Toolkit Wrapper (Windows & MacOS)
 - `glfw/`
