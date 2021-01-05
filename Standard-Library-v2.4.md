@@ -42,7 +42,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`terminal.adept`](terminal-v2.4) - Terminal IO
   - [`where.adept`](where-v2.4) - Cross-platform way of getting Executable's Location
 - `alut/`
-  - `alut.adept` - OpenAL Utility Toolkit Wrapper (Windows & MacOS)
+  - [`alut.adept`](alut-v2.4) - OpenAL Utility Toolkit Wrapper (Windows & MacOS)
 - `glfw/`
   - `glfw.adept` - GLFW Wrapper
 - `machine/`
