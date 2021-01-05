@@ -46,7 +46,7 @@ See [how to manually install the standard library](Standard-Library-Installation
 - `glfw/`
   - [`glfw.adept`](glfw-v2.4) - GLFW Wrapper
 - `machine/`
-  - `endian.adept` - Endianness Utilities
+  - [`endian.adept`](endian-v2.4) - Endianness Utilities
 - `openal/`
   - `openal.adept` - OpenAL Wrapper
 - `opengl/`
