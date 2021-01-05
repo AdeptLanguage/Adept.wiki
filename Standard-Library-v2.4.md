@@ -44,7 +44,7 @@ See [how to manually install the standard library](Standard-Library-Installation
 - `alut/`
   - [`alut.adept`](alut-v2.4) - OpenAL Utility Toolkit Wrapper (Windows & MacOS)
 - `glfw/`
-  - `glfw.adept` - GLFW Wrapper
+  - [`glfw.adept`](glfw-v2.4) - GLFW Wrapper
 - `machine/`
   - `endian.adept` - Endianness Utilities
 - `openal/`
