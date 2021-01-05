@@ -1,5 +1,5 @@
 # glfw
-[`glfw/glfw.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/glfw/glfw.adept) is a wrapper for GLFW for Windows, x86_64 MacOS, and x86_64 GNU-Linux.
+[`glfw/glfw.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/glfw/glfw.adept) is a wrapper for [GLFW](https://www.glfw.org/) for Windows, x86_64 MacOS, and x86_64 GNU-Linux.
 
 ### Structures
 ```
