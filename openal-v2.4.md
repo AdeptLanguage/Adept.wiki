@@ -1,7 +1,7 @@
 # openal
 [`openal/openal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/openal/openal.adept) contains a wrapper for OpenAL for Windows and MacOS.
 
-Windows executables that use ALUT will need `OpenAL32.dll`.
+Windows executables that use OpenAL will need `OpenAL32.dll`.
 
 Some windows executables will also require libgcc_s_seh-1.dll, libstdc++-6.dll, and/or libwinpthread-1.dll. Copies of these can be found in the folder above the import folder on windows. You can see where your import folder is by doing adept --version.
 
