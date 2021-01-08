@@ -81,6 +81,17 @@ define TINYOBJ_MAX_FACES_PER_F_LINE = 16
 
 #default get_file_contents_32_bit false
 
+#unless get_file_contents_32_bit
+    #if __windows__
+        foreign fseeko64(*FILE, long, int) int
+        foreign ftello64(*FILE) long
+    #else
+        import 'unix/off_t.adept'
+        foreign fseeko(*FILE, off_t, int) int
+        foreign ftello(*FILE) off_t
+    #end
+#end
+
 import cstdio
 import cstdlib
 import String
