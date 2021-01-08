@@ -52,7 +52,7 @@ See [how to manually install the standard library](Standard-Library-Installation
 - `opengl/`
   - [`opengl.adept`](opengl-v2.4) - OpenGL Wrapper
 - `posix/`
-  - `pthread.adept` - POSIX pthread_t Wrapper
+  - [`pthread.adept`](posix-pthread-v2.4) - POSIX pthread_t Wrapper
 - `stb/`
   - `image.adept` - std_image Wrapper
   - `vorbis.adept` - std_vorbis Wrapper
