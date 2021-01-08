@@ -1,5 +1,5 @@
 # unix/arpa/inet
-`unix/arpa/inet.adept` contains definitions from `<arpa/inet.h>`.
+[`unix/arpa/inet.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/unix/arpa/inet.adept) contains definitions from `<arpa/inet.h>`.
 
 ### Functions
 - `func htonl(x uint) uint`
