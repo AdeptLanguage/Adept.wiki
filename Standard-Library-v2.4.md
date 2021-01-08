@@ -48,7 +48,7 @@ See [how to manually install the standard library](Standard-Library-Installation
 - `machine/`
   - [`endian.adept`](endian-v2.4) - Endianness Utilities
 - `openal/`
-  - `openal.adept` - OpenAL Wrapper
+  - [`openal.adept`](openal-v2.4) - OpenAL Wrapper
 - `opengl/`
   - `opengl.adept` - OpenGL Wrapper
 - `posix/`
