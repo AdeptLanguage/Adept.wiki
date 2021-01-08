@@ -74,9 +74,9 @@ See [how to manually install the standard library](Standard-Library-Installation
     - [`in.adept`](unix-netinet-in-v2.4) - `<netinet/in.h>` Definitions
     - [`tcp.adept`](unix-netinet-tcp-v2.4) - `<netinet/tcp.h>` Definitions
   - `sys/`
-    - `ioctl.adept` - `<sys/ioctl.h>` Definitions
-    - `select.adept` - `<sys/select.h>` Definitions
-    - `socket.adept` - `<sys/socket.h>` Definitions
+    - [`ioctl.adept`](unix-sys-ioctl-v2.4) - `<sys/ioctl.h>` Definitions
+    - [`select.adept`](unix-sys-select-v2.4) - `<sys/select.h>` Definitions
+    - [`socket.adept`](unix-sys-socket-v2.4) - `<sys/socket.h>` Definitions
   - `dlfcn.adept`
   - `fd_set.adept`
   - `gid_t.adept`
