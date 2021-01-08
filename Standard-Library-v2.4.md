@@ -77,7 +77,7 @@ See [how to manually install the standard library](Standard-Library-Installation
     - [`ioctl.adept`](unix-sys-ioctl-v2.4) - `<sys/ioctl.h>` Definitions
     - [`select.adept`](unix-sys-select-v2.4) - `<sys/select.h>` Definitions
     - [`socket.adept`](unix-sys-socket-v2.4) - `<sys/socket.h>` Definitions
-  - `dlfcn.adept`
+  - [`dlfcn.adept`](unix-dlfcn-v2.4)
   - `fd_set.adept`
   - `gid_t.adept`
   - `in_addr_t.adept`
