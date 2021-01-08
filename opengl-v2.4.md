@@ -1,7 +1,7 @@
 # opengl
 [`opengl/opengl.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/opengl/opengl.adept) contains a wrapper for OpenGL for Windows, MacOS, and Linux (requires `libGL.so` installed).
 
-Functions from Modern versions of OpenGL are looked up at runtime via the `openglInit()` function.
+Functions from Modern versions of OpenGL must be looked up at runtime using the `openglInit()` function.
 
 ### Helper Functions
 - `openglInit() void`
