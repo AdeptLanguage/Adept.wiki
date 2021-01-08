@@ -2,47 +2,47 @@
 [`sys/cmath.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/sys/cmath.adept) defines math definitions from `<math.h>`.
 
 ### Functions
-- `foreign acos(in double) double`
-- `foreign acosf(in float) float`
-- `foreign asin(in double) double`
-- `foreign asinf(in float) float`
-- `foreign atan(in double) double`
-- `foreign atanf(in float) float`
-- `foreign atan2(in double, in double) double`
-- `foreign atan2f(in float, in float) float`
-- `foreign cos(in double) double`
-- `foreign cosf(in float) float`
-- `foreign cosh(in double) double`
-- `foreign coshf(in float) float`
-- `foreign sin(in double) double`
-- `foreign sinf(in float) float`
-- `foreign sinh(in double) double`
-- `foreign sinhf(in float) float`
-- `foreign tan(in double) double`
-- `foreign tanf(in float) float`
-- `foreign tanh(in double) double`
-- `foreign tanhf(in float) float`
-- `foreign exp(in double) double`
-- `foreign expf(in float) float`
-- `foreign frexp(in double, out *int) double`
-- `foreign frexpf(in float, out *int) float`
-- `foreign lxexp(in double, in int) double`
-- `foreign lxexpd(in float, in int) float`
-- `foreign log(in double) double`
-- `foreign logf(in float) float`
-- `foreign log10(in double) double`
-- `foreign log10f(in float) float`
-- `foreign modf(in double, out *double) double`
-- `foreign modff(in float, out *float) float`
-- `foreign pow(in double, in double) double`
-- `foreign powf(in float, in float) float`
-- `foreign sqrt(in double) double`
-- `foreign sqrtf(in float) float`
-- `foreign ceil(in double) double`
-- `foreign ceilf(in float) float`
-- `foreign fabs(in double) double`
-- `foreign fabsf(in float) float`
-- `foreign floor(in double) double`
-- `foreign floorf(in float) float`
-- `foreign fmod(in double, in double) double`
-- `foreign fmodf(in float, in float) float`
+- `foreign acos(double) double`
+- `foreign acosf(float) float`
+- `foreign asin(double) double`
+- `foreign asinf(float) float`
+- `foreign atan(double) double`
+- `foreign atanf(float) float`
+- `foreign atan2(double, double) double`
+- `foreign atan2f(float, float) float`
+- `foreign cos(double) double`
+- `foreign cosf(float) float`
+- `foreign cosh(double) double`
+- `foreign coshf(float) float`
+- `foreign sin(double) double`
+- `foreign sinf(float) float`
+- `foreign sinh(double) double`
+- `foreign sinhf(float) float`
+- `foreign tan(double) double`
+- `foreign tanf(float) float`
+- `foreign tanh(double) double`
+- `foreign tanhf(float) float`
+- `foreign exp(double) double`
+- `foreign expf(float) float`
+- `foreign frexp(double, out *int) double`
+- `foreign frexpf(float, out *int) float`
+- `foreign lxexp(double, int) double`
+- `foreign lxexpd(float, int) float`
+- `foreign log(double) double`
+- `foreign logf(float) float`
+- `foreign log10(double) double`
+- `foreign log10f(float) float`
+- `foreign modf(double, out *double) double`
+- `foreign modff(float, out *float) float`
+- `foreign pow(double, double) double`
+- `foreign powf(float, float) float`
+- `foreign sqrt(double) double`
+- `foreign sqrtf(float) float`
+- `foreign ceil(double) double`
+- `foreign ceilf(float) float`
+- `foreign fabs(double) double`
+- `foreign fabsf(float) float`
+- `foreign floor(double) double`
+- `foreign floorf(float) float`
+- `foreign fmod(double, double) double`
+- `foreign fmodf(float, float) float`
