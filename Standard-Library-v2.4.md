@@ -50,7 +50,7 @@ See [how to manually install the standard library](Standard-Library-Installation
 - `openal/`
   - [`openal.adept`](openal-v2.4) - OpenAL Wrapper
 - `opengl/`
-  - `opengl.adept` - OpenGL Wrapper
+  - [`opengl.adept`](opengl-v2.4) - OpenGL Wrapper
 - `posix/`
   - `pthread.adept` - POSIX pthread_t Wrapper
 - `stb/`
