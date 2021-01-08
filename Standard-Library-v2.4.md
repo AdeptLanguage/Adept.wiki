@@ -78,7 +78,7 @@ See [how to manually install the standard library](Standard-Library-Installation
     - [`select.adept`](unix-sys-select-v2.4) - `<sys/select.h>` Definitions
     - [`socket.adept`](unix-sys-socket-v2.4) - `<sys/socket.h>` Definitions
   - [`dlfcn.adept`](unix-dlfcn-v2.4)
-  - `fd_set.adept`
+  - [`fd_set.adept`](unix-fd_set-2.4)
   - `gid_t.adept`
   - `in_addr_t.adept`
   - `in_port_t.adept`
