@@ -54,7 +54,7 @@ See [how to manually install the standard library](Standard-Library-Installation
 - `posix/`
   - [`pthread.adept`](posix-pthread-v2.4) - POSIX pthread_t Wrapper
 - `stb/`
-  - `image.adept` - std_image Wrapper
+  - [`image.adept`](stb-image-v2.4) - std_image Wrapper
   - `vorbis.adept` - std_vorbis Wrapper
 - `sys/`
   - [`cerrno.adept`](sys-cerrno-v2.4) - `<errno.h>` Definitions
