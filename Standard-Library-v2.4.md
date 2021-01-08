@@ -69,10 +69,10 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`tinyobj.adept`](tinyobj-v2.4) - TinyOBJLoader-C Port
 - `unix/`
   - `arpa/`
-    - `inet.adept` - `<arpa/inet.h>` Definitions
+    - [`inet.adept`](unix-arpa-inet-v2.4) - `<arpa/inet.h>` Definitions
   - `netinet/`
-    - `in.adept` - `<netinet/in.h>` Definitions
-    - `tcp.adept` - `<netinet/tcp.h>` Definitions
+    - [`in.adept`](unix-netinet-in-v2.4) - `<netinet/in.h>` Definitions
+    - [`tcp.adept`](unix-netinet-tcp-v2.4) - `<netinet/tcp.h>` Definitions
   - `sys/`
     - `ioctl.adept` - `<sys/ioctl.h>` Definitions
     - `select.adept` - `<sys/select.h>` Definitions
