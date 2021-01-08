@@ -1,5 +1,5 @@
 # unix/netinet/in
-[`unix/netinet/in.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/unix/netinet/in.adept#L92) contains definitions from `<netinet/in.h>`.
+[`unix/netinet/in.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/unix/netinet/in.adept) contains definitions from `<netinet/in.h>`.
 
 ### Type Aliases
 ```
