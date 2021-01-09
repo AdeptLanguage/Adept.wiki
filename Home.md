@@ -71,4 +71,5 @@
 - Added `--ignore-*` compiler flags and `pragma ignore_` pragma directives
 - Improved compilation performance
 - Improved error and warning message format
+- Cross-Compilation from MacOS to Windows with `--windows`
 - Fix some bugs
