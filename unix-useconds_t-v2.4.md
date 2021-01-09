@@ -3,5 +3,5 @@
 
 ### Type Aliases
 ```
-alias alias useconds_t = uint = uint
+alias useconds_t = uint
 ```
