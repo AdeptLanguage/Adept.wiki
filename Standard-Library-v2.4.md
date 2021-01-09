@@ -79,10 +79,10 @@ See [how to manually install the standard library](Standard-Library-Installation
     - [`socket.adept`](unix-sys-socket-v2.4) - `<sys/socket.h>` Definitions
   - [`dlfcn.adept`](unix-dlfcn-v2.4)
   - [`fd_set.adept`](unix-fd_set-2.4)
-  - `gid_t.adept`
-  - `in_addr_t.adept`
-  - `in_port_t.adept`
-  - `iovec_t.adept`
+  - [`gid_t.adept`](unix-gid_t-v2.4)
+  - [`in_addr_t.adept`](unix-in_addr_t-v2.4)
+  - [`in_port_t.adept`](unix-in_port_t-v2.4)
+  - [`iovec_t.adept`](unix-iovec_t-v2.4)
   - `netdb.adept`
   - `off_t.adept`
   - `pid_t.adept`
