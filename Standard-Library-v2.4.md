@@ -93,4 +93,4 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`unistd.adept`](unix-unistd-v2.4)
   - [`useconds_t.adept`](unix-useconds_t-v2.4)
 - `windows/`
-  - `winsock.adept`
+  - [`winsock.adept`](windows-winsock-v2.4)
