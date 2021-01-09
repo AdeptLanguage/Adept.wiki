@@ -83,14 +83,14 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`in_addr_t.adept`](unix-in_addr_t-v2.4)
   - [`in_port_t.adept`](unix-in_port_t-v2.4)
   - [`iovec_t.adept`](unix-iovec_t-v2.4)
-  - `netdb.adept`
-  - `off_t.adept`
-  - `pid_t.adept`
-  - `sa_family_t.adept`
-  - `socklen_t.adept`
-  - `timeval.adept`
-  - `uid_t.adept`
-  - `unistd.adept`
-  - `useconds_t.adept`
+  - [`netdb.adept`](unix-netdb-v2.4)
+  - [`off_t.adept`](unix-off_t-v2.4)
+  - [`pid_t.adept`](unix-pid_t-v2.4)
+  - [`sa_family_t.adept`](unix-sa_family_t-v2.4)
+  - [`socklen_t.adept`](unix-socklen_t-v2.4)
+  - [`timeval.adept`](unix-timeval-v2.4)
+  - [`uid_t.adept`](unix-uid_t-v2.4)
+  - [`unistd.adept`](unix-unistd-v2.4)
+  - [`useconds_t.adept`](unix-useconds_t-v2.4)
 - `windows/`
   - `winsock.adept`
