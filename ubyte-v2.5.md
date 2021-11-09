@@ -1,4 +1,4 @@
-# ubyte
+# ubyte and *ubyte
 `ubyte` represents the type of an unsigned byte value. It can hold values `[0, 255]`.
 
 ### Specifications
@@ -11,6 +11,19 @@ Character literals are specified by using a single character C-string with the `
 ```
 letter_a ubyte = 'A'ub
 ```
+
+Some special characters can be created using escape sequences
+```
+'\n'    // Newline
+'\r'    // Carriage Return
+'\t'    // Tab
+'\b'    // Backspace
+'\e'    // ESC
+'\0'    // Null
+'\''    // Apostrophe
+'\\'    // Backslash
+```
+
 
 ## Common Uses
 ### Null-Terminated Strings
