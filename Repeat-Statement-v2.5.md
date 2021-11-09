@@ -94,3 +94,11 @@ repeat counting_to_ten : 10 {
     if idx == 6, break counting_to_ten
 }
 ```
+
+### Renaming idx
+You can use a different name instead of `idx` inside of `repeat` loops by putting after the count condition the `using` keyword followed by a different name
+```
+repeat 10 using i {
+    printf("%d\n", i)
+}
+```
