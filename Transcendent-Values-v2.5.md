@@ -22,6 +22,11 @@ See [meta expressions](Meta-Expressions-v2.5) for more information
 The compiler defines some special transcendent variables
 - [`__compiler__`](transcendent-__compiler__-v2.5)
 - [`__compiler_version__`](transcendent-__compiler_version__-v2.5)
+- [`__compiler_version_name__`](transcendent-__compiler_version_name__-v2.5)
+- [`__compiler_major__`](transcendent-__compiler_major__-v2.5)
+- [`__compiler_minor__`](transcendent-__compiler_minor__-v2.5)
+- [`__compiler_release__`](transcendent-__compiler_release__-v2.5)
+- [`__compiler_qualifier__`](transcendent-__compiler_qualifier__-v2.5)
 - [`__windows__`](transcendent-__windows__-v2.5)
 - [`__macos__`](transcendent-__macos__-v2.5)
 - [`__unix__`](transcendent-__unix__-v2.5)
