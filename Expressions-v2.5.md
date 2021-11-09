@@ -8,6 +8,8 @@
 - [Casts](Casts-v2.5)
 - [New and Delete](New-and-Delete-v2.5)
 - [Sizeof](Sizeof-v2.5)
+- [Alignof](Alignof-v2.5)
+- [Typenameof](Typenameof-v2.5)
 - [Enum Value](Enum-Value-v2.5)
 - [Typeinfo](Typeinfo-Expression-v2.5)
 - [Ternary Conditional](Ternary-Operator-v2.5)
