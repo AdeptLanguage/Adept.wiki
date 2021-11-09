@@ -26,3 +26,6 @@ func printNameOfType(_something *$T) {
 ```
 You passed a pointer to Thing
 ```
+
+### Note
+As opposed to older methods of using RTTI for the same effect, the usage of `typenameof` does not require [runtime type information](Runtime-Type-Information-v2.5) to be enabled.
