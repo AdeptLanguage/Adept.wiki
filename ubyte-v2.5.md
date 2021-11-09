@@ -12,6 +12,19 @@ Character literals are specified by using a single character C-string with the `
 letter_a ubyte = 'A'ub
 ```
 
+Some special characters can be created using escape sequences
+```
+'\n'    // Newline
+'\r'    // Carriage Return
+'\t'    // Tab
+'\b'    // Backspace
+'\e'    // ESC
+'\0'    // Null
+'\''    // Apostrophe
+'\\'    // Backslash
+```
+
+
 ## Common Uses
 ### Null-Terminated Strings
 Most commonly, `ubyte` is used for null-terminated strings.
