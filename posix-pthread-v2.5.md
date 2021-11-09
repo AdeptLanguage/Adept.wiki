@@ -1,5 +1,5 @@
 # posix/pthread
-[`posix/pthread.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/f4259ee3c7bbe2770086d0e296707d8a90844ce8/posix/pthread.adept) contains definitions for using posix threads on Windows, MacOS, and Linux.
+[`posix/pthread.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/posix/pthread.adept) contains definitions for using posix threads on Windows, MacOS, and Linux.
 
 ### Structures
 ```

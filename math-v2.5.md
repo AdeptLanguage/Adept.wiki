@@ -1,5 +1,5 @@
 # math
-[`2.5/math.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/math.adept) defines a commonly used math procedures.
+[`2.5/math.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/math.adept) defines a commonly used math procedures.
 
 ### Constant Expression Definitions
 ```
@@ -14,43 +14,43 @@ define SQRT2 = 1.41421356237309504880168872420969807856967187537694807317667974
 
   Returns the larger of two values.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/math.adept#L7)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/math.adept#L7)
 
 - `func max(a, b, c $T) $T`
 
   Returns the largest of three values.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/math.adept#L9)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/math.adept#L9)
 
 - `func min(a, b $T) $T`
 
   Returns the smaller of two values.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/math.adept#L8)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/math.adept#L8)
 
 - `func min(a, b, c $T) $T`
 
   Returns the smallest of three values.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/math.adept#L10)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/math.adept#L10)
 
 - `func clamp(value $T, min, max $~T) $T`
 
   Returns a value clamped between `min` and `max`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/math.adept#L12-L16)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/math.adept#L12-L16)
 
 - `func distance(x1, y1, x2, y2 float) float`
 
   Returns the distance between two points.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/math.adept#L18-L22)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/math.adept#L18-L22)
 
 - `func distance(x1, y1, x2, y2 double) double`
 
   Returns the distance between two points.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/math.adept#L24-L28)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/math.adept#L24-L28)
 
 ### Other Symbols
 Other symbols are imported indirectly from [`2.5/cmath.adept`](cmath-v2.5)

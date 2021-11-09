@@ -1,5 +1,5 @@
 # audio
-[`2.5/audio.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept) defines a basic API for playing `.ogg` and `.wav` files.
+[`2.5/audio.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept) defines a basic API for playing `.ogg` and `.wav` files.
 
 This file is only officially supported on Windows and MacOS.
 
@@ -11,31 +11,31 @@ struct Sound (buffer_id uint, loop bool, volume float)
 
   Creates a new sound buffer and loads a sound from a file into it.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L33-L83)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L33-L83)
 
 - `func load(this *Sound, filename *ubyte, looping bool, volume float) successful`
   
   Creates a new sound buffer and loads a sound from a file into it.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L85-L88)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L85-L88)
 
 - `func create(this *Sound) void`
 
   Creates a sound buffer.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L85)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L85)
 
 - `func create(this *Sound, buffer_id uint) void`
 
   Sets the sound buffer to an existing OpenAL buffer.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L90-L93)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L90-L93)
 
 - `func destroy(this *Sound) void`
 
   Destroys the internal sound buffer of a `Sound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L95-L97)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L95-L97)
 
 ```
 struct SoundPlayer (source_id uint, volume float)
@@ -44,61 +44,61 @@ struct SoundPlayer (source_id uint, volume float)
 
   Initializes a `SoundPlayer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L101-L116)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L101-L116)
 
 - `func destroy(this *SoundPlayer) void`
 
   Destroys a `SoundPlayer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L159-L161)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L159-L161)
 
 - `func bindSound(this *SoundPlayer, sound Sound) void`
 
   Sets the target `Sound` for a `SoundPlayer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L118-L124)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L118-L124)
 
 - `func play(this *SoundPlayer) void`
 
   Plays the `Sound` of a `SoundPlayer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L126-L128)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L126-L128)
 
 - `func play(this *SoundPlayer, sound Sound) void`
 
   Sets the `Sound` of a `SoundPlayer` and then plays it.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L130-L135)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L130-L135)
 
 - `func pause(this *SoundPlayer) void`
 
   Pauses a `SoundPlayer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L137-L139)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L137-L139)
 
 - `func stop(this *SoundPlayer) void`
 
   Stops a `SoundPlayer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L141-L143)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L141-L143)
 
 - `func isPlaying(this *SoundPlayer) bool`
 
   Returns whether a `SoundPlayer` is playing a sound.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L145-L149)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L145-L149)
 
 - `func setVolume(this *SoundPlayer, new_volume_multiplier float) void`
 
   Sets the volume of a `SoundPlayer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L151-L153)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L151-L153)
 
 - `func setVolumeRaw(this *SoundPlayer, new_volume float) void`
 
   Sets the volume of a `SoundPlayer` without multiplying it by the initial volume.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L155-L157)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L155-L157)
 ```
 struct SoundMixer (
     player SoundPlayer,
@@ -112,121 +112,121 @@ struct SoundMixer (
 
   Initializes a `SoundMixer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L173-L180)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L173-L180)
 
 - `func destroy(this *SoundMixer) void`
 
   Destroys a `SoundMixer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L182-L184)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L182-L184)
 
 - `func setFadeSpeed(this *SoundMixer, fade_speed float) void`
 
   Sets the fading speed of a `SoundMixer`. `fade_speed` is a multiplier with `1.0f` being the default.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L186-L188)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L186-L188)
 
 - `func bindSound(this *SoundMixer, sound Sound) void`
 
   Sets the target `Sound` of a `SoundMixer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L190-L192)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L190-L192)
 
 - `func play(this *SoundMixer) void`
 
   Plays the target `Sound` of a `SoundMixer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L194-L196)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L194-L196)
 
 - `func play(this *SoundMixer, sound Sound) void`
 
   Sets the target `Sound` of a `SoundMixer` and then plays it.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L198-L201)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L198-L201)
 
 - `func playFadingIn(this *SoundMixer, sound Sound) void`
 
   Sets the target `Sound` of a `SoundMixer` and then plays it while fading in.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L203-L206)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L203-L206)
 
 - `func pause(this *SoundMixer) void`
 
   Pauses a `SoundMixer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L208-L210)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L208-L210)
 
 - `func stop(this *SoundMixer) void`
 
   Stops a `SoundMixer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L212-L214)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L212-L214)
 
 - `func isPlaying(this *SoundMixer) bool`
 
   Returns whether a `SoundMixer` is playing a sound.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L216-L218)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L216-L218)
 
 - `func update(this *SoundMixer) void`
 
   Updates a `SoundMixer` with a fixed time-step.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L220-L222)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L220-L222)
 
 - `func update(this *SoundMixer, delta float) void`
 
   Updates a `SoundMixer` with a variable time-step.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L220-L222)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L220-L222)
 
 - `func update(this *SoundMixer, delta float) void`
 
   Updates a `SoundMixer` with a variable time-step.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L224-L241)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L224-L241)
 
 - `func fadeOut(this *SoundMixer) void`
 
   Tells a `SoundMixer` to fade out.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L243-L246)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L243-L246)
 
 - `func fadeIn(this *SoundMixer) void`
 
   Tells a `SoundMixer` to fade in from a volume multiplier of `0.0f`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L248-L250)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L248-L250)
 
 - `func fadeIn(this *SoundMixer, start_from_zero_percent bool) void`
 
   Tells a `SoundMixer` to fade in. If `start_from_zero_percent `, then the fade in will be from a volume multiplier of `0.0f` otherwise the fade in will be from the current volume.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L252-L258)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L252-L258)
 
 - `func fadeIntoVolume(this *SoundMixer, volume_multiplier float) void`
 
   Tells a `SoundMixer` to fade into a different volume multiplier.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L260-L263)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L260-L263)
 
 - `func setVolume(this *SoundMixer, new_volume_multiplier float) void`
 
   Sets the volume multiplier of a `SoundMixer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L265-L268)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L265-L268)
 
 - `func setVolumeAmplifier(this *SoundMixer, amplifier float) void`
 
   Sets the volume amplifier of a `SoundMixer`. The volume amplifier will remain during transitions.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L270-L273)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L270-L273)
 
 - `func isSilent(this *SoundMixer) bool`
 
   Returns whether the volume multiplier of a `SoundMixer` is zero.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L275-L277)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L275-L277)
 
 ```
 struct PlayableSound (sound Sound, player SoundPlayer)
@@ -236,37 +236,37 @@ struct PlayableSound (sound Sound, player SoundPlayer)
 
   Destroys a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L301-L304)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L301-L304)
 
 - `func load(this *PlayableSound, filename String, looping bool, volume float) void`
 
   Loads a sound from a file to create a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L285-L289)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L285-L289)
 
 - `func load(this *PlayableSound, filename *ubyte, looping bool, volume float) void`
 
   Loads a sound from a file to create a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L281-L283)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L281-L283)
 
 - `func play(this *PlayableSound) void`
 
   Plays a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L291-L293)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L291-L293)
 
 - `func stop(this *PlayableSound) void`
 
   Stops a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L295-L297)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L295-L297)
 
 - `func isPlaying(this *PlayableSound) bool`
 
   Returns whether a `PlayableSound` is playing a sound.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L299)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L299)
 
 #### Enums
 ```
@@ -278,13 +278,13 @@ enum SoundMixerFade (NONE, IN, OUT)
 
   Initializes the audio API.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L14-L22)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L14-L22)
 
 - `func audioTerminate() void`
 
   De-initializes the audio API.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/2.5/audio.adept#L24-L26)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/audio.adept#L24-L26)
 
 #### Settings
 ```

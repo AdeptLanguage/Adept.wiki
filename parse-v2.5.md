@@ -1,5 +1,5 @@
 # parse
-[`2.5/parse.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/4dccba968feb91157ecf697696adf1564b0bde0d/2.5/parse.adept) contains utilities for converting [`String`](String-v2.5) values to/from other types.
+[`2.5/parse.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/parse.adept) contains utilities for converting [`String`](String-v2.5) values to/from other types.
 
 ### Methods
 - `func toBool(this *String) bool`

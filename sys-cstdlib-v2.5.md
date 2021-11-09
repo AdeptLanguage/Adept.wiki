@@ -1,5 +1,5 @@
 # sys/cstdlib
-[`sys/cstdlib.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/c7c358fa8a55eba5abbc77158ce696f12c00906b/sys/cstdlib.adept) contains symbols from `<stdlib.h>`.
+[`sys/cstdlib.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/sys/cstdlib.adept) contains symbols from `<stdlib.h>`.
 
 ### Constants
 ```
