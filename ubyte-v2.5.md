@@ -1,4 +1,4 @@
-# ubyte
+# ubyte and *ubyte
 `ubyte` represents the type of an unsigned byte value. It can hold values `[0, 255]`.
 
 ### Specifications
