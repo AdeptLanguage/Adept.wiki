@@ -44,7 +44,7 @@ Language:
 - Completed runtime type information for complex composite types
 - Added new transcendent variables `__compiler_major__`, `__compiler_minor__`, `__compiler_release__`, and `__compiler_version_name__`
 - Changed `__compiler_version__` to be a number instead of a string (`__compiler_version_name__` now exists for string version)
-- Added 'alignof Type' expression
+- Added `alignof Type` expression
 - Lots of bug fixes
 
 Standard Library:
