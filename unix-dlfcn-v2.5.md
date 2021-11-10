@@ -1,5 +1,5 @@
 # unix/dlfcn
-[`unix/dlfcn.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a17626da6f5398c4521167e71d290aed36ef0649/unix/dlfcn.adept) contains definitions from `<dlfcn.h>`.
+[`unix/dlfcn.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/unix/dlfcn.adept) contains definitions from `<dlfcn.h>`.
 
 ### Functions
 - `foreign dlclose(ptr) int`

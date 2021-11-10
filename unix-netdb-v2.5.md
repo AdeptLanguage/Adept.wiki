@@ -1,5 +1,5 @@
 # unix/netdb
-[`unix/netdb.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2982f1ff7de04e4866c502a0b85d177c6c667d3e/unix/netdb.adept) contains definitions from `<netdb.h>`.
+[`unix/netdb.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/unix/netdb.adept) contains definitions from `<netdb.h>`.
 
 ### Structures
 ```

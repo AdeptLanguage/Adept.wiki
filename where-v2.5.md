@@ -10,7 +10,7 @@
   
   On error, an empty string `""` is returned.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/where.adept#L43-L52)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/where.adept#L43)
 
 ### Usage Example
 This example reads a text file named `"file.txt"` piece by piece from the directory that the executable is in.

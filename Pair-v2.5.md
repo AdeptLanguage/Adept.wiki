@@ -4,8 +4,8 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `Pair` | ? bytes | Scoped | [`2.5/Pair.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/Pair.adept) |
-| `AsymmetricPair` | ? bytes | Scoped | [`2.5/Pair.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/Pair.adept) |
+| `Pair` | ? bytes | Scoped | [`2.5/Pair.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.5/Pair.adept) |
+| `AsymmetricPair` | ? bytes | Scoped | [`2.5/Pair.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.5/Pair.adept) |
 
 #### Definition
 ```
@@ -31,10 +31,10 @@ Children are freed when they run out of scope.
 
   Constructs a `Pair`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/Pair.adept#L5-L10)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Pair.adept#L5)
 
 - `func asymmetricPair(first $T, second $S) <$T, $S> AsymmetricPair`
 
   Constructs a `AsymmetricPair`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/Pair.adept#L12-L17)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Pair.adept#L12)

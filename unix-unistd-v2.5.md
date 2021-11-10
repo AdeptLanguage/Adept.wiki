@@ -1,5 +1,5 @@
 # unix/unistd
-[`unix/unistd.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2982f1ff7de04e4866c502a0b85d177c6c667d3e/unix/unistd.adept) contains definitions from `<unistd.h>`.
+[`unix/unistd.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/unix/unistd.adept) contains definitions from `<unistd.h>`.
 
 ### Functions
 - `foreign access(*ubyte, int) int`

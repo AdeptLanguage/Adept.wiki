@@ -1,5 +1,5 @@
 # sys/cstring
-[`sys/cstring.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/sys/cstring.adept) contains symbols from `<string.h>`.
+[`sys/cstring.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/sys/cstring.adept) contains symbols from `<string.h>`.
 
 ### Functions
 - `foreign memcpy(out ptr, ptr, usize) ptr`

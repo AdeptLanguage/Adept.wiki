@@ -1,18 +1,18 @@
 # terminal
-[`2.5/terminal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept) defines several utilities for working with terminal input/output.
+[`2.5/terminal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.5/terminal.adept) defines several utilities for working with terminal input/output.
 
 ### Functions
 - `func print(string String) void`
 
   Prints a [`String`](String-v2.5) to standard output.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L7-L10)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L7)
 
 - `func print(string *ubyte) void`
 
   Prints a C-String to standard output.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L12-L14)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L12)
 
 - `func print(thing $T) void`
 
@@ -20,7 +20,7 @@
   
   A `toString` function must exist for the type of `thing`. (e.g. `toString(MyType) String`)
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L16-L18)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L16)
 
 - `func print(values ...) void`
 
@@ -30,19 +30,19 @@
   
   Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.5)
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L21-L23)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L21)
 
 - `func place(string String) void`
 
   Prints a [`String`](String-v2.5) to standard output without a trailing newline.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L26-L28)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L26)
 
 - `func place(string *ubyte) void`
 
   Prints a C-String to standard output without a trailing newline.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L30-L32)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L30)
 
 - `func place(thing $T) void`
 
@@ -50,7 +50,7 @@
   
   A `toString` function must exist for the type of `thing`. (e.g. `toString(MyType) String`)
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L34-L36)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L34)
 
 - `func place(values ...) void`
 
@@ -60,7 +60,7 @@
   
   Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L95-L97)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L95)
 
 - `func placePlain(values ...) void`
 
@@ -70,25 +70,25 @@
   
   Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L91-L93)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L91)
 
 - `func newline() void`
 
   Prints a newline character to standard output.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L100-L102)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L100)
 
 - `func scan() String`
 
   Reads a [`String`](String-v2.5) from standard input.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L104-L106)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L104)
 
 - `func scan(prompt String) String`
 
   Prints a prompt to standard output and then reads a [`String`](String-v2.5) from standard input.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L108-L111)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L108)
 
 - `func scan(result *$T) successful`
 
@@ -96,13 +96,13 @@
   
   The function `func scan(prompt String, out result *$T) successful` must exist where `$T` is a specific type.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L113-L115)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L113)
 
 - `func scan(prompt String, out result *String) successful`
 
   Prints a prompt to standard output and then reads a [`String`](String-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L117-L120)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L117)
 
 - `func scan(prompt String, out result **ubyte) successful`
 
@@ -110,98 +110,98 @@
   
   The resulting C-String will be heap-allocated and should be freed using either `free()` or `delete`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L122-L125)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L122)
 
 - `func scan(prompt String, out result *bool) successful`
 
   Prints a prompt to standard output and then reads a [`bool`](bool-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L127-L130)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L127)
 
 - `func scan(prompt String, out result *byte) successful`
 
   Prints a prompt to standard output and then reads a [`byte`](byte-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L132-L136)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L132)
 
 - `func scan(prompt String, out result *ubyte) successful`
 
   Prints a prompt to standard output and then reads a [`ubyte`](ubyte-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L138-L142)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L138)
 
 - `func scan(prompt String, out result *short) successful`
 
   Prints a prompt to standard output and then reads a [`short`](short-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L144-L148)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L144)
 
 - `func scan(prompt String, out result *ushort) successful`
 
   Prints a prompt to standard output and then reads a [`ushort`](ushort-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L150-L154)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L150)
 
 - `func scan(prompt String, out result *int) successful`
 
   Prints a prompt to standard output and then reads an [`int`](int-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L156-L160)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L156)
 
 - `func scan(prompt String, out result *uint) successful`
 
   Prints a prompt to standard output and then reads a [`uint`](uint-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L162-L166)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L162)
 
 - `func scan(prompt String, out result *long) successful`
 
   Prints a prompt to standard output and then reads a [`long`](long-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L168-L172)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L168)
 
 - `func scan(prompt String, out result *ulong) successful`
 
   Prints a prompt to standard output and then reads a [`ulong`](ulong-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L174-L178)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L174)
 
 - `func scan(prompt String, out result *float) successful`
 
   Prints a prompt to standard output and then reads a [`float`](float-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L180-L184)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L180)
 
 - `func scan(prompt String, out result *double) successful`
 
   Prints a prompt to standard output and then reads a [`double`](double-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L186-L190)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L186)
 
 ### Less Relevant Functions
 - `func skim() String`
 
   Reads a [`String`](String-v2.5) from standard input until the next non-leading space or newline.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L202-L227)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L202)
 
 - `func skim(prompt String) String`
 
   Prints a prompt to standard output and then reads a [`String`](String-v2.5) from standard input until the next non-leading space or newline.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L229-L232)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L229)
 
 - `func skimInt() int`
 
   Reads an [`int`](int-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L234-L238)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L229)
 
 - `func skimInt(prompt String) int`
 
   Prints a prompt to standard output and then reads an [`int`](int-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L240-L244)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L234)
 
 - `func skimIntInto(out result *int) successful`
 
@@ -209,7 +209,7 @@
   
   Returns whether or not the input was successfully converted to an [`int`](int-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L246-L267)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L246)
 
 - `func skimIntInto(prompt String, out result *int) successful`
 
@@ -217,19 +217,19 @@
   
   Returns whether or not the input was successfully converted to an [`int`](int-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L269-L272)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L269)
 
 - `func skimDouble() double`
 
   Reads an [`double`](double-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L274-L277)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L269)
 
 - `func skimDouble(prompt String) double`
 
   Prints a prompt to standard output and then reads a [`double`](double-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L279-L283)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L274)
 
 - `func skimDoubleInto(out result *double) successful`
 
@@ -237,7 +237,7 @@
   
   Returns whether or not the input was successfully converted to a [`double`](double-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L285-L289)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L285)
 
 - `func skimDoubleInto(prompt String, out result *double) successful`
 
@@ -245,7 +245,7 @@
   
   Returns whether or not the input was successfully converted to an [`double`](double-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L291-L294)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L291)
 
 - `func vplace(values VariadicArray, separator String = "", separator_after_last bool = true, ending String = "", fname *ubyte = 'vplace') void`
   
@@ -253,7 +253,7 @@
   
   Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L39-L85)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L39)
 
 - `func placeEx(separator String, separator_after_last bool, ending String, values ...)`
 
@@ -261,7 +261,7 @@
   
   Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/a3b8b260862cd85c002556a2560f1305b3b81876/2.5/terminal.adept#L87-L89)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L87)
 
 ### Other Useful Indirectly Imported Functions
 - `func printf(format String, arguments ...) int`
