@@ -29,19 +29,19 @@ struct Any (type *AnyType, placeholder ulong)
 
   Calls `this.defer_func` if it isn't [`null`](null-v2.5). Used to deconstruct objects that require it.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L55)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L55-L63)
 
 - `func __assign__(this *Anything, other POD Anything) void`
 
   Transfers ownership of values with `this.ownership == Ownership::GIVEN`, otherwise assigns self to be a weak reference to the data of `other`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L98)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L98-L105)
 
 - `func __pass__(anything POD Anything) Anything`
 
   Transfers ownership of values with `this.ownership == Ownership::GIVEN` to be `Ownership::OWN`, otherwise if the passed value doesn't have `this.ownership == Ownership::OWN`, then a value will be returned with a weak reference to data of the passed value.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L108)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L108-L112)
 
 ### Memory Management
 `Anything` values are automatically freed when they run out of scope and have ownership.
@@ -51,56 +51,56 @@ struct Any (type *AnyType, placeholder ulong)
 
   Constructs an `Anything` containing a primitive value
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L9)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L9-L16)
 
 - `func Anything(pointer *$T) Anything`
 
   Constructs an `Anything` containing a pointer to a value
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L18)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L18-L25)
 
 - `func Anything(thing POD $T) Anything`
 
   Constructs an `Anything` containing a new zero-initialized value of type `$T` and then assigns `thing` to the new contained value
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L27)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L27-L35)
 
 - `func AnythingFromAny(any Any) Anything`
 
   Constructs an `Anything` from an `Any` by weakly referencing the data referenced in the `Any`
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L37)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L37-L43)
 
 - `func Anything(data ptr, type *AnyType, ownership Ownership, __defer__ func(ptr) void) Anything`
 
   Constructs an `Anything` from individual fields
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L45)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L45-L52)
 
 ### Methods
 - `func set(this *Anything, object *$T, ownership Ownership) void`
 
   Sets an `Anything` to an object. If the supplied `ownership` is `Ownership::OWN` or `Ownership::GIVEN`, then the `Anything` will gain ownership of the heap-allocated memory pointed to by `object` and responsibility for `__defer__`. Otherwise, the `Anything` will weakly reference the data pointed to by `object`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L65)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L65-L67)
 
 - `func set(this *Anything, data ptr, type *AnyType, ownership Ownership, defer_func func(ptr) void) void`
 
   Sets an `Anything` to an object. If the supplied `ownership` is `Ownership::OWN` or `Ownership::GIVEN`, then the `Anything` will gain ownership of the heap-allocated memory pointed to by `object` and responsibility for `__defer__`. Otherwise, the `Anything` will weakly reference the data pointed to by `object`. The `__defer__` function must be manually specified as `defer_func` and may be [null](null-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L69)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L69-L75)
 
 - `func commit(this *Anything) Anything`
 
   Changes the ownership of an `Anything` to be `Ownership::REFERENCE`. If the `Anything` previously had ownership, then an `Anything` value will be returned with `Ownership::GIVEN`, otherwise the original `Anything` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L77)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L77-L85)
 
 - `func donate(this *Anything) Anything`
 
   If the `Anything` has ownership, then the subject's ownership will be changed to `Ownership::DONOR` and an `Anything` value will be returned with `Ownership::GIVEN`, otherwise the original `Anything` will be returned. This method is used for transferring ownership of internal data of `Anything` values to other `Anything` values. If ownership was transferred, then the subject value will be completely invalidated and will be unable to be used afterwards.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L87)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Anything.adept#L87-L96)
 
 ### Notes
 - This file requires [runtime type information](Runtime-Type-Information-v2.5)

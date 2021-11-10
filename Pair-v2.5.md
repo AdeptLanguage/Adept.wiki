@@ -31,10 +31,10 @@ Children are freed when they run out of scope.
 
   Constructs a `Pair`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Pair.adept#L5)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Pair.adept#L5-L10)
 
 - `func asymmetricPair(first $T, second $S) <$T, $S> AsymmetricPair`
 
   Constructs a `AsymmetricPair`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Pair.adept#L12)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Pair.adept#L12-L17)

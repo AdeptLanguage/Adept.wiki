@@ -38,19 +38,19 @@ define SQRT2 = 1.41421356237309504880168872420969807856967187537694807317667974
 
   Returns a value clamped between `min` and `max`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/math.adept#L12)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/math.adept#L12-L16)
 
 - `func distance(x1, y1, x2, y2 float) float`
 
   Returns the distance between two points.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/math.adept#L18)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/math.adept#L18-L22)
 
 - `func distance(x1, y1, x2, y2 double) double`
 
   Returns the distance between two points.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/math.adept#L24)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/math.adept#L24-L28)
 
 ### Other Symbols
 Other symbols are imported indirectly from [`2.5/cmath.adept`](cmath-v2.5)

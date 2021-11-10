@@ -50,26 +50,26 @@ Arrays have no memory management. The programmer is responsible for managing the
 
   Constructs an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Array.adept#L26)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Array.adept#L26-L31)
 
 ### Methods
 - `func get(this *<$T> Array, index usize) $T`
 
   Gets an item from an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Array.adept#L33)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Array.adept#L33-L46)
 
 - `func getPointer(this *<$T> Array, index usize) *$T`
 
   Gets a pointer to an item in an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Array.adept#L48)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Array.adept#L48-L61)
 
 - `func contains(this *<$T> Array, value $~T) bool`
 
   Returns whether an Array contains an item that is equal to `value`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Array.adept#L63)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/Array.adept#L63-L66)
 
 ### Settings
 ```
