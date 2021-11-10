@@ -27,6 +27,7 @@
 - [Intrinsic Procedures](Intrinsic-Procedures-v2.5)
 - [Runtime Type Information](Runtime-Type-Information-v2.5)
 - [Foreign Function Interface](Foreign-Function-Interface-v2.5)
+- [Package Manager](Package-Manager-v2.5)
 - [Standard Library](Standard-Library-v2.5)
 
 ## Changes since Adept 2.4
