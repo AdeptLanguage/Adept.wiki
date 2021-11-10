@@ -201,7 +201,7 @@
 
   Prints a prompt to standard output and then reads an [`int`](int-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L246-L267)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L240-L244)
 
 - `func skimIntInto(out result *int) successful`
 
@@ -209,7 +209,7 @@
   
   Returns whether or not the input was successfully converted to an [`int`](int-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L269-L272)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L246-L267)
 
 - `func skimIntInto(prompt String, out result *int) successful`
 
@@ -217,19 +217,19 @@
   
   Returns whether or not the input was successfully converted to an [`int`](int-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L274-L277)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L269-L272)
 
 - `func skimDouble() double`
 
   Reads an [`double`](double-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L279-L283)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L274-L277)
 
 - `func skimDouble(prompt String) double`
 
   Prints a prompt to standard output and then reads a [`double`](double-v2.5) from standard input.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L285-L289)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L279-L283)
 
 - `func skimDoubleInto(out result *double) successful`
 
@@ -237,7 +237,7 @@
   
   Returns whether or not the input was successfully converted to a [`double`](double-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L291-L294)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L285-L289)
 
 - `func skimDoubleInto(prompt String, out result *double) successful`
 
@@ -245,7 +245,7 @@
   
   Returns whether or not the input was successfully converted to an [`double`](double-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L39-L85)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L291-L294)
 
 - `func vplace(values VariadicArray, separator String = "", separator_after_last bool = true, ending String = "", fname *ubyte = 'vplace') void`
   
@@ -253,7 +253,7 @@
   
   Requires `__typeinfo__ && variadic_array_use_typeinfo` to be [`true`](transcendent-value-true-v2.5).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L87-L89)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/terminal.adept#L39-L85)
 
 - `func placeEx(separator String, separator_after_last bool, ending String, values ...)`
 

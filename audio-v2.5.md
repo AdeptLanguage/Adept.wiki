@@ -184,43 +184,43 @@ struct SoundMixer (
 
   Updates a `SoundMixer` with a variable time-step.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L243-L246)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L224-L241)
 
 - `func fadeOut(this *SoundMixer) void`
 
   Tells a `SoundMixer` to fade out.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L248-L250)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L243-L246)
 
 - `func fadeIn(this *SoundMixer) void`
 
   Tells a `SoundMixer` to fade in from a volume multiplier of `0.0f`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L252-L258)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L248-L250)
 
 - `func fadeIn(this *SoundMixer, start_from_zero_percent bool) void`
 
   Tells a `SoundMixer` to fade in. If `start_from_zero_percent `, then the fade in will be from a volume multiplier of `0.0f` otherwise the fade in will be from the current volume.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L260-L263)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L252-L258)
 
 - `func fadeIntoVolume(this *SoundMixer, volume_multiplier float) void`
 
   Tells a `SoundMixer` to fade into a different volume multiplier.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L265-L268)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L260-L263)
 
 - `func setVolume(this *SoundMixer, new_volume_multiplier float) void`
 
   Sets the volume multiplier of a `SoundMixer`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L270-L273)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L265-L268)
 
 - `func setVolumeAmplifier(this *SoundMixer, amplifier float) void`
 
   Sets the volume amplifier of a `SoundMixer`. The volume amplifier will remain during transitions.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L275-L277)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L270-L273)
 
 - `func isSilent(this *SoundMixer) bool`
 
@@ -236,31 +236,31 @@ struct PlayableSound (sound Sound, player SoundPlayer)
 
   Destroys a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L285-L289)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L301-L304)
 
 - `func load(this *PlayableSound, filename String, looping bool, volume float) void`
 
   Loads a sound from a file to create a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L281-L283)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L285-L289)
 
 - `func load(this *PlayableSound, filename *ubyte, looping bool, volume float) void`
 
   Loads a sound from a file to create a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L291-L293)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L281-L283)
 
 - `func play(this *PlayableSound) void`
 
   Plays a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L295-L297)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L291-L293)
 
 - `func stop(this *PlayableSound) void`
 
   Stops a `PlayableSound`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L299)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L295-L297)
 
 - `func isPlaying(this *PlayableSound) bool`
 
@@ -278,7 +278,7 @@ enum SoundMixerFade (NONE, IN, OUT)
 
   Initializes the audio API.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L24-L26)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/audio.adept#L14-L22)
 
 - `func audioTerminate() void`
 

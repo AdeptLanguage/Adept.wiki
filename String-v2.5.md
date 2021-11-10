@@ -365,217 +365,217 @@ Hello
 
   Removes a character from a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L406-L427)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L402-L404)
 
 - `func remove(this *String, a, n usize) void`
 
   Removes a section of characters from a string starting at `a` and going on for `n` characters.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L429-L431)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L406-L427)
 
 - `func removed(this *String, index usize) String`
 
   Returns a copy of a string with a character removed.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L433-L435)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L429-L431)
 
 - `func removed(this *String, a, n usize) String`
 
   Returns a copy of a string with a section of characters removed starting at `a` and going on for `n` characters.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L437-L439)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L433-L435)
 
 - `func omit(this *String, a, b usize) void`
 
   Removes a section of characters from a string starting at `a` and ending at `b` characters.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L441-L443)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L437-L439)
 
 - `func omitted(this *String, a, b usize) String`
 
   Returns a copy of a string with a section of characters removed starting at `a` and ending at `b` characters.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L445-L468)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L441-L443)
 
 - `func append(this *String, other String) void`
 
   Appends a string to another string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L470-L472)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L445-L468)
 
 - `func append(this *String, other ubyte) void`
 
   Appends a character to a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L474-L476)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L470-L472)
 
 - `func append(this *String, other *ubyte) void`
 
   Appends a c-string to a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L478-L480)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L474-L476)
 
 - `func append(this *String, other $T~__primitive__) void`
 
   Converts a primitive value to string and appends it to a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L482-L484)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L478-L480)
 
 - `func appendOnce(this *String, other String) void`
 
   Appends a string to a string if the string doesn't already end with it.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L486-L510)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L482-L484)
 
 - `func prepend(this *String, other String) void`
 
   Prepends a string to another string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L512-L514)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L486-L510)
 
 - `func prependOnce(this *String, other String) void`
 
   Prepends a string to another string if the string doesn't already start with it.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L516-L524)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L512-L514)
 
 - `func clone(this *String) String`
 
   Returns a copy of a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L526-L530)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L516-L524)
 
 - `func make(this *String) void`
 
   If a string doesn't have ownership, a copy will be made so that it does.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L532-L539)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L526-L530)
 
 - `func reference(this *String) String`
 
   Returns a string that references the internal data of another string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L541-L545)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L532-L539)
 
 - `func replaceOnce(this *String, from ubyte, to String) String`
 
   Replaces the first occurrence of `from` with `to` in a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L547-L551)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L541-L545)
 
 - `func replaceOnce(this *String, from, to String) String`
 
   Replaces the first occurrence of `from` with `to` in a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L553-L563)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L547-L551)
 
 - `func replace(this *String, from ubyte, to String) String`
 
   Replaces all occurrences of `from` with `to` in a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L565-L575)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L553-L563)
 
 - `func replace(this *String, from, to String) String`
 
   Replaces all occurrences of `from` with `to` in a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L577-L581)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L565-L575)
 
 - `func equals(this *String, other POD String) bool`
 
   Returns whether two strings are equal.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L583-L588)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L577-L581)
 
 - `func cstr(this *String) *ubyte`
 
   Returns a heap-allocated c-string with the contents of a string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L638-L642)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L583-L588)
 
 - `func startsWith(this *String, other String) bool`
 
   Returns whether a string starts with the contents of another string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L644-L648)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L638-L642)
 
 - `func endsWith(this *String, other String) bool`
 
   Returns whether a string ends with the contents of another string.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L650-L663)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L644-L648)
 
 - `func longestLength(this *String) usize`
 
   Returns the longest line length in a string. Lines are separated by `'\n'` characters.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L665-L669)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L650-L663)
 
 - `func count(this *String, character ubyte) usize`
 
   Returns the number of occurrences of a certain character within a string.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L671-L680)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L665-L669)
 
 - `func count(this *String, substring String) usize`
   
   Returns the number of occurrences of a substring within a string.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L682-L684)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L671-L680)
 
 - `func clear(this *String)`
 
   Sets a string's length to zero.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L686-L689)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L682-L684)
 
 - `func clean(this *String)`
 
   Deletes the internal contents of a string if it has ownership, and then zero-initializes the string so that it's a fresh untouched string.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L691)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L686-L689)
 
 - `func empty(this *String) bool`
 
   Returns whether a string's `length` is zero.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L693)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L691)
 
 - `func contains(this *String, needle String) bool`
 
   Returns whether a string is contained within another string.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L695)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L693)
   
 - `func contains(this *String, needle ubyte) bool`
 
   Returns whether a string contains a certain character.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L707-L719)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L695)
   
 - `func uppercase(this *String) String`
 
   Returns an uppercased copy of a string.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L721-L733)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L707-L719)
   
 - `func lowercase(this *String) String`
 
   Returns an lowercased copy of a string.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L735-L750)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L721-L733)
   
 - `func trim(this *String) void`
 
   Modifies a string to remove leading and trailing whitespace.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L752-L763)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L735-L750)
   
 - `func trimmed(this *String) String`
 
   Returns a copy of a string with leading and trailing whitespace removed.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L765-L776)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.4/String.adept#L752-L763)
   
 - `func trimmedView(this *String) StringView`
 
