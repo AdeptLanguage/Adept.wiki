@@ -88,3 +88,27 @@ func main {
     // which doesn't need to be freed
 }
 ```
+
+### Anonymous Unions and Anonymous Composite Fields
+Unions can be used anonymously just like structures.
+
+```
+struct FloatOrInt (is_float bool, union (f float, i int))
+
+union Vec3d (
+    struct (
+        x double,
+        y double,
+        z double
+    ),
+    raw 3 double
+)
+
+func exampleFunction {
+    floating_int union (as_float float, as_int int)
+    floating_int.as_float = 1.0
+    printf("%d\n", floating_int.as_int)
+}
+```
+
+See section in [structures](Structures-v2.5) for more information
