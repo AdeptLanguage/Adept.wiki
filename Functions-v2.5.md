@@ -196,7 +196,7 @@ verbatim func __pass__(my_struct_value POD MyStruct) MyStruct {
 }
 ```
 
-The `implicit` modifier can be used to promote the `__as__` management procedure so the compiler will preform implicit conversions used it.
+The `implicit` modifier can be used to promote the `__as__` management procedure so the compiler will preform implicit conversions using it.
 ```
 implicit func __as__(my_number MyNumber) double {
     // 'implicit' makes it so that values of type 'MyNumber' can be converted to 'double' without explicitly using 'cast' or 'as'
