@@ -179,7 +179,7 @@ The return type is specified after the parameter list. If there isn't any return
 ### Modifiers
 The `stdcall` modifier can be used to tell the compiler that a function should use the stdcall calling convention.
 ```
-stdcall test(a int, b float) long {
+stdcall func test(a int, b float) long {
     /* ... */
 }
 ```
