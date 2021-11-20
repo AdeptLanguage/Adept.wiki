@@ -22,11 +22,11 @@ struct Animal (kind AnimalKind, info AnimalInfo)
 func main {
    animal Animal
    animal.kind = AnimalKind::CAT
-   animal.info.dog.is_energetic = true
+   animal.info.cat.is_energetic = true
    print(animal)
 
    animal.kind = AnimalKind::DOG
-   animal.info.cat.furriness = 10
+   animal.info.dog.furriness = 10
    print(animal)
 }
 
