@@ -1,6 +1,6 @@
 # Adept Programming Language 2.5
 
-Additions from Adept 2.6 are still in the progress of being fully documented
+New documentation for Adept 2.6 is still in progress.
 
 ## Table of Contents:
 - [Command Line Usage](Command-Line-Usage-v2.5)
