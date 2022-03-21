@@ -1,6 +1,4 @@
-# Adept Programming Language 2.5
-
-New documentation for Adept 2.6 is still in progress.
+# Adept Programming Language 2.6
 
 ## Table of Contents:
 - [Command Line Usage](Command-Line-Usage)
@@ -31,6 +29,32 @@ New documentation for Adept 2.6 is still in progress.
 - [Foreign Function Interface](Foreign-Function-Interface)
 - [Package Manager](Package-Manager)
 - [Standard Library](Standard-Library)
+
+### Changes since Adept 2.6
+Language:
+- Added records `record Person (firstname, lastname String)`
+- Added first class support for `[]` fixed array syntax
+- Added support for compile-time dynamically sized fixed arrays `fixed_array [count] int`
+- Pointless `__defer__` functions are no longer generated, while also maintaining backwards compatibility
+- Automatic generation for `__assign__` functions when applicable
+- Global data now works properly when using `WinMain` as entry point
+- Added `pragma windowed` and `--windowed` options to disable the opening of the command prompt on Windows
+- Added `__pod__` and `__assign__` polymorphic prerequisites
+- Condition-less blocks
+- Changed `$T` polymorphs to always allow built-in auto conversions (equivalent to `$~T` in previous versions)
+
+Standard Library:
+- Added `applyDefer(this *<$T> Array) void` to `2.6/Array.adept`
+- Added buffer-overflow protection in the implementation of parts of the standard library
+
+Behind the Scenes Changes:
+- Cleaner compiler code
+- Bugs fixes
+
+Adept 2.6 also supports backwards-compatibility with most programs written in Adept 2.0 through Adept 2.5.
+
+### Thank you for sponsoring Adept: ❤️
+- Fernando Dantas
 
 ## Changes since Adept 2.4
 Language:
