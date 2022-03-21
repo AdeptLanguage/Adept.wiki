@@ -1,5 +1,7 @@
 # Adept Programming Language 2.5
 
+New documentation for Adept 2.6 is still in progress.
+
 ## Table of Contents:
 - [Command Line Usage](Command-Line-Usage)
 - [Data Types](Data-Types)

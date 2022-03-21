@@ -19,7 +19,7 @@ Then, your project would look like this:
 
 ```
 my_project/
-    Box2d/
+    box2d/
         box2d.adept
     file1.adept
     file2.adept
