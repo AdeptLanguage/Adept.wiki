@@ -51,11 +51,6 @@ Behind the Scenes Changes:
 - Cleaner compiler code
 - Bugs fixes
 
-Adept 2.6 also supports backwards-compatibility with most programs written in Adept 2.0 through Adept 2.5.
-
-### Thank you for sponsoring Adept: ❤️
-- Fernando Dantas
-
 ## Changes in Adept 2.5
 Language:
 
@@ -142,3 +137,6 @@ Standard Library:
 - Cross-Compilation from MacOS to Windows with `--windows`
 - Fix some bugs
 
+## Sponsors
+### Thank you for sponsoring Adept: ❤️
+- Fernando Dantas
