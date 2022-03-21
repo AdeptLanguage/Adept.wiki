@@ -47,10 +47,6 @@ Standard Library:
 - Added `applyDefer(this *<$T> Array) void` to `2.6/Array.adept`
 - Added buffer-overflow protection in the implementation of parts of the standard library
 
-Behind the Scenes Changes:
-- Cleaner compiler code
-- Bugs fixes
-
 ## Changes in Adept 2.5
 Language:
 
@@ -92,7 +88,7 @@ Standard Library:
 - Added meta variables `__arm64__`, `__x86_64__`, and `__wasm__`
 - Upgraded warning guard in `sys/cfloat.adept`
 
-## Notable changes from Adept 2.3 => Adept 2.4
+## Changes in Adept 2.4
 - Added namespaces
 - Added initializer lists
 - Added `__as__` management function
@@ -137,6 +133,5 @@ Standard Library:
 - Cross-Compilation from MacOS to Windows with `--windows`
 - Fix some bugs
 
-## Sponsors
 ### Thank you for sponsoring Adept: ❤️
 - Fernando Dantas
