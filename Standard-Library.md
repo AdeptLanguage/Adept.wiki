@@ -1,0 +1,96 @@
+# Standard Library
+The standard library contains definitions of common constructs and procedures
+
+## Manual Installation
+When built from source, the standard library is not included.
+
+See [how to manually install the standard library](Standard-Library-Installation) for more information
+
+## Documentation
+- `2.6/`
+  - [`AABB.adept`](AABB) - Generic Axis-Aligned Bounding Box
+  - [`Anything.adept`](Anything) - Value Capable of being Anything
+  - [`Array.adept`](Array) - Minimal Array
+  - [`InitializerList.adept`](InitializerList) - Initializer List
+  - [`List.adept`](List) - Automatically Expanding List
+  - [`Matrix4f.adept`](Matrix4f) - 4x4 Float Matrix
+  - [`Optional.adept`](Optional) - Standard Optional Wrapper
+  - [`Ownership.adept`](Ownership) - Standard Ownership Enum
+  - [`Pair.adept`](Pair) - Pair and AsymmetricPair Structs
+  - [`String.adept`](String) - Standard String
+  - [`TypeInfo.adept`](TypeInfo) - Experimental high-level RTTI
+  - [`VariadicArray.adept`](VariadicArray) - Standard Variadic Array
+  - [`Vector2f.adept`](Vector2f) - 2 Float Vector
+  - [`Vector3f.adept`](Vector3f) - 3 Float Vector
+  - [`array_util.adept`](array_util) - Array Utilities
+  - [`audio.adept`](audio) - Cross-Platform Audio for .wav/.ogg
+  - [`basics.adept`](basics) - Bundle of commonly-used files
+  - [`captain.adept`](captain) - Easy to use 2D Graphics
+  - [`cerrno.adept`](cerrno) - Superset of [`sys/cerrno.adept`](sys-cerrno) with friendlier functions
+  - [`cmath.adept`](cmath) - Superset of [`sys/cmath.adept`](sys-cmath) with friendlier functions
+  - [`csignal.adept`](csignal) - Superset of [`sys/csignal.adept`](sys-csignal) with friendlier functions
+  - [`cstdio.adept`](cstdio) - Superset of [`sys/cstdio.adept`](sys-cstdio) with friendlier functions
+  - [`cstdlib.adept`](cstdlib) - Superset of [`sys/cstdlib.adept`](sys-cstdlib) with friendlier functions
+  - [`cstring.adept`](cstring) - Superset of [`sys/cstring.adept`](sys-cstring) with friendlier functions
+  - [`ctime.adept`](ctime) - Superset of [`sys/ctime.adept`](sys-ctime) with friendlier functions
+  - [`list_util.adept`](list_util) - List Utilities
+  - [`math.adept`](math) - Common Math Definitions - Superset of [`2.6/cmath.adept`](cmath)
+  - [`mt19937.adept`](mt19937) - MT19937 Pseudo Random Number Generator
+  - [`parse.adept`](parse) - String Conversion Routines
+  - [`random.adept`](random) - Random Numbers
+  - [`string_util.adept`](string_util) - String Utilities
+  - [`terminal.adept`](terminal) - Terminal IO
+  - [`where.adept`](where) - Cross-platform way of getting Executable's Location
+- `alut/`
+  - [`alut.adept`](alut) - OpenAL Utility Toolkit Wrapper (Windows & MacOS)
+- `glfw/`
+  - [`glfw.adept`](glfw) - GLFW Wrapper
+- `machine/`
+  - [`endian.adept`](endian) - Endianness Utilities
+- `openal/`
+  - [`openal.adept`](openal) - OpenAL Wrapper
+- `opengl/`
+  - [`opengl.adept`](opengl) - OpenGL Wrapper
+- `posix/`
+  - [`pthread.adept`](posix-pthread) - POSIX pthread_t Wrapper
+- `stb/`
+  - [`image.adept`](stb-image) - std_image Wrapper
+  - [`vorbis.adept`](stb-vorbis) - std_vorbis Wrapper
+- `sys/`
+  - [`cerrno.adept`](sys-cerrno) - `<errno.h>` Definitions
+  - [`cfloat.adept`](sys-cfloat) - `<float.h>` Definitions
+  - [`cmath.adept`](sys-cmath) - `<math.h>` Definitions
+  - [`csignal.adept`](sys-csignal) - `<signal.h>` Definitions
+  - [`cstdio.adept`](sys-cstdio) - `<stdio.h>` Definitions
+  - [`cstdlib.adept`](sys-cstdlib) - `<stdlib.h>` Definitions
+  - [`cstring.adept`](sys-cstring) - `<string.h>` Definitions
+  - [`ctime.adept`](sys-ctime) - `<time.h>` Definitions
+- `tinyobj/`
+  - [`tinyobj.adept`](tinyobj) - TinyOBJLoader-C Port
+- `unix/`
+  - `arpa/`
+    - [`inet.adept`](unix-arpa-inet) - `<arpa/inet.h>` Definitions
+  - `netinet/`
+    - [`in.adept`](unix-netinet-in) - `<netinet/in.h>` Definitions
+    - [`tcp.adept`](unix-netinet-tcp) - `<netinet/tcp.h>` Definitions
+  - `sys/`
+    - [`ioctl.adept`](unix-sys-ioctl) - `<sys/ioctl.h>` Definitions
+    - [`select.adept`](unix-sys-select) - `<sys/select.h>` Definitions
+    - [`socket.adept`](unix-sys-socket) - `<sys/socket.h>` Definitions
+  - [`dlfcn.adept`](unix-dlfcn)
+  - [`fd_set.adept`](unix-fd_set)
+  - [`gid_t.adept`](unix-gid_t)
+  - [`in_addr_t.adept`](unix-in_addr_t)
+  - [`in_port_t.adept`](unix-in_port_t)
+  - [`iovec_t.adept`](unix-iovec_t)
+  - [`netdb.adept`](unix-netdb)
+  - [`off_t.adept`](unix-off_t)
+  - [`pid_t.adept`](unix-pid_t)
+  - [`sa_family_t.adept`](unix-sa_family_t)
+  - [`socklen_t.adept`](unix-socklen_t)
+  - [`timeval.adept`](unix-timeval)
+  - [`uid_t.adept`](unix-uid_t)
+  - [`unistd.adept`](unix-unistd)
+  - [`useconds_t.adept`](unix-useconds_t)
+- `windows/`
+  - [`winsock.adept`](windows-winsock)

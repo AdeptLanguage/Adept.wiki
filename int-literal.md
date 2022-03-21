@@ -1,0 +1,15 @@
+# int literal
+[`int`](int) literals are integers suffixed with `si`, which stands for "signed integer".
+
+Example 1
+```
+1000si
+```
+Example 2
+```
+-8476si
+```
+Example 3
+```
+0si
+```

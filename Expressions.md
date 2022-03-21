@@ -1,0 +1,22 @@
+# Expressions
+
+- [Literals](Literals)
+- [Operators](Operators)
+- [Calls](Calls)
+- [Variables and Accesses](Variables-and-Accesses)
+- [Address-of and Dereference](Address-of-and-Dereference)
+- [Casts](Casts)
+- [New and Delete](New-and-Delete)
+- [Sizeof](Sizeof)
+- [Alignof](Alignof)
+- [Typenameof](Typenameof)
+- [Typeinfo](Typeinfo-Expression)
+- [Embed](Embed)
+- [Enum Value](Enum-Value)
+- [Ternary Conditional](Ternary-Operator)
+- [Spontaneous Variable Declarations](Spontaneous-Variable-Declarations)
+- [Polycount Literal](Polycount-Fixed-Array-Type)
+- [va_arg](va_arg)
+- [`it`](it)
+- [`idx`](idx)
+

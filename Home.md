@@ -1,34 +1,34 @@
 # Adept Programming Language 2.5
 
 ## Table of Contents:
-- [Command Line Usage](Command-Line-Usage-v2.5)
-- [Data Types](Data-Types-v2.5)
-- [Expressions](Expressions-v2.5)
-- [Statements](Statements-v2.5)
-- [Functions](Functions-v2.5)
-- [Structures](Structures-v2.5)
-- [Unions](Unions-v2.5)
-- [Enums](Enums-v2.5)
-- [Aliases](Aliases-v2.5)
-- [Function Aliases](Function-Aliases-v2.5)
-- [Namespaces](Namespaces-v2.5)
-- [Methods](Methods-v2.5)
-- [Expression Definitions](Expression-Definitions-v2.5)
-- [Global Variables](Global-Variables-v2.5)
-- [Memory Management](Memory-Management-v2.5)
-- [Conditionals](Conditional-Statements-v2.5)
-- [File Imports](File-Imports-v2.5)
-- [Function Pointers](Function-Pointers-v2.5)
-- [Pragma Directives](Pragma-Directives-v2.5)
-- [Preprocessor](Preprocessor-v2.5)
-- [Type Casting](Type-Casting-v2.5)
-- [Comments](Comments-v2.5)
-- [Scope Rules](Scope-Rules-v2.5)
-- [Intrinsic Procedures](Intrinsic-Procedures-v2.5)
-- [Runtime Type Information](Runtime-Type-Information-v2.5)
-- [Foreign Function Interface](Foreign-Function-Interface-v2.5)
-- [Package Manager](Package-Manager-v2.5)
-- [Standard Library](Standard-Library-v2.5)
+- [Command Line Usage](Command-Line-Usage)
+- [Data Types](Data-Types)
+- [Expressions](Expressions)
+- [Statements](Statements)
+- [Functions](Functions)
+- [Structures and Records](Structures)
+- [Unions](Unions)
+- [Enums](Enums)
+- [Aliases](Aliases)
+- [Function Aliases](Function-Aliases)
+- [Namespaces](Namespaces)
+- [Methods](Methods)
+- [Expression Definitions](Expression-Definitions)
+- [Global Variables](Global-Variables)
+- [Memory Management](Memory-Management)
+- [Conditionals](Conditional-Statements)
+- [File Imports](File-Imports)
+- [Function Pointers](Function-Pointers)
+- [Pragma Directives](Pragma-Directives)
+- [Preprocessor](Preprocessor)
+- [Type Casting](Type-Casting)
+- [Comments](Comments)
+- [Scope Rules](Scope-Rules)
+- [Intrinsic Procedures](Intrinsic-Procedures)
+- [Runtime Type Information](Runtime-Type-Information)
+- [Foreign Function Interface](Foreign-Function-Interface)
+- [Package Manager](Package-Manager)
+- [Standard Library](Standard-Library)
 
 ## Changes since Adept 2.4
 Language:
@@ -53,21 +53,21 @@ Standard Library:
 
 - Fixed an issue with `2.x/captain.adept` on HDPI displays. Solution was back-ported to earlier versions
 - Fixed an issue in `2.4/aabb.adept`
-- Added more math definitions in `2.5/cmath.adept`
-- Changed `2.5/*` to use new `typenameof $T` expression instead of RTTI when possible
+- Added more math definitions in `2.6/cmath.adept`
+- Changed `2.6/*` to use new `typenameof $T` expression instead of RTTI when possible
 - Added `unix/sys/time.adept`
-- Added new helper functions in `2.5/captain.adept`
-- Added new method `clone(this *<*$P> List) <*$P> List` in `2.5/List.adept`
-- Added basic JSON parser `2.5/JSON.adept`
-- Added more functionality for `2.5/Matrix4f.adept` and `2.5/Vector3f.adept`
+- Added new helper functions in `2.6/captain.adept`
+- Added new method `clone(this *<*$P> List) <*$P> List` in `2.6/List.adept`
+- Added basic JSON parser `2.6/JSON.adept`
+- Added more functionality for `2.6/Matrix4f.adept` and `2.6/Vector3f.adept`
 - Fixed an issue in `2.x/Optional.adept`
 - Added stuff to `stb/image.adept`
-- Added unique pointer type `2.5/Unique.adept`
-- Added generic grid data-structure `2.5/Grid.adept`
-- Added new user utility functions for `2.5/captain.adept`
+- Added unique pointer type `2.6/Unique.adept`
+- Added generic grid data-structure `2.6/Grid.adept`
+- Added new user utility functions for `2.6/captain.adept`
 - Added native libraries for Mach-O arm64
 - Added experimental WebAssembly target
-- Added new method `join(this *<String> List) String` to `2.5/parse.adept`
+- Added new method `join(this *<String> List) String` to `2.6/parse.adept`
 - Added meta variables `__arm64__`, `__x86_64__`, and `__wasm__`
 - Upgraded warning guard in `sys/cfloat.adept`
 

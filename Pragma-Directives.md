@@ -1,0 +1,43 @@
+# Pragma Directives
+Pragma directives can be used to configure compiler settings
+
+- [`pragma __builtin_warn_bad_printf_format`](pragma-__builtin_warn_bad_printf_format)
+- [`pragma compiler_supports`](pragma-compiler_supports)
+- [`pragma compiler_version`](pragma-compiler_version)
+- [`pragma default_stdlib`](pragma-default_stdlib)
+- [`pragma deprecated`](pragma-depreceated)
+- [`pragma disable_warnings`](pragma-disable_warnings)
+- [`pragma enable_warnings`](pragma-enable_warnings)
+- [`pragma entry_point`](pragma-entry_point)
+- [`pragma help`](pragma-help)
+- [`pragma ignore_all`](pragma-ignore_all)
+- [`pragma ignore_deprecation`](pragma-ignore_deprecation)
+- [`pragma ignore_early_return`](pragma-ignore_early_return)
+- [`pragma ignore_obsolete`](pragma-ignore_obsolete)
+- [`pragma ignore_partial_support`](pragma-ignore_partial_support)
+- [`pragma ignore_unrecognized_directives`](pragma-ignore_unrecognized_directives)
+- [`pragma ignore_unused`](pragma-ignore_unused)
+- [`pragma libm`](pragma-libm)
+- [`pragma linux_only`](pragma-linux_only)
+- [`pragma mac_only`](pragma-mac_only)
+- [`pragma no_type_info`](pragma-no_type_info)
+- [`pragma no_typeinfo`](pragma-no_typeinfo)
+- [`pragma no_undef`](pragma-no_undef)
+- [`pragma null_checks`](pragma-null_checks)
+- [`pragma optimization`](pragma-optimization)
+- [`pragma options`](pragma-options)
+- [`pragma package`](pragma-package)
+- [`pragma project_name`](pragma-project_name)
+- [`pragma search_path`](pragma-search_path)
+- [`pragma short_warnings`](pragma-short_warnings)
+- [`pragma unsafe_meta`](pragma-unsafe_meta)
+- [`pragma unsafe_new`](pragma-unsafe_new)
+- [`pragma unsupported`](pragma-unsupported)
+- [`pragma warn_as_error`](pragma-warn_as_error)
+- [`pragma warn_short`](pragma-warn_short)
+- [`pragma windows_only`](pragma-windows_only)
+
+- [`pragma windowed`](pragma-windowed)
+
+
+
