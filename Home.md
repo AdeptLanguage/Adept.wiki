@@ -30,7 +30,7 @@
 - [Package Manager](Package-Manager)
 - [Standard Library](Standard-Library)
 
-### Changes since Adept 2.6
+### Changes since Adept 2.5
 Language:
 - Added records `record Person (firstname, lastname String)`
 - Added first class support for `[]` fixed array syntax
