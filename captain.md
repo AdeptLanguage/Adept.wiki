@@ -1,5 +1,5 @@
 # captain
-[`2.6/captain.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept) is an API for doing basic 2D graphics.
+[`2.6/captain.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/captain.adept) is an API for doing basic 2D graphics.
 
 This file is only supported on Windows, MacOS, and x86_64-ELF GNU-Linux.
 

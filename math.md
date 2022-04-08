@@ -1,5 +1,5 @@
 # math
-[`2.6/math.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/math.adept) defines a commonly used math procedures.
+[`2.6/math.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/math.adept) defines a commonly used math procedures.
 
 ### Constant Expression Definitions
 ```

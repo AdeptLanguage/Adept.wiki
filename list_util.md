@@ -1,5 +1,5 @@
 # list_util
-[`2.6/list_util.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/list_util.adept) contains utilities for working with [`List`](List) values.
+[`2.6/list_util.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/list_util.adept) contains utilities for working with [`List`](List) values.
 
 ### Functions
 - `func toString(list <$T> List, separator = ", ", beginning = "[", ending String = "]", separator_after_last bool = false, surrounding String = "") String`

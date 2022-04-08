@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `Matrix4f` | 64 bytes | None | [`2.6/Matrix4f.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Matrix4f.adept) |
+| `Matrix4f` | 64 bytes | None | [`2.6/Matrix4f.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Matrix4f.adept) |
 
 #### Definition
 ```

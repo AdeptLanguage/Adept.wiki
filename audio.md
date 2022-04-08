@@ -1,5 +1,5 @@
 # audio
-[`2.6/audio.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/audio.adept) defines a basic API for playing `.ogg` and `.wav` files.
+[`2.6/audio.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/audio.adept) defines a basic API for playing `.ogg` and `.wav` files.
 
 This file is only officially supported on Windows and MacOS.
 

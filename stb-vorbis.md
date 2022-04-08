@@ -1,5 +1,5 @@
 # stb/vorbis
-[`stb/vorbis.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/vorbis.adept) contains a wrapper for `stb_vorbis.c` for Windows and MacOS.
+[`stb/vorbis.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/stb/vorbis.adept) contains a wrapper for `stb_vorbis.c` for Windows and MacOS.
 
 ### Structures
 ```

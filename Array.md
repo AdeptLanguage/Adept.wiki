@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.6/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Array.adept) |
+| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.6/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Array.adept) |
 
 #### Definition
 ```

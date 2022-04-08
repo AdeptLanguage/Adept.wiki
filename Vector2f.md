@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `Vector2f` | 8 bytes | None | [`2.6/Vector2f.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Vector2f.adept) |
+| `Vector2f` | 8 bytes | None | [`2.6/Vector2f.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Vector2f.adept) |
 
 #### Definition
 ```

@@ -6,7 +6,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `String` | 32 bytes | All strings | Ownership | [`2.6/String.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/String.adept) |
+| `String` | 32 bytes | All strings | Ownership | [`2.6/String.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/String.adept) |
 | `StringView` | ^ | ^ | ^ | ^ |
 
 #### Definition

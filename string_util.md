@@ -1,5 +1,5 @@
 # string_util
-[`2.6/string_util.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/string_util.adept) defines several utilities for dealing with [`String`](String) values.
+[`2.6/string_util.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/string_util.adept) defines several utilities for dealing with [`String`](String) values.
 
 ### Functions
 - `func split(this *String, delimiter String) <String> List`
