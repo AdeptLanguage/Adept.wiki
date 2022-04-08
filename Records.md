@@ -69,9 +69,9 @@ This includes things like having the ability to directly declare methods on them
 
 ```
 record Human (firstname, lastname String) {
-	  func getFullname() String {
+    func getFullname() String {
         return firstname + " " + lastname
-	  }
+    }
 }
 ```
 
