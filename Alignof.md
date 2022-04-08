@@ -5,7 +5,7 @@ alignof Type
 ```
 
 ### Result Type
-The resulting value will be a [`usize`](usize) that is the size of the type in bytes.
+The resulting value will be a [`usize`](usize) that is the minimum alignment of the type in bytes.
 
 ### Usage Example
 ```
