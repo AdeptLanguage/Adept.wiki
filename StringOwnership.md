@@ -16,7 +16,7 @@ enum StringOwnership (REFERENCE, OWN, GIVEN, DONATED)
 | `StringOwnership::REFERENCE` | Reference String | `REFERENCE` | `REFERENCE` |
 | `StringOwnership::OWN` | Owned String | `REFERENCE` | `REFERENCE` |
 | `StringOwnership::GIVEN` | Transfer String | `OWN` | `OWN` |
-| `StringOwnership::DONATED` | Donated String | `DONATED` | `OWN` |
+| `StringOwnership::DONATED` | Donor String | `DONATED` | `REFERENCE` |
 
 ### Purpose
 `StringOwnership` is used to represent the different states that a [`String`](String) value can be in.
