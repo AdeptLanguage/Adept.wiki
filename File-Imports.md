@@ -52,7 +52,7 @@ import String
 ### Standard Library Folder
 When looking for standard library component, only the standard library folder will be searched.
 
-The default standard library folder is `2.5`. You can see where it lives on your system by running `adept --version` which will include your `Stblib Folder`.
+The default standard library folder is the version number of latest Adept release supported by the compiler (e.g. `2.5`). You can see where it lives on your system by running `adept --version` which will include your `Stblib Folder`.
 ```
 Platform:     	MacOS
 
