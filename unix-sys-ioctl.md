@@ -1,5 +1,5 @@
 # unix/sys/ioctl
-[`unix/sys/ioctl.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/unix/sys/ioctl.adept) contains definitions from `<sys/ioctl.h>`.
+[`unix/sys/ioctl.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/ioctl.h>`.
 
 ### Constants
 ```

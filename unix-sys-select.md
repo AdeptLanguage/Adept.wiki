@@ -1,5 +1,5 @@
 # unix/sys/select
-[`unix/sys/select.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/unix/sys/select.adept) contains definitions from `<sys/select.h>`.
+[`unix/sys/select.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/select.h>`.
 
 ### Functions
 - `foreign select(int, *fd_set, *fd_set, *fd_set, *timeval) int`

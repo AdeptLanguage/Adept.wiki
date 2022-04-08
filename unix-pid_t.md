@@ -1,5 +1,5 @@
 # unix/pid_t
-[`unix/pid_t.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/unix/pid_t.adept) defines the `pid_t` type.
+[`unix/pid_t.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/pid_t.adept) defines the `pid_t` type.
 
 ### Type Aliases
 ```

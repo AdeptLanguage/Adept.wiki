@@ -1,5 +1,5 @@
 # machine/endian
-[`machine/endian.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/machine/endian.adept) contains endianness utilities.
+[`machine/endian.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/endian.adept) contains endianness utilities.
 
 ### Functions
 - `func swapEndiannessShort(x short) short`

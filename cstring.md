@@ -1,5 +1,5 @@
 # cstring
-[`2.6/cstring.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.6/cstring.adept) is a superset of [`sys/cstring.adept`](sys-cstring).
+[`2.6/cstring.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/cstring.adept`](sys-cstring).
 
 The functions defined are variants of functions from [`sys/cstring.adept`](sys-cstring), but have been made to work with [`String`](String) values instead of C-Strings.
 

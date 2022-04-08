@@ -1,5 +1,5 @@
 # basics
-[`2.6/basics.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.6/basics.adept) is a convenience file that imports several commonly-used standard library files.
+[`2.6/basics.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/basics.adept) is a convenience file that imports several commonly-used standard library files.
 
 #### Imported Files:
 - [`2.6/cmath.adept`](cmath)

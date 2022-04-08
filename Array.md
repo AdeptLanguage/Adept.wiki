@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.6/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/8e9f757e8846e84d82eed516b387a7bd4eed96c6/2.6/Array.adept) |
+| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.6/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Array.adept) |
 
 #### Definition
 ```
@@ -50,32 +50,32 @@ Arrays have no memory management. The programmer is responsible for managing the
 
   Constructs an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Array.adept#L26-L31)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Array.adept#L26-L31)
 
 ### Methods
 - `func get(this *<$T> Array, index usize) $T`
 
   Gets an item from an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Array.adept#L33-L46)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Array.adept#L33-L46)
 
 - `func getPointer(this *<$T> Array, index usize) *$T`
 
   Gets a pointer to an item in an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Array.adept#L48-L61)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Array.adept#L48-L61)
 
 - `func contains(this *<$T> Array, value $~T) bool`
 
   Returns whether an Array contains an item that is equal to `value`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Array.adept#L63-L66)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Array.adept#L63-L66)
 
 - `func applyDefer(this *<$T> Array) void`
 
   Calls `__defer__` on every element of an array
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Array.adept#L68-L70)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/Array.adept#L68-L70)
 
 ### Settings
 ```
