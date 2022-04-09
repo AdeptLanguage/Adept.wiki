@@ -11,7 +11,7 @@ enum Ownership (REFERENCE, OWN, GIVEN, DONOR)
 ```
 
 #### Purpose
-The purpose of `Ownership` is the model the ownership state in which an ownership-based value in is.
+The purpose of `Ownership` is to model the ownership state in which an ownership-based value in is.
 
 #### Value Meanings
 - `REFERENCE` - This value weakly references data that another value is responsible for
