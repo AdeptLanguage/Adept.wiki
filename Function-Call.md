@@ -11,9 +11,13 @@ In the first stage, a strict search is done, which will match any functions with
 
 The second looser search will match any functions with the same name, compatible number of arguments, and allowed argument deviations. Allowed argument deviations include: `ptr` to pointer types, pointer to `bool` decay, compatible floating-point values, compatible integer values, and user-defined implicit conversions.
 
-Polymorphic functions can match during either stage, after non-polymorphic functions are checked.
-
 If no other factor can be used to select which should be used, then the first possible function declared will be selected.
+
+Additional Details:
+- Polymorphic functions can match during either stage, after non-polymorphic functions are checked.
+- Local function pointers are always preferred over functions.
+- Functions that have the same name as a local function pointer are unable to be called while it's still in scope.
+- Functions are always preferred over global variable function pointers.
 
 ### Argument Passing
 Values that have a corresponding `__pass__` function, will be passed through `__pass__` before the function receives them.
