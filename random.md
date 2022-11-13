@@ -1,5 +1,5 @@
 # random
-[`2.6/random.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/2.7/random.adept) contains utilities for generating random numbers.
+[`2.8/random.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/random.adept) contains utilities for generating random numbers.
 
 ### Constants
 ```
@@ -12,49 +12,49 @@ define RANDOM_RANGE = /* ??? */
 
   Initializes random number generation.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L49-L51)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/random.adept#L49-L51)
 
 - `func random() uint`
 
   Returns a random [`uint`](uint) in the range `[0, RANDOM_RANGE)`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L17-L23)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/random.adept#L17-L23)
 
 - `func random(upper_exclusive uint) uint`
 
   Returns a random [`uint`](uint) in the range `[0, upper_exclusive)`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L25-L43)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/random.adept#L25-L43)
 
 - `func random(lower_inclusive, upper_exclusive uint) uint`
 
   Returns a random [`uint`](uint) in the range `[lower_inclusive, upper_exclusive)`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L45-L47)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/random.adept#L45-L47)
 
 - `func normalizedRandom() double`
 
   Returns a random [`double`](double) in the range `[0.0, 1.0)`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L74-L76)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/random.adept#L74-L76)
 
 - `func randomSetSeed(seed uint) void`
 
   Sets the seed used to generate random numbers.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L58-L64)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/random.adept#L58-L64)
 
 - `func randomInt(upper_exclusive int) int`
 
   Returns a random [`int`](int) in the range `[0, upper_exclusive)`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L66)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/random.adept#L66)
 
 - `func randomInt(lower_inclusive, upper_exclusive int) int`
 
   Returns a random [`int`](int) in the range `[lower_inclusive, upper_exclusive)`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L67)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/random.adept#L67)
 
 ### Settings
 ```

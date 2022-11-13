@@ -1,5 +1,5 @@
 # windows/winsock
-[`windows/winsock.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/windows/winsock.adept) contains definitions from the Windows header `<winsock2.h>`.
+[`windows/winsock.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/windows/winsock.adept) contains definitions from the Windows header `<winsock2.h>`.
 
 The winsock2 library `libws2_32.a` is automatically linked against and should not be manually linked.
 

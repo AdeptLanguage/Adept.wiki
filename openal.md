@@ -1,5 +1,5 @@
 # openal
-[`openal/openal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/openal/openal.adept) contains a wrapper for OpenAL for Windows and MacOS.
+[`openal/openal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/openal/openal.adept) contains a wrapper for OpenAL for Windows and MacOS.
 
 Windows executables that use OpenAL will need `OpenAL32.dll`.
 

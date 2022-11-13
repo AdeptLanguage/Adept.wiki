@@ -10,7 +10,7 @@ where
 - `$T` is the element type of the initializer list
 - `$I` is the type that will be used for initializer lists, usually something like `<$T> MyInitializerList`
 
-This is usually not defined by the user, instead [`2.6/InitializerList.adept`](InitializerList) provides the common definition used by most programmers
+This is usually not defined by the user, instead [`2.8/InitializerList.adept`](InitializerList) provides the common definition used by most programmers
 
 ### Arguments
 - `array` - Pointer to stack allocated array items

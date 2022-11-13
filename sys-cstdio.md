@@ -1,5 +1,5 @@
 # sys/cstdio
-[`sys/cstdio.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/sys/cstdio.adept) contains symbols from `<stdio.h>`.
+[`sys/cstdio.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/sys/cstdio.adept) contains symbols from `<stdio.h>`.
 
 ### Constants
 ```

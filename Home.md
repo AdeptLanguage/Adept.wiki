@@ -44,7 +44,7 @@ Language:
 - Changed `$T` polymorphs to always allow built-in auto conversions (equivalent to `$~T` in previous versions)
 
 Standard Library:
-- Added `applyDefer(this *<$T> Array) void` to `2.6/Array.adept`
+- Added `applyDefer(this *<$T> Array) void` to `2.8/Array.adept`
 - Added buffer-overflow protection in the implementation of parts of the standard library
 
 ## Changes in Adept 2.5
@@ -70,21 +70,21 @@ Standard Library:
 
 - Fixed an issue with `2.x/captain.adept` on HDPI displays. Solution was back-ported to earlier versions
 - Fixed an issue in `2.4/aabb.adept`
-- Added more math definitions in `2.6/cmath.adept`
-- Changed `2.6/*` to use new `typenameof $T` expression instead of RTTI when possible
+- Added more math definitions in `2.8/cmath.adept`
+- Changed `2.8/*` to use new `typenameof $T` expression instead of RTTI when possible
 - Added `unix/sys/time.adept`
-- Added new helper functions in `2.6/captain.adept`
-- Added new method `clone(this *<*$P> List) <*$P> List` in `2.6/List.adept`
-- Added basic JSON parser `2.6/JSON.adept`
-- Added more functionality for `2.6/Matrix4f.adept` and `2.6/Vector3f.adept`
+- Added new helper functions in `2.8/captain.adept`
+- Added new method `clone(this *<*$P> List) <*$P> List` in `2.8/List.adept`
+- Added basic JSON parser `2.8/JSON.adept`
+- Added more functionality for `2.8/Matrix4f.adept` and `2.8/Vector3f.adept`
 - Fixed an issue in `2.x/Optional.adept`
 - Added stuff to `stb/image.adept`
-- Added unique pointer type `2.6/Unique.adept`
-- Added generic grid data-structure `2.6/Grid.adept`
-- Added new user utility functions for `2.6/captain.adept`
+- Added unique pointer type `2.8/Unique.adept`
+- Added generic grid data-structure `2.8/Grid.adept`
+- Added new user utility functions for `2.8/captain.adept`
 - Added native libraries for Mach-O arm64
 - Added experimental WebAssembly target
-- Added new method `join(this *<String> List) String` to `2.6/parse.adept`
+- Added new method `join(this *<String> List) String` to `2.8/parse.adept`
 - Added meta variables `__arm64__`, `__x86_64__`, and `__wasm__`
 - Upgraded warning guard in `sys/cfloat.adept`
 

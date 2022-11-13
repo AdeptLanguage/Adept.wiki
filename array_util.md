@@ -1,5 +1,5 @@
 # array_util
-[`2.6/array_util.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/2.7/array_util.adept) defines several utilities for dealing with [`Array`](Array) values and [fixed array](Fixed-Array-Type) values.
+[`2.8/array_util.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/array_util.adept) defines several utilities for dealing with [`Array`](Array) values and [fixed array](Fixed-Array-Type) values.
 
 It mainly defines several `toString` functions for converting arrays to [`String`](String)s.
 
@@ -8,65 +8,65 @@ It mainly defines several `toString` functions for converting arrays to [`String
   
   Converts an [`Array`](Array) to a [`String`](String).
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L6-L18)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L6-L21)
 
 - `func toString(array <String> Array, separator = ", ", beginning = "[", ending String = "]", separator_after_last bool = false) String`
   
   Override to convert a [`<String> Array`](Array) to a [`String`](String).
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L20-L22)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L23-L25)
 
 - `func toString(array <*ubyte> Array, separator = ", ", beginning = "[", ending String = "]", separator_after_last bool = false) String`
   
   Override to convert a [`<*ubyte> Array`](Array) to a [`String`](String).
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L24-L26)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L27-L29)
 
 - `func toString(pointer *$T, length usize) String`
   
   Converts a primitive array to a [`String`](String).
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L40-L42)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L43-L45)
 
 - `func toString(fixed_array $#N $T) String`
 
   Converts a fixed array to a [`String`](String).
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L44-L46)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L47-L49)
 
 #### Methods
 - `func toString(this *<$T> Array, separator = ", ", beginning = "[", ending String = "]", separator_after_last bool = false, surrounding String = "") String`
   
   (Method) Converts an [`Array`](Array) to a [`String`](String).
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L28-L30)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L31-L33)
 
 - `func toString(this *<String> Array, separator = ", ", beginning = "[", ending String = "]", separator_after_last bool = false) String`
   
   (Method) Override to convert a [`<String> Array`](Array) to a [`String`](String).
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L32-L34)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L35-L37)
 
 - `func toString(this *<*ubyte> Array, separator = ", ", beginning = "[", ending String = "]", separator_after_last bool = false) String`
   
   (Method) Override to convert a [`<*ubyte> Array`](Array) to a [`String`](String).
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L36-L38)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L39-L41)
 
 - `func asList(this *<$T> Array) <$T> List`
 
   Converts an [`Array`](Array) to a [`List`](Array) that references the data of the array.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L48-L50)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L51-L53)
 
 - `func map(this *<$T> Array, function func($~T) $S) <$S> List`
   
   Applies `function` to every item in an array to form a list.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L52-L54)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L55-L57)
 
 - `func map(this *<$T> Array, function func(*$T) $S) <$S> List`
   
   Applies `function` to every item in an array to form a list.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/array_util.adept#L56-L58)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept#L59-L61)

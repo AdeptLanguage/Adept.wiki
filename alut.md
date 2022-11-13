@@ -1,5 +1,5 @@
 # alut
-[`alut/alut.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/2.7/alut.adept) is a wrapper for the OpenAL Utility Toolkit for Windows & MacOS.
+[`alut/alut.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/alut.adept) is a wrapper for the OpenAL Utility Toolkit for Windows & MacOS.
 
 Windows executables that use ALUT will need `libalut.dll` and `OpenAL32.dll`.
 

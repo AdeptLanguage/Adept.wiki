@@ -1,5 +1,5 @@
 # where
-`2.6/where.adept` defines a cross-platform way of getting the running executable's location on Windows and MacOS.
+`2.8/where.adept` defines a cross-platform way of getting the running executable's location on Windows and MacOS.
 
 ### Functions
 - `func where() String`
@@ -10,7 +10,7 @@
   
   On error, an empty string `""` is returned.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/where.adept#L43-L52)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/where.adept#L43-L52)
 
 ### Usage Example
 This example reads a text file named `"file.txt"` piece by piece from the directory that the executable is in.
