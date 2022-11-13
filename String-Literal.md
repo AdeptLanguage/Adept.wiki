@@ -14,7 +14,7 @@
 In order to create [`String`](String) literals, the types [`String`](String) and [`StringOwnership`](StringOwnership) must defined.
 
 In order to satisfy these requirements, you can do one of the following:
-- Import `2.8/String.adept` or `2.8/basics.adept`
+- Import `2.7/String.adept` or `2.7/basics.adept`
 - Declare your own version of the `String` type  **(deprecated)**
 
 ### Ownership

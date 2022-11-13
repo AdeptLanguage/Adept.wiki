@@ -5,7 +5,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `VariadicArray` | 40-48 bytes | Array of arguments | None | [`2.8/VariadicArray.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/VariadicArray.adept) |
+| `VariadicArray` | 40-48 bytes | Array of arguments | None | [`2.7/VariadicArray.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/VariadicArray.adept) |
 
 #### Definition
 ```

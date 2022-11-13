@@ -1,5 +1,5 @@
 # math
-[`2.8/math.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/math.adept) defines a commonly used math procedures.
+[`2.7/math.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/math.adept) defines a commonly used math procedures.
 
 ### Constant Expression Definitions
 ```
@@ -53,4 +53,4 @@ define SQRT2 = 1.41421356237309504880168872420969807856967187537694807317667974
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/math.adept#L24-L28)
 
 ### Other Symbols
-Other symbols are imported indirectly from [`2.8/cmath.adept`](cmath)
+Other symbols are imported indirectly from [`2.7/cmath.adept`](cmath)

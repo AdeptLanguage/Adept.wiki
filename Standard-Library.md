@@ -7,7 +7,7 @@ When built from source, the standard library is not included.
 See [how to manually install the standard library](Standard-Library-Installation) for more information
 
 ## Documentation
-- `2.8/`
+- `2.7/`
   - [`AABB.adept`](AABB) - Generic Axis-Aligned Bounding Box
   - [`Anything.adept`](Anything) - Value Capable of being Anything
   - [`Array.adept`](Array) - Minimal Array
@@ -34,7 +34,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`cstring.adept`](cstring) - Superset of [`sys/cstring.adept`](sys-cstring) with friendlier functions
   - [`ctime.adept`](ctime) - Superset of [`sys/ctime.adept`](sys-ctime) with friendlier functions
   - [`list_util.adept`](list_util) - List Utilities
-  - [`math.adept`](math) - Common Math Definitions - Superset of [`2.8/cmath.adept`](cmath)
+  - [`math.adept`](math) - Common Math Definitions - Superset of [`2.7/cmath.adept`](cmath)
   - [`mt19937.adept`](mt19937) - MT19937 Pseudo Random Number Generator
   - [`parse.adept`](parse) - String Conversion Routines
   - [`random.adept`](random) - Random Numbers

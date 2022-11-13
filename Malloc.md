@@ -6,9 +6,9 @@ malloc(size_in_bytes)
 
 ## Requirements
 In order to use `malloc()`, you must import one or more of the following:
-- `2.8/cstdlib.adept` (*recommended*)
+- `2.7/cstdlib.adept` (*recommended*)
 - `sys/cstdlib.adept`
-- `2.8/basics.adept`
+- `2.7/basics.adept`
 
 ## Result Value
 The result value will be a [`ptr`](ptr) to the newly heap-allocated memory.

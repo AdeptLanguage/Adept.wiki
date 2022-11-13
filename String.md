@@ -6,7 +6,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `String` | 32 bytes | All strings | Ownership | [`2.8/String.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/String.adept) |
+| `String` | 32 bytes | All strings | Ownership | [`2.7/String.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept) |
 | `StringView` | ^ | ^ | ^ | ^ |
 
 #### Definition
@@ -58,7 +58,7 @@ food String = "Spaghetti"
 |---------|---------|
 | Null-Terminated       | NOT Null-Terminated       |
 | Must be manually `free()`d or `delete`d | Automatically freed |
-| No Standard Library Dependencies | Requires `2.8/String.adept` |
+| No Standard Library Dependencies | Requires `2.7/String.adept` |
 | Can only be string view for end of string | Can always be string view |
 | Length is calculated | Length is stored |
 

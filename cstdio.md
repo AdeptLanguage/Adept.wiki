@@ -1,5 +1,5 @@
 # cstdio
-[`2.8/cstdio.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/cstdio.adept`](sys-cstdio).
+[`2.7/cstdio.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/cstdio.adept`](sys-cstdio).
 
 The functions defined are variants of functions from [`sys/cstdio.adept`](sys-cstdio), but have been made to work with [`String`](String) values instead of C-Strings.
 

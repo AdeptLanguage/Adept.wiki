@@ -9,5 +9,5 @@ It will be a [string value](transcendent-value-string) equal to the configured s
 #halt
 ```
 ```
-2.8/
+2.7/
 ```

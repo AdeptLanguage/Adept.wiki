@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `Optional` | ? bytes | Scoped | [`2.8/Optional.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/Optional.adept) |
+| `Optional` | ? bytes | Scoped | [`2.7/Optional.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Optional.adept) |
 
 #### Definition
 ```

@@ -4,7 +4,7 @@
 Functions marked will have their `format` argument and variadic arguments checked at compile-time.
 
 ### Format Checking
-The format is checked against the format used by the standard `printf(String, ...)` function from `2.8/terminal.adept`.
+The format is checked against the format used by the standard `printf(String, ...)` function from `2.7/terminal.adept`.
 
 ***Although it's similar to `printf(*ubyte, ...)`, the format of `printf(String, ...)` isn't completely the same!***
 

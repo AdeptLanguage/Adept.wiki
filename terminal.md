@@ -1,5 +1,5 @@
 # terminal
-[`2.8/terminal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/output.
+[`2.7/terminal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/output.
 
 ### Functions
 - `func print(string String) void`
@@ -284,4 +284,4 @@
 - `foreign vsscanf(*ubyte, *ubyte, inout va_list) int`
 
 ### Other Symbols
-Other symbols are imported indirectly from [`2.8/cstdio.adept`](cstdio)
+Other symbols are imported indirectly from [`2.7/cstdio.adept`](cstdio)

@@ -1,5 +1,5 @@
 # captain
-[`2.8/captain.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/captain.adept) is an API for doing basic 2D graphics.
+[`2.7/captain.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain.adept) is an API for doing basic 2D graphics.
 
 This file is only supported on Windows, MacOS, and x86_64-ELF GNU-Linux.
 
@@ -70,7 +70,7 @@ func onSetup {
     captCustomViewBasedOnHeight(480.0f)
 
     // NOTE: 'captDefaultView()' is the same as
-    // 'captCustomViewBasedOnHeight(480.0f)' when using '2.8/captain.adept'.
+    // 'captCustomViewBasedOnHeight(480.0f)' when using '2.7/captain.adept'.
     // Other options include:
     // - captCustomView(width, height)
 

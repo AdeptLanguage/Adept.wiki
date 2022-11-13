@@ -4,8 +4,8 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `Pair` | ? bytes | Scoped | [`2.8/Pair.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/Pair.adept) |
-| `AsymmetricPair` | ? bytes | Scoped | [`2.8/Pair.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/Pair.adept) |
+| `Pair` | ? bytes | Scoped | [`2.7/Pair.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Pair.adept) |
+| `AsymmetricPair` | ? bytes | Scoped | [`2.7/Pair.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Pair.adept) |
 
 #### Definition
 ```

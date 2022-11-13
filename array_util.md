@@ -1,5 +1,5 @@
 # array_util
-[`2.8/array_util.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/array_util.adept) defines several utilities for dealing with [`Array`](Array) values and [fixed array](Fixed-Array-Type) values.
+[`2.7/array_util.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/array_util.adept) defines several utilities for dealing with [`Array`](Array) values and [fixed array](Fixed-Array-Type) values.
 
 It mainly defines several `toString` functions for converting arrays to [`String`](String)s.
 

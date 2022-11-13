@@ -1,5 +1,5 @@
 # random
-[`2.8/random.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/random.adept) contains utilities for generating random numbers.
+[`2.7/random.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/random.adept) contains utilities for generating random numbers.
 
 ### Constants
 ```

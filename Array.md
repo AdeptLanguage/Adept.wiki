@@ -4,7 +4,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.8/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/Array.adept) |
+| `Array` | 32 bytes | Arrays of a Single Type | None | [`2.7/Array.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Array.adept) |
 
 #### Definition
 ```
@@ -50,7 +50,7 @@ Arrays have no memory management. The programmer is responsible for managing the
 
   Constructs an Array.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/Array.adept#L1)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Array.adept#L1)
 
 ### Methods
 - `func get(this *<$T> Array, index usize) $T`

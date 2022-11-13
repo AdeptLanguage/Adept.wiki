@@ -1,5 +1,5 @@
 # cstring
-[`2.8/cstring.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/cstring.adept`](sys-cstring).
+[`2.7/cstring.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/cstring.adept`](sys-cstring).
 
 The functions defined are variants of functions from [`sys/cstring.adept`](sys-cstring), but have been made to work with [`String`](String) values instead of C-Strings.
 

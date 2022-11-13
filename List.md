@@ -5,7 +5,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `List` | 32 bytes | Lists of a Single Type | Ownership | [`2.8/List.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.8/List.adept) |
+| `List` | 32 bytes | Lists of a Single Type | Ownership | [`2.7/List.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/List.adept) |
 
 #### Definition
 ```
