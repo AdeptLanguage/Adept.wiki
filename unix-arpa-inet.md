@@ -1,5 +1,5 @@
 # unix/arpa/inet
-[`unix/arpa/inet.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/inet.h>`.
+[`unix/arpa/inet.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/inet.h>`.
 
 ### Functions
 - `func htonl(x uint) uint`

@@ -3,7 +3,7 @@
 ### Specifications
 | Type | Size | Memory Management Model | File |
 |----|----|----|----|
-| `Ownership` | 8 bytes | None | [`2.6/Ownership.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/Ownership.adept) |
+| `Ownership` | 8 bytes | None | [`2.6/Ownership.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/2.7/Ownership.adept) |
 
 #### Definition
 ```

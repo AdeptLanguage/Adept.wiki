@@ -1,5 +1,5 @@
 # sys/cmath
-[`sys/cmath.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/sys/cmath.adept) defines math definitions from `<math.h>`.
+[`sys/cmath.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/sys/cmath.adept) defines math definitions from `<math.h>`.
 
 ### Functions
 - `foreign acos(double) double`

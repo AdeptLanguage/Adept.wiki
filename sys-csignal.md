@@ -1,5 +1,5 @@
 # sys/csignal
-[`sys/csignal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/sys/csignal.adept) defines symbols from `<signal.h>`.
+[`sys/csignal.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/sys/csignal.adept) defines symbols from `<signal.h>`.
 
 ### Functions
 - `foreign signal(int, func(int) void) *func(int) void`

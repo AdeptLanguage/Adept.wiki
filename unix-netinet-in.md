@@ -1,5 +1,5 @@
 # unix/netinet/in
-[`unix/netinet/in.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/in.h>`.
+[`unix/netinet/in.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/in.h>`.
 
 ### Type Aliases
 ```

@@ -1,5 +1,5 @@
 # cmath
-[`2.6/cmath.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/cmath.adept`](sys-cmath) with friendlier functions.
+[`2.6/cmath.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/cmath.adept`](sys-cmath) with friendlier functions.
 
 ### Additional Constants
 ```

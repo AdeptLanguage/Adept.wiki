@@ -1,5 +1,5 @@
 # captain
-[`2.6/captain.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/captain.adept) is an API for doing basic 2D graphics.
+[`2.6/captain.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/2.7/captain.adept) is an API for doing basic 2D graphics.
 
 This file is only supported on Windows, MacOS, and x86_64-ELF GNU-Linux.
 
@@ -114,115 +114,115 @@ func onDraw {
   
   De-initialization of the API is handled automatically inside of `captStart`.
 
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L60-L86)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L60-L86)
 
 - `func captStart(in fullscreen bool = false) void`
 
   Starts captain by initializing the window.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L88-L91)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L88-L91)
 
 - `func captStart(in title *ubyte = '', in fullscreen bool = false) void`
 
   Starts captain by initializing the window.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L93-L96)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L93-L96)
 
 - `func captStart(in title *ubyte, in width, height int, in fullscreen bool)`
 
   Starts captain by initializing the window.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L116-L214)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L116-L214)
 
 - `func captEnsurePrepared() void`
 
   Ensures the captain API is initialized.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L110-L114)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L110-L114)
 
 - `func captDefaultView() void`
 
   Sets the view to the default view. The default view is a view with a height of `480.0f` units.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L216-L218)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L216-L218)
 
 - `func captViewWidth() float`
 
   Returns the width (in units) of the current view.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L220)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L220)
 
 - `func captViewHeight() float`
 
   Returns the height (in units) of the current view.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L221)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L221)
 
 - `func captFrameWidth() int`
 
   Returns the width (in pixels) of the window.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L223-L226)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L223-L226)
 
 - `func captFrameHeight() int`
 
   Returns the height (in pixels) of the window.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L228-L231)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L228-L231)
 
 - `func captCustomView(width, height float) void`
 
   Sets the view to a custom view that has a fixed width and height.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L233-L239)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L233-L239)
 
 - `func captCustomViewBasedOnHeight(height float) void`
 
   Sets the view to a custom view that has a fixed height and variable width.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L241-L247)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L241-L247)
 
 - `func captMouseFramePosition(out x, y *float) void`
 
   Sets `x` and `y` to the current mouse position (in pixels).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L249-L253)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L249-L253)
 
 - `func captMouseFramePosition(out x, y *double) void`
 
   Sets `x` and `y` to the current mouse position (in pixels).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L255-L259)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L255-L259)
 
 - `func captMouseViewPosition(out x, y *float) void`
 
   Sets `x` and `y` to the current mouse position (in units) with respect to the current view.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L261-L265)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L261-L265)
 
 - `func captResizable(resizable bool) void`
 
   Sets whether the window will be resizable. Must be done before `captStart`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L267-L270)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L267-L270)
 
 - `func captAlwaysOnTop(always_on_top bool) void`
 
   Sets whether the window will be always be on top. Must be done before `captStart`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L272-L275)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L272-L275)
 
 - `func captMultisample(multisample_rate int) void`
 
   Sets the target multisample rate of the window. Must be done before `captStart`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L277-L280)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L277-L280)
 
 - `func captHideCursor(hide bool) void`
 
   Hides the mouse cursor. Cannot be done before `captStart`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L282-L285)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L282-L285)
 
 - `func captOnSetup(in on_setup_func func() void) void`
 
@@ -230,7 +230,7 @@ func onDraw {
   
   The on-setup function will be called before the any other callbacks. It should be used for loading textures and other operations that require captain to be running. Resources allocated in the on-setup function that need to be destroyed should be destroyed in the on-exit function.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L287-L290)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L287-L290)
 
 - `func captOnExit(in on_exit_func func() void) void`
 
@@ -238,7 +238,7 @@ func onDraw {
   
   The on-exit function will be the last callback invoked. It should be used to destroy resources that need to be destroyed before captain exits.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L292-L295)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L292-L295)
 
 - `func captOnDraw(in on_draw_func func() void) void`
 
@@ -246,7 +246,7 @@ func onDraw {
   
   The on-draw function will be called each frame after the on-step function. It should be used to draw textures and other drawables.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L297-L300)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L297-L300)
 
 - `func captOnStep(in on_step_func func() void) void`
 
@@ -254,7 +254,7 @@ func onDraw {
   
   The on-step function will be called each frame before the on-draw function. It should be used to perform app logic.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L302-L306)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L302-L306)
 
 - `func captOnStep(in on_step_func func() void, in step_fps uint) void`
 
@@ -262,7 +262,7 @@ func onDraw {
   
   The on-step function will be called each frame (`step_fps` times a second) before the on-draw function. It should be used to perform app logic. If `step_fps` is zero, then the step fps will be practically unbounded.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L308-L312)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L308-L312)
 
 - `func captOnClick(in on_click_func func(float, float, int) void, use_mouse_view_coords bool) void`
 
@@ -270,7 +270,7 @@ func onDraw {
   
   The on-click function will be called when a mouse button is clicked. The first two parameters of the callback are the `x` and `y` of the mouse click. The third parameter of the callback is which mouse button was pressed (1 is left, 2 is right, 3 is middle, etc.). If `use_mouse_view_coords` is `true`, then the mouse coordinates supplied to the callback will be in view coords (units) instead of frame coords (pixels).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L314-L318)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L314-L318)
 
 - `func captOnRelease(in on_release_func func(float, float, int) void, use_mouse_view_coords bool) void`
 
@@ -278,7 +278,7 @@ func onDraw {
   
   The on-release function will be called when a mouse button is released. The first two parameters of the callback are the `x` and `y` of the mouse. The third parameter of the callback is which mouse button was released (1 is left, 2 is right, 3 is middle, etc.). If `use_mouse_view_coords` is `true`, then the mouse coordinates supplied to the callback will be in view coords (units) instead of frame coords (pixels).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L320-L324)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L320-L324)
 
 - `func captOnKey(in on_key_func func(int, int, int, int) void) void`
 
@@ -290,7 +290,7 @@ func onDraw {
     - `action` - How the key event was triggered (e.g. GLFW_PRESS, GLFW_RELEASE, GLFW_REPEAT)
     - `mods` - Modifier keys (e.g. GLFW_MOD_SHIFT, GLFW_MOD_CONTROL, GLFW_MOD_ALT, GLFW_MOD_SUPER, GLFW_MOD_CAPS_LOCK, GLFW_MOD_NUM_LOCK)
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L326-L329)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L326-L329)
 
 - `func captOnChar(in on_char_func func(uint) void) void`
 
@@ -299,7 +299,7 @@ func onDraw {
   The on-character function will be called when a character is typed. The parameters to the callback are:
     - `codepoint` - Native Endian UTF-32 Character
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L331-L334)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L331-L334)
 
 - `func captOnScroll(in on_scroll_func func(float, float) void) void`
 
@@ -309,37 +309,37 @@ func onDraw {
     - `xoffset` - Scroll X-Offset
     - `yoffset` - Scroll Y-Offset
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L336-L339)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L336-L339)
 
 - `func captClearColor(in color CaptColor) void`
 
   Sets the background clear-color of the window and then clears the window.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L341-L344)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L341-L344)
 
 - `func captDrawOpacity(in value float) void`
 
   Changes the drawing opacity. The opacity `value` should be in the range `[0.0f, 1.0f]`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L374-L376)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L374-L376)
 
 - `func captKeyHeld(key int) bool`
 
   Returns whether a key is currently held (e.g. GLFW_KEY_W).
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L378-L380)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L378-L380)
 
 - `func alias captRandomize() => randomize`
 
   Initializes random number generation.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/random.adept#L49-L51)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L49-L51)
 
 - `func alias captRandom() => normalizedRandom`
 
   Returns a random [`double`](double) in the range `[0.0f, 1.0f)`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/random.adept#L74-L76)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/random.adept#L74-L76)
 
 ### Structs
 ```
@@ -349,13 +349,13 @@ struct CaptColor (r, g, b, a float)
 
   Constructs a `CaptColor` from red, green, blue values each in the range `[0.0f, 1.0f]`. An alpha value can optionally be supplied ranging from `[0.0f, 1.0f]`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptColor.adept#L4-L11)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptColor.adept#L4-L11)
 
 - `func captColor(r, g, b int, a int = 255) CaptColor`
 
   Constructs a `CaptColor` from red, green, blue values each in the range `[0, 255]`. An alpha value can optionally be supplied ranging from `[0, 255]`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptColor.adept#L13-L20)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptColor.adept#L13-L20)
 
 ```
 struct CaptTexture (id uint)
@@ -364,67 +364,67 @@ struct CaptTexture (id uint)
 
   Constructs a `CaptTexture`. When `approximate` is true, smooth blending will be used.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptTexture.adept#L14-L18)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptTexture.adept#L14-L18)
 
 - `func captTexture(filename *ubyte, approximate bool = true) CaptTexture`
 
   Constructs a `CaptTexture`. When `approximate` is true, smooth blending will be used.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptTexture.adept#L20-L50)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptTexture.adept#L20-L50)
 
 - `func destroy(this *CaptTexture) void`
 
   Destroys a `CaptTexture`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptTexture.adept#L7)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptTexture.adept#L7)
 
 - `func isValid(this *CaptTexture) bool`
 
   Returns whether a `CaptTexture` is a valid.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptTexture.adept#L3)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptTexture.adept#L3)
 
 - `func invalidate(this *CaptTexture) void`
 
   Makes a `CaptTexture` invalid. Any previous texture should be destroyed before invalidating the texture if it will become inaccessible.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptTexture.adept#L5)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptTexture.adept#L5)
 
 - `func load(this *CaptTexture, filename String, approximate bool = true) void`
 
   Constructs a `CaptTexture`. When `approximate` is true, smooth blending will be used.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptTexture.adept#L11)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptTexture.adept#L11)
 
 - `func load(this *CaptTexture, filename *ubyte, approximate bool = true) void`
 
   Constructs a `CaptTexture`. When `approximate` is true, smooth blending will be used.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptTexture.adept#L9)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptTexture.adept#L9)
 
 - `func captBindTexture(texture POD CaptTexture) void`
 
   Manually binds a `CaptTexture`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L346-L349)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L346-L349)
 
 - `func captDrawTexture(texture POD CaptTexture, in x, y, w, h float) void`
 
   Draws a `CaptTexture` at a given (`x`, `y`) position with a given width and height. The `x` and `y` coords are from the top left, with positive `x` pointing right and positive `y` pointing down.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L351-L358)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L351-L358)
 
 - `func captDrawTextureUsingModel(model POD CaptModel, texture POD CaptTexture, in x, y float) void`
 
   Draws a `CaptTexture` using a model at a given (`x`, `y`) position. The `x` and `y` coords are from the top left, with positive `x` pointing right and positive `y` pointing down.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L360-L366)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L360-L366)
 
 - `func captDrawTextureUsingModelAndTransformation(model POD CaptModel, texture POD CaptTexture, transformation Matrix4f) void`
 
   Draws a `CaptTexture` using a model and a transformation. This can be used to draw more complicated arrangements such as rotations, skewing, and 3D objects.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/captain.adept#L368-L372)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/captain.adept#L368-L372)
 
 ```
 struct CaptModel (vao, vertices_vbo, uvs_vbo, texture_id GLuint, triangle_count int)
@@ -433,31 +433,31 @@ struct CaptModel (vao, vertices_vbo, uvs_vbo, texture_id GLuint, triangle_count 
 
   Constructs a `CaptModel` from a primitive array of points and a primitive array of UV coords.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptModel.adept#L3-L29)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptModel.adept#L3-L29)
 
 - `func destroy(this *CaptModel) void`
 
   Destroys a `CaptModel`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptModel.adept#L36-L40)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptModel.adept#L36-L40)
 
 - `func draw(this *CaptModel) void`
 
   Manually draws a `CaptModel` with the currently bound `CaptTexture`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptModel.adept#L31-L34)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptModel.adept#L31-L34)
 
 - `func captModel(points <float> List, uvs <float> List) CaptModel`
 
   Constructs a `CaptModel` from a list of points and a list of UV coords.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptModel.adept#L43-L47)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptModel.adept#L43-L47)
 
 - `func captModel(in w, h float, in x_flip, y_flip bool = false) CaptModel`
 
   Constructs a rectangular `CaptModel`. The UV coords can optionally be flipping horizontally/vertically for simple flipped textures.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptModel.adept#L49-L121)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptModel.adept#L49-L121)
 
 ```
 struct CaptShader (program, vertex, fragment GLuint)
@@ -466,46 +466,46 @@ struct CaptShader (program, vertex, fragment GLuint)
 
   Constructs a `CaptShader` from GLSL vertex and fragment shader code.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptShader.adept#L8-L47)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptShader.adept#L8-L47)
 
 - `func destroy(this *CaptShader) void`
 
   Destroys a `CaptShader`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptShader.adept#L53-L59)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptShader.adept#L53-L59)
 
 - `func use(this *CaptShader) void`
 
   Binds a `CaptShader`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptShader.adept#L49-L51)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptShader.adept#L49-L51)
 
 - `func getUniformLocation(this *CaptShader, name *ubyte) GLint`
 
   Returns the OpenGL uniform location of a uniform in a `CaptShader`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptShader.adept#L61-L63)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptShader.adept#L61-L63)
 
 - `func uploadFloat(this *CaptShader, location GLint, value float) void`
 
   Uploads a [`float`](float) value for an OpenGL uniform variable.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptShader.adept#L65-L67)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptShader.adept#L65-L67)
 
 - `func uploadMatrix4f(this *CaptShader, location GLint, matrix *Matrix4f) void`
 
   Uploads a [`Matrix4f`](Matrix4f) value for an OpenGL uniform variable.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptShader.adept#L69-L72)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptShader.adept#L69-L72)
 
 - `func uploadMatrix4f(this *CaptShader, location GLint, matrix Matrix4f) void`
 
   Uploads a [`Matrix4f`](Matrix4f) value for an OpenGL uniform variable.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptShader.adept#L74-L76)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptShader.adept#L74-L76)
 
 - `func captShader(vertex_shader_code, fragment_shader_code String) CaptShader`
 
   Constructs a `CaptShader` from GLSL vertex and fragment shader code.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/CaptShader.adept#L79-L83)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/CaptShader.adept#L79-L83)

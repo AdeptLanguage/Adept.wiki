@@ -1,5 +1,5 @@
 # cstdlib
-[`2.6/cstdlib.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/cstdlib.adept`](sys-cstdlib).
+[`2.6/cstdlib.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/cstdlib.adept`](sys-cstdlib).
 
 The functions defined are variants of functions from [`sys/cstdlib.adept`](sys-cstdlib), but have been made to work with [`String`](String) values instead of C-Strings or have been made to work with additional numeric types.
 

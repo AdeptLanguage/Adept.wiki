@@ -5,7 +5,7 @@
 ### Specifications
 | Type | Size | Possible Values | Memory Management Model | File |
 |----|----|----|----|----|
-| `InitializerList` | 16 bytes | Stack-Allocated Array used for initialization | None | [`2.6/InitializerList.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.6/InitializerList.adept) |
+| `InitializerList` | 16 bytes | Stack-Allocated Array used for initialization | None | [`2.6/InitializerList.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/2.7/InitializerList.adept) |
 
 #### Definition
 ```

@@ -1,5 +1,5 @@
 # tinyobj
-[`tinyobj/tinyobj.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/tinyobj/tinyobj.adept) is a port of the `TinyOBJLoader-C` library.
+[`tinyobj/tinyobj.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/tinyobj/tinyobj.adept) is a port of the `TinyOBJLoader-C` library.
 
 It can be used to load basic `.obj` 3D model files.
 

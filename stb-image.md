@@ -1,5 +1,5 @@
 # stb/image
-[`stb/image.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/stb/image.adept) contains a wrapper for `stb_image.h` for Windows, MacOS, and x86_64 ELF GNU-Linux.
+[`stb/image.adept`](https://github.com/AdeptLanguage/AdeptImport/blob/v2.7/stb/image.adept) contains a wrapper for `stb_image.h` for Windows, MacOS, and x86_64 ELF GNU-Linux.
 
 Only a few of the most important functions from `stb_image.h` are defined.
 
