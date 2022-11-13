@@ -31,17 +31,17 @@ Children are freed when they run out of scope.
 
   Constructs an AABB.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/AABB.adept#L4-L8)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.7/AABB.adept#L4-L8)
 
 ### Methods
 - `func intersecting(this *<$T> AABB, other POD <$T> AABB) bool`
 
   Returns whether two AABBs are intersecting. Touching isn't considered intersecting.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/AABB.adept#L10-L12)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.7/AABB.adept#L10-L12)
 
 - `func intersectingPoint(this *<$T> AABB, point_x, point_y POD $T) bool`
 
   Returns whether an AABB intersects a point. Touching is considered intersecting.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/AABB.adept#L14-L16)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/59030266ecb8f3f161e595adb59b755645f90a69/2.7/AABB.adept#L14-L16)
