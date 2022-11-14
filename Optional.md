@@ -23,6 +23,7 @@ $T is any valid type
 
 #### Value Management Definitions
 - `verbatim func __defer__(this *<$T> Optional)`
+- `func __assign__(this *<$T> Optional, other <$T> Optional)`
 
 ### Memory Management
 `optional.value` is freed at the end of the scope if `optional.has` is true.
@@ -66,8 +67,50 @@ $T is any valid type
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Optional.adept#L64-L69)
 
+- `func assign(this *<$T> Optional, value POD $T) void`
 
+  Destroys and clears the internal value of an optional, and then stores the new value using standard assignment semantics
+  
+  ```
+  this.value.__defer__()
+  memset(&this.value, 0, sizeof(this.value))
+  this.value = value
+  this.has = true
+  ```
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Optional.adept#L29-L34)
+
+- `func assignPOD(this *<$T> Optional, value POD $T) void`
+
+  Destroys and clears the internal value of an optional, and then stores the new value using POD assignment semantics
+  
+  ```
+  this.value.__defer__()
+  memset(&this.value, 0, sizeof(this.value))
+  this.value = POD value
+  this.has = true
+  ```
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Optional.adept#L36-L40)
+
+### Undocumented Functions
+These functions are undocumented as  they are likely to change in the future.
+
+- `func isSome(this *<$T> Optional, out captured *$T) bool`
+- `func map(this *<$T> Optional, function func($~T) $S) <$S> Optional`
+- `func mapPOD(this *<$T> Optional, function func($~T) $S) <$S> Optional`
+- `func pass(this *<$T> Optional) <$T> Optional`
+
+
+### Disallowed functions
+
+- `func toString(_ <$T> Optional) String = delete {}`
+  
+  Since it cannot be known whether we are responsible for freeing `_.value`, this call makes no sense
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Optional.adept#L147)
+  
 ### Settings
 ```
-#default optional_warn_no_value true
+#default Optional_error_no_value true
 ```
