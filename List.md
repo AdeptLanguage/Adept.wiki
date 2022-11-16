@@ -95,13 +95,13 @@ func getList() <String> List {
 - To commit ownership of a list to another `List`, you must use `list_of_lists.add(list.commit())`
 
 ### Functions
-- `func list(items *$T, length usize, ownership Ownership = Ownership::REFERENCE) <$T> List`
+- `func List(items *$T, length usize, ownership Ownership = Ownership::REFERENCE) <$T> List`
 
   Constructs a list from individual components.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/List.adept#L321-L328)
 
-- `func list(items *$T, length, capacity usize, ownership Ownership = Ownership::REFERENCE) <$T> List`
+- `func List(items *$T, length, capacity usize, ownership Ownership = Ownership::REFERENCE) <$T> List`
   
   Constructs a list from individual components.
       
@@ -192,6 +192,12 @@ func getList() <String> List {
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/List.adept#L133-L147)
 
+- `func give() <$T> List`
+
+  Like `commit()`, except requires ownership. Not having ownership will cause a runtime error.
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/List.adept#L149-L163)
+
 - `func reverse(this *<$T> List) void`
   
   Reverses a list.
@@ -236,12 +242,12 @@ func getList() <String> List {
 
 ### Settings
 ```
-#default list_bounds_checks       true
-#default list_error_with_type     __typeinfo__
-#default list_ownership_checks    true
-#default list_disable_safety      false
-#default list_preparation_checks  false
-#default list_experimental        false
-#default list_warn_experimental   true
+#default List_bounds_checks       true
+#default List_error_with_type     __typeinfo__
+#default List_ownership_checks    true
+#default List_disable_safety      false
+#default List_preparation_checks  false
+#default List_experimental        false
+#default List_warn_experimental   true
+#default List_error_on_donor_usage true
 ```
-

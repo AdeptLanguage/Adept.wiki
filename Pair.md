@@ -9,8 +9,8 @@
 
 #### Definition
 ```
-struct <$T> Pair (first, second $T)
-struct <$T, $S> AsymmetricPair (first $T, second $S)
+record <$T> Pair (first, second $T)
+record <$T, $S> AsymmetricPair (first $T, second $S)
 ```
 where
 ```
@@ -29,11 +29,15 @@ Children are freed when they run out of scope.
 ### Functions
 - `func pair(first, second $T) <$T> Pair`
 
+  (for backwards compatibility)
+  
   Constructs a `Pair`.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Pair.adept#L6-L8)
 
 - `func asymmetricPair(first $T, second $S) <$T, $S> AsymmetricPair`
+
+  (for backwards compatibility)
 
   Constructs an `AsymmetricPair`.
   

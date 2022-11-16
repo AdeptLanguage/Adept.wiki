@@ -24,6 +24,12 @@ struct Vector2f (x, y float)
 - `func __multiply__(a POD Vector2f, factor float) Vector2f`
 
 ### Functions
+- `func Vector2f(x, y float) Vector2f`
+  
+  Constructs a `Vector2f`.
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/Vector2f.adept#L100-L105)
+
 - `func vector2f(x, y float) Vector2f`
   
   Constructs a `Vector2f`.

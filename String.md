@@ -11,7 +11,7 @@
 
 #### Definition
 ```
-struct String (array *ubyte, length usize, capacity usize, ownership StringOwnership)
+record String (array *ubyte, length usize, capacity usize, ownership StringOwnership)
 
 alias StringView = String
 ```
@@ -134,35 +134,35 @@ Hello
 ```
 
 ### Functions
-- `func string(null_terminated *ubyte) String`
+- `func String(null_terminated *ubyte) String`
 
   Creates a `String` value from a null-terminated string. The returned value will have ownership of a copy of the string.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L772-L781)
 
-- `func string(array *ubyte, length usize) String`
+- `func String(array *ubyte, length usize) String`
 
   Creates a `String` value from a character array. The returned value will have ownership of a copy of the string.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L783-L790)
+
+- `func StringView(null_terminated *ubyte) String`
+
+  Creates a `String` value from a null-terminated string. The returned value will be a view of the memory supplied.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L792-L794)
+
+- `func StringView(array *ubyte, length usize) String`
+
+  Creates a `String` value from a character array. The returned value will be a view of the memory supplied.
+  
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L796-L798)
 
 - `func stringConstant(null_terminated *ubyte) String`
 
   Creates a `String` value from a null-terminated string. The returned value will reference the memory supplied.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L772-L781)
-
-- `func stringView(null_terminated *ubyte) String`
-
-  Creates a `String` value from a null-terminated string. The returned value will be a view of the memory supplied.
-  
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L792-L794)
-
-- `func stringView(array *ubyte, length usize) String`
-
-  Creates a `String` value from a character array. The returned value will be a view of the memory supplied.
-  
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L796-L798)
 
 - `func stringTake(null_terminated *ubyte) String`
 
@@ -264,6 +264,12 @@ Hello
   If the `String` has ownership, then the subject's ownership will be changed to `StringOwnership::DONOR` and a `String` value will be returned with `StringOwnership::GIVEN`, otherwise the original `String` will be returned. This method is used for transferring ownership of internal data of `String` values to other `String` values. If ownership was transferred, then the subject value will be completely invalidated and will be unable to be used afterwards.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L113-L129)
+
+- `func give() String`
+
+  Like `commit()`, except requires ownership. Not having ownership will cause a runtime error.
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/String.adept#L131-L145)
 
 - `func first(this *String, character ubyte) long`
 
@@ -585,5 +591,8 @@ Hello
   
 ### Settings
 ```
-#default log_string_deletion false
+#default String_log_deletion false
+#default String_error_on_donor_usage true
+#default String_include_deprecated_modulus_formatting true
+#default String_include_deprecated_equals true
 ```

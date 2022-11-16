@@ -30,3 +30,26 @@ func main {
     }
 }
 ```
+
+### Foreign Enums
+Enums from C libraries are commonly prefixed with their enum name. In these cases, it's nice to automatically define aliases so that the enum prefix is optional.
+
+For example, the `CURLUPart` enum from libcurl has members named like `CURLUPART_URL`. Normally, we would have to use `CURLUPart::CURLUPART_URL` to specify that variant of the enum.
+
+By making `CURLUPart` a foreign enum, we allow using `CURLUPART_URL` instead of `CURLUPart::CURLUPART_URL`.
+
+```
+foreign enum CURLUPart (
+    CURLUPART_URL,
+    CURLUPART_SCHEME,
+    CURLUPART_USER,
+    CURLUPART_PASSWORD,
+    CURLUPART_OPTIONS,
+    CURLUPART_HOST,
+    CURLUPART_PORT,
+    CURLUPART_PATH,
+    CURLUPART_QUERY,
+    CURLUPART_FRAGMENT,
+    CURLUPART_ZONEID /* added in 7.65.0 */
+)
+```

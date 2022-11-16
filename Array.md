@@ -8,7 +8,7 @@
 
 #### Definition
 ```
-struct <$T> Array (items *$T, length usize)
+record <$T> Array (items *$T, length usize)
 ```
 where
 ```
@@ -44,13 +44,6 @@ board <<int> List> Array = {
 
 ### Memory Management
 Arrays have no memory management. The programmer is responsible for managing the memory that the array references.
-
-### Functions
-- `func array(items *$T, length usize) <$T> Array`
-
-  Constructs an Array.
-  
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Array.adept#L1)
 
 ### Methods
 - `func get(this *<$T> Array, index usize) $T`

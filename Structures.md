@@ -211,3 +211,32 @@ struct FloatOrIntVec3 (
 // We have to access 'xf' via 'this.data.float_info.xf' (where 'this' is a '*FloatOrIntVec3')
 // since the union field 'data' is named and also the struct field 'float_info' is named
 ```
+
+### Classes
+Classes are structures which can have virtual methods defined on them.
+
+```
+import basics
+
+class Shape () {
+    constructor {}
+
+    virtual func getArea() float = 0.0
+}
+
+class Rectangle extends Shape (w, h float) {
+    constructor(w, h float){
+        this.w = w
+        this.h = h
+    }
+
+    override func getArea() float = this.w * this.h
+}
+
+func main {
+    shape *Shape = new Rectangle(5, 10)
+    print(shape.getArea())
+}
+```
+
+See [classes](Classes) for more information.

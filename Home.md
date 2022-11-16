@@ -8,6 +8,7 @@
 - [Statements](Statements)
 - [Functions](Functions)
 - [Structures and Records](Structures)
+- [Classes](Classes)
 - [Unions](Unions)
 - [Enums](Enums)
 - [Aliases](Aliases)

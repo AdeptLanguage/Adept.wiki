@@ -80,6 +80,12 @@ $T~__struct__
 ```
 The `__struct__` prerequisite is deprecated and subject to change. It can be used so that `$T` only matches against non-primitive types.
 
+### Extends Prerequisites
+The `extends MyClass` prerequisite can be used to only match against classes that extend a given class (or are it).
+```
+$T extends Shape
+```
+
 ### Old Struct Prerequisites (deprecated)
 Old struct prerequisites are defined like normal prerequisites, except using the name of a struct type.
 ```

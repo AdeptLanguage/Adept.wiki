@@ -13,7 +13,7 @@ Methods can be called using [method calls](Method-Call)
 subject_value.myMethod(argument1, argument2, argumentN)
 ```
 
-### Struct Domains
+### Struct/Class Domains
 When functions are declared inside of struct domains, they are automatically turned into methods and gain an implicit [`this`](this) parameter.
 
 ```
@@ -32,3 +32,6 @@ func greet(this *Person) {
 }
 ```
 See [structures](Structures) for more information.
+
+### Virtual Methods
+Virtual methods are methods which are dispatched at runtime. They can be defined on classes. See [classes](Classes) for more information.

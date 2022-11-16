@@ -25,6 +25,12 @@ struct Vector3f (x, y, z float)
 - `func __multiply__(a POD Vector3f, factor float) Vector3f`
 
 ### Functions
+- `func Vector3f(x, y, z float) Vector3f`
+  
+  Constructs a `Vector3f`.
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/Vector3f.adept#L143-L149)
+
 - `func vector3f(x, y, z float) Vector3f`
   
   Constructs a `Vector3f`.

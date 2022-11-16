@@ -49,11 +49,11 @@ func onSetup {
     // Load texture from "sprite.png" in the current directory
     // NOTE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-    // For small pixel art,     using 'captTexture(filename, false)' is better
-    // For large non-pixel art, using 'captTexture(filename, true) ' is better
+    // For small pixel art,     using 'CaptTexture(filename, false)' is better
+    // For large non-pixel art, using 'CaptTexture(filename, true) ' is better
     // We'll assume 'sprite.png' is pixel art, so we'll disable smooth blending with 'false'
 
-    globals.sprite = captTexture(where() + "sprite.png", /*true == smooth blending, false == nearest pixel*/ false)
+    globals.sprite = CaptTexture(where() + "sprite.png", /*true == smooth blending, false == nearest pixel*/ false)
     
     // Show an error message if the texture couldn't be loaded
     unless globals.sprite.isValid() {
@@ -345,32 +345,32 @@ func onDraw {
 ```
 struct CaptColor (r, g, b, a float)
 ```
-- `func captColor(r, g, b float, a float = 1.0f) CaptColor`
+- `func CaptColor(r, g, b float, a float = 1.0f) CaptColor`
 
   Constructs a `CaptColor` from red, green, blue values each in the range `[0.0f, 1.0f]`. An alpha value can optionally be supplied ranging from `[0.0f, 1.0f]`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptColor.adept#L3)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptColor.adept)
 
-- `func captColor(r, g, b int, a int = 255) CaptColor`
+- `func CaptColor(r, g, b int, a int = 255) CaptColor`
 
   Constructs a `CaptColor` from red, green, blue values each in the range `[0, 255]`. An alpha value can optionally be supplied ranging from `[0, 255]`.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptColor.adept#L10)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptColor.adept)
 
 ```
 struct CaptTexture (id uint)
 ```
-- `func captTexture(filename String, approximate bool = true) CaptTexture`
+- `func CaptTexture(filename String, approximate bool = true) CaptTexture`
 
   Constructs a `CaptTexture`. When `approximate` is true, smooth blending will be used.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptTexture.adept#L3)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptTexture.adept)
 
-- `func captTexture(filename *ubyte, approximate bool = true) CaptTexture`
+- `func CaptTexture(filename *ubyte, approximate bool = true) CaptTexture`
 
   Constructs a `CaptTexture`. When `approximate` is true, smooth blending will be used.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptTexture.adept#L9)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptTexture.adept)
 
 - `func destroy(this *CaptTexture) void`
 
@@ -447,17 +447,17 @@ struct CaptModel (vao, vertices_vbo, uvs_vbo, texture_id GLuint, triangle_count 
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptModel.adept#L111-L114)
 
-- `func captModel(points <float> List, uvs <float> List) CaptModel`
+- `func CaptModel(points <float> List, uvs <float> List) CaptModel`
 
   Constructs a `CaptModel` from a list of points and a list of UV coords.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptModel.adept#L79)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptModel.adept)
 
-- `func captModel(in w, h float, in x_flip, y_flip bool = false) CaptModel`
+- `func CaptModel(in w, h float, in x_flip, y_flip bool = false) CaptModel`
 
   Constructs a rectangular `CaptModel`. The UV coords can optionally be flipping horizontally/vertically for simple flipped textures.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptModel.adept#L3)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptModel.adept)
 
 ```
 struct CaptShader (program, vertex, fragment GLuint)
@@ -504,9 +504,9 @@ struct CaptShader (program, vertex, fragment GLuint)
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptShader.adept#L74-L76)
 
-- `func captShader(vertex_shader_code, fragment_shader_code String) CaptShader`
+- `func CaptShader(vertex_shader_code, fragment_shader_code String) CaptShader`
 
   Constructs a `CaptShader` from GLSL vertex and fragment shader code.
   
-  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptShader.adept#L8)
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/captain/CaptShader.adept)
 
