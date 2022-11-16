@@ -235,6 +235,7 @@ class Rectangle extends Shape (w, h float) {
 
 func main {
     shape *Shape = new Rectangle(5, 10)
+    defer delete shape
     print(shape.getArea())
 }
 ```
