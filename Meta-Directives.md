@@ -85,8 +85,15 @@ Reads from standard input into a transcendent variable
 #input name
 ```
 
+### #done
+Stops compilation, exits with status of 0.
+
+```adept
+#done
+```
+
 ### #halt
-Stops compilation.
+Stops compilation, exits with status of 1.
 
 ```adept
 #halt
@@ -176,6 +183,15 @@ Gets the value of a transcendent variable and injects it into the surrounding co
 ```adept
 print(#get version_string)
 ```
+
+### #runtime_resource
+Creates a project-local copy of a file (if one with the same name doesn't already exist)
+
+```
+#runtime_resource "libcurl-x64.dll"
+```
+
+Used to automatically supply runtime resources such as .dll files to new projects that need them.
 
 ### #pragma
 Alternative syntax for pragma directives

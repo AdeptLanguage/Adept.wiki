@@ -34,4 +34,29 @@ func greet(this *Person) {
 See [structures](Structures) for more information.
 
 ### Virtual Methods
-Virtual methods are methods which are dispatched at runtime. They can be defined on classes. See [classes](Classes) for more information.
+[Virtual methods](Virtual-Methods) are methods which are dispatched at runtime. They can be defined on classes. See [classes](Classes) for more information.
+
+```
+import basics
+
+class Shape () {
+    constructor {}
+
+    virtual func getArea() float = 0.0
+}
+
+class Rectangle extends Shape (w, h float) {
+    constructor(w, h float){
+        this.w = w
+        this.h = h
+    }
+
+    override func getArea() float = this.w * this.h
+}
+
+func main {
+    shape *Shape = new Rectangle(5.0f, 10.0f)
+    defer delete shape
+    print(shape.getArea())
+}
+```

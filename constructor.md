@@ -1,5 +1,5 @@
 
-### constructor
+# constructor
 Constructors can be defined using the `constructor` keyword.
 
 ```
