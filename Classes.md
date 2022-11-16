@@ -1,6 +1,6 @@
 
 ### Classes
-Classes are structures which can have virtual methods defined on them.
+Classes are [structures](Structures) which can have virtual methods defined on them.
 
 All classes must have a [constructor](constructor).
 
