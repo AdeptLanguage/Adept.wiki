@@ -48,11 +48,11 @@ For example, the virtual method on this class:
 
 ```
 struct Shape () {
-	constructor {}
-	
-	virtual func getArea() float {
-		return 0.0f
-	}
+    constructor {}
+    
+    virtual func getArea() float {
+        return 0.0f
+    }
 }
 ```
 
@@ -60,7 +60,7 @@ would only be callable using the generated stub method, which would look like th
 
 ```
 func getArea(this *$This extends Shape) float {
-	// virtual dispatch takes place here
+    // virtual dispatch takes place here
 }
 ```
 
