@@ -32,7 +32,7 @@ All classes require a [constructor](constructor) and instances of classes **must
 Classes also come with a `__vtable__` field, which is implicitly initialized in class constructors. The layout of each vtable is not consistent and is only intended for use by the compiler. The only real purpose the programmer can use this value for is to determine if two values use the same vtable.
 
 ### Warning about calling parent constructors
-As of Adept v2.7, calling parent constructors is not properly implemented!
+In Adept v2.7 (when constructors were introduced), calling parent constructors is not properly implemented!
 
 We are working hard on solving this issue in v2.8.
 
