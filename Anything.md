@@ -86,7 +86,7 @@ struct Any (type *AnyType, placeholder ulong)
 
 - `func set(this *Anything, data ptr, type *AnyType, ownership Ownership, defer_func func(ptr) void) void`
 
-  Sets an `Anything` to an object. If the supplied `ownership` is `Ownership::OWN` or `Ownership::GIVEN`, then the `Anything` will gain ownership of the heap-allocated memory pointed to by `object` and responsibility for `__defer__`. Otherwise, the `Anything` will weakly reference the data pointed to by `object`. The `__defer__` function must be manually specified as `defer_func` and may be [null](null).
+  Sets an `Anything` to an object. If the supplied `ownership` is `Ownership::OWN` or `Ownership::GIVEN`, then the `Anything` will gain ownership of the heap-allocated memory pointed to by `object` and responsibility for `__defer__`. Otherwise, the `Anything` will weakly reference the data pointed to by `object`. The `__defer__` method must be manually specified as `defer_func` and may be [null](null).
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.4/Anything.adept#L69-L75)
 

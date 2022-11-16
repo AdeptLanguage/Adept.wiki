@@ -1,5 +1,5 @@
-# '\_\_defer\_\_' function
-The `__defer__` function can be used to run code after a value runs out of scope.
+# '\_\_defer\_\_' method
+The `__defer__` method can be used to run code after a value runs out of scope.
 
 ###
 ```
