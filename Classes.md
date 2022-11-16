@@ -27,8 +27,8 @@ func main {
 }
 ```
 
-All classes require a [constructor](constructor) and must be constructed in order to use dynamic dispatch / virtual methods
+All classes require a [constructor](constructor) and must be constructed in order to use dynamic dispatch / virtual methods.
 
-Virtual methods can even be used alongside many additional features including regular polymorphism, default values, and more.
+Virtual methods can be used even alongside features such as regular polymorphism, default values, and more.
 
 Classes also come with an implicit `__vtable__` field

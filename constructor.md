@@ -52,6 +52,53 @@ func main {
 }
 ```
 
+You may also define multiple constructors on the same type.
+
+```
+struct Thing (a, b, c String) {
+    constructor(value String){
+        this.a = value
+        this.b = value
+        this.c = value
+    }
+
+    constructor(int value){
+        this.a = toString(value)
+        this.b = toString(value + 1)
+        this.c = toString(value + 2)
+    }
+
+    constructor(a String = "a", b String = "b", c String = "c"){
+        this.a = a
+        this.b = b
+        this.c = c
+    }
+}
+```
+
+The primary use case of constructors is using them to construct values on their creation. You can easily invoke constructors on value creation by using parentheses immediately after. For example:
+
+```
+import basics
+
+struct Thing (value double, owner String) {
+    constructor(initial_value double){
+        this.value = initial_value
+        this.owner = "nobody"
+    }
+}
+
+func main {
+    one Thing(1.0)
+
+    two *Thing = new Thing(2.0)
+    defer delete two
+
+    print(one.value)
+    print(two.value)
+}
+```
+
 You can also call a constructor like any other method, using `value.__constructor__(arg1, arg2, argN)`. However, you are responsible for making sure the memory of the value is zero-initialized before-hand, since constructors are allowed to assume zero-initialization.
 
 ```
@@ -112,5 +159,30 @@ func main(){
         each Person in [raw_memory, count], it.__defer__() // destroy each person (necessary because it contains `String` and so is not POD (plain-old-data))
         delete raw_memory                                  // equivalent to `free(raw_memory)`
     }
+}
+```
+
+### When defined on Classes
+Constructors have an additional behavior when defined on [classes](Classes). They are responsible for initializing the `__vtable__` field used for dynamic dispatch.
+
+This is why instances of classes must be constructed before using dynamic dispatch.
+
+```
+class MyClass () {
+    constructor {}
+
+    virtual func doTheThing {}
+}
+
+func main {
+    one MyClass()
+    one.doTheThing() // ok - `one` is constructed
+
+    two *MyClass = new MyClass()
+    defer delete two
+    two.doTheThing() // ok - the value pointed to by `two` is constructed
+
+    three MyClass
+    three.doTheThing()  // this will crash!!! The value `three` must be constructed in order to use dynamic dispatch!!!
 }
 ```
