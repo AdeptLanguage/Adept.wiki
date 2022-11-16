@@ -76,7 +76,7 @@ struct Thing (a, b, c String) {
 }
 ```
 
-The primary use case of constructors is using them to construct values on their creation. You can easily invoke constructors on value creation by using parentheses immediately after. For example:
+The primary use case of constructors is to construct values on their creation. You can easily invoke constructors on value creation by using parentheses immediately after. For example:
 
 ```
 import basics
@@ -90,9 +90,12 @@ struct Thing (value double, owner String) {
 
 func main {
     one Thing(1.0)
-
     two *Thing = new Thing(2.0)
-    defer delete two
+
+    defer {
+        two.__defer__() // destroy
+        delete two      // delete
+    }
 
     print(one.value)
     print(two.value)
