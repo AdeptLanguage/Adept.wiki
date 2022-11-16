@@ -52,7 +52,7 @@ func main {
 }
 ```
 
-You may also define multiple constructors on the same type.
+You can also define multiple constructors on the same type.
 
 ```
 struct Thing (a, b, c String) {
