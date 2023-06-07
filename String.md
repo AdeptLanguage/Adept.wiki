@@ -107,7 +107,7 @@ func main {
 - To commit ownership of a string to a list, you must use `list.add(string.commit())`
 
 ### String working as a String View
-One special things about `String`, is that it can be used both as a regular string and as a string view. The methods `span` and `range` return a `StringView` (which is an alias for `String`), where as methods `sub` and `segment` return a newly allocated `String`.
+One special thing about `String`, is that it can be used both as a regular string and as a string view. The methods `span` and `range` return a `StringView` (which is an alias for `String`), where as methods `sub` and `segment` return a newly allocated `String`.
 ```
 import basics
 
