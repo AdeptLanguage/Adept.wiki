@@ -38,4 +38,4 @@ Unfortunately, in Adept v2.7 (when constructors were introduced), calling parent
 
 Even if you know what you are doing, a work-around is not possible without `-Onothing`, as the LLVM 14 optimizer will accidentally perform incorrect optimizations!
 
-If you are using v2.7, please use regular methods if you wish to share code between constructors of different classes.
+So if you are still using v2.7, please use regular methods if you wish to share code between constructors of different classes.
