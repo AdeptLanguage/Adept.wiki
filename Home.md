@@ -1,5 +1,4 @@
 # Adept Programming Language 2.7
-*(documentation for new features from Adept 2.7 in progress)*
 
 ## Table of Contents:
 - [Command Line Usage](Command-Line-Usage)
