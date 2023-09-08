@@ -54,5 +54,5 @@
 ### Type Elements
 - [`$T` - Polymorph](Polymorph)
 - [`$~T` - Loose Polymorph](Loose-Polymorph)
-- [`$T~__primitive__` - Polymorph with Prerequisite](Polymorphic-Prerequisites)
+- [`$T~__primitive__` / `$T extends MyClass` - Polymorph with Prerequisite](Polymorphic-Prerequisites)
 - [`func(ArgType1, ArgType2, ArgTypeN) ReturnType` - Function Pointer Type](Function-Pointer-Type)
