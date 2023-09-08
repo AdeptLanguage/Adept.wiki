@@ -352,7 +352,10 @@ Constructors can use the immediate construction syntax:
 ```
 rectangle Rectangle(100, 50)
 square *Rectangle = new Rectangle(400, 400)
-defer del(square)
+defer {
+    square.__defer__()
+    delete square
+}
 ```
 
 Zero-initialization is still the default, constructors don't apply to naked definitions, e.g. `my_value MyType` is zero-initialized and not constructed.
