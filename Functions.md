@@ -347,7 +347,13 @@ Constructors automatically generate a function that has the same name as the tar
 
 Constructors also come with a companion `__constructor__` method, which can be used to call a constructor on any value
 
-Constructors can use the immediate construction syntax: `my_value MyType()` and `new MyType()`
+Constructors can use the immediate construction syntax:
+
+```
+rectangle Rectangle(100, 50)
+square *Rectangle = new Rectangle(400, 400)
+defer del(square)
+```
 
 Zero-initialization is still the default, constructors don't apply to naked definitions, e.g. `my_value MyType` is zero-initialized and not constructed.
 
