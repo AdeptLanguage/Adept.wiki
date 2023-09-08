@@ -31,7 +31,7 @@ func main {
 }
 ```
 
-Virtual methods can *even* be used alongside features such as compile-time polymorphism, default values, and more.
+Virtual methods can even be used alongside features such as compile-time polymorphism, default values, and more.
 
 ### Syntax
 Top-most virtual methods are prefixed using the `virtual` keyword.
