@@ -314,3 +314,40 @@ func __assign__(this *UnassignableType, _other POD UnassignableType) = delete
 ```
 
 Trying to assign a type regularly that has `__assign__` disallowed is a compile-time error.
+
+### Constructors
+Constructors can be created using the `constructor` keyword inside of composite types such as a classes or structs.
+
+```
+struct Rectangle (w, h float) {
+    constructor(w, h float) {
+        this.w = w
+        this.h = h
+    }
+    
+    constructor(size float) {
+        this.__constructor__(size, size)
+    }
+}
+
+func main {
+    rectangle1 Rectangle(100, 50)
+    
+    rectangle2 Rectangle = Rectangle(75, 50)
+    
+    rectangle3 Rectangle
+    rectangle3.__constructor__(500)
+    
+    rectangle4 *Rectangle = new Rectangle(640, 480)
+    defer delete rectangle4
+}
+```
+
+Constructors automatically generate a function that has the same name as the target type, and which returns a constructed instance of that type.
+
+Constructors also come with a companion `__constructor__` method, which can be used to call a constructor on any value
+
+Constructors can use the immediate construction syntax: `my_value MyType()` and `new MyType()`
+
+Zero-initialization is still the default, constructors don't apply to naked definitions, e.g. `my_value MyType` is zero-initialized and not constructed.
+
