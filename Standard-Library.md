@@ -11,6 +11,7 @@ See [how to manually install the standard library](Standard-Library-Installation
   - [`AABB.adept`](AABB) - Generic Axis-Aligned Bounding Box
   - [`Anything.adept`](Anything) - Value Capable of being Anything
   - [`Array.adept`](Array) - Minimal Array
+  - [`Grid.adept`](Grid) - Ownership Managed 2D Array
   - [`InitializerList.adept`](InitializerList) - Initializer List
   - [`List.adept`](List) - Automatically Expanding List
   - [`Matrix4f.adept`](Matrix4f) - 4x4 Float Matrix
