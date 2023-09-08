@@ -174,7 +174,13 @@ See [data flow annotations](Data-Flow-Annotations) for more information.
 
 ### Return Type
 
-The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or [`void`](void) can be used in place.
+The return type is specified after the parameter list. If there isn't any return type, then it can be omitted, or [`void`](void) can be used in its place.
+
+Additionally, the return type of a function can be prefixed with the `exhaustive` keyword to make the return value no-discard. Return values that are no-discard cannot be ignored when calling the function. Forgetting to use the return value of a no-discard function is a compile-time error.
+
+```
+func getName() exhaustive String = "Not using this return value is a compile-time error"
+```
 
 ### Modifiers
 The `stdcall` modifier can be used to tell the compiler that a function should use the stdcall calling convention.
