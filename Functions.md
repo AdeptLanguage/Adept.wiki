@@ -294,3 +294,23 @@ func main {
 }
 ```
 
+### Disallowed functions
+Functions may be marked with `= delete` after their return type to disallow using them.
+
+```
+func youCannotCallThisFunction(a, b int) int = delete
+
+func youCannotCallThisFunctionAlso(a, b int) = delete
+
+func youCannotCallThisFunctionEither(a, b int) int = delete { return a + b }
+```
+
+Trying to call a disallowed function is a compile-time error.
+
+Disallowing functions is most useful for disabling assignment of certain types. For example,
+
+```
+func __assign__(this *UnassignableType, _other POD UnassignableType) = delete
+```
+
+Trying to assign a type regularly that has `__assign__` disallowed is a compile-time error.
