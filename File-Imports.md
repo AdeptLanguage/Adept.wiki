@@ -63,10 +63,10 @@ Pkg Manager:	disabled
 Import Folder:	"/Users/isaac/Projects/Adept/bin/import/"
 Stblib Folder:	"/Users/isaac/Projects/Adept/bin/import/2.5"
 ```
-The standard library folder can be changed either with `-std=` or `pragma default_stdlib`.
+The standard library folder can be changed either with `--std=` or `pragma default_stdlib`.
 
 ```
-adept -std=2.3 main.adept
+adept --std=2.3 main.adept
 ```
 ```
 pragma default_stdlib ‘2.5-custom-stdlib’
