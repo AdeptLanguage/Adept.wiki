@@ -21,6 +21,12 @@ $V is any valid type
 |----|----|----|
 | `elements` | <<$K, $V> AsymmetricPair> List | List of associations |
 
+#### Value Management Definitions
+- `func __access__(this *<$K, $V> LinearMap, index usize) *<$K, $V> AsymmetricPair`
+- `func __array__(this *<$K, $V> LinearMap) *<$K, $V> AsymmetricPair`
+- `func __length__(this *<$K, $V> LinearMap) usize`
+- `func __assign__(this *<$K, $V> LinearMap, other POD <$K, $V> LinearMap)`
+
 ### Memory Management
 Elements are freed when the linear map runs out of scope.
 
@@ -110,6 +116,6 @@ Elements are freed when the linear map runs out of scope.
 
 - `func LinearMap\unsafeFromPOD(elements POD <<$K, $V> AsymmetricPair> List) <$K, $V> LinearMap`
 
-  Manually constructs a linear map from raw plain old data.
+  Manually constructs a linear map from a plain-old-data list.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/1179b567c247a0b05aa590b9fe8800d855d11d5d/2.8/LinearMap.adept#L122-L126)
