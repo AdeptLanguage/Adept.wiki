@@ -23,6 +23,7 @@
 - [Array](Array)
 - [Pair](Pair)
 - [AsymmetricPair](Pair)
+- [LinearMap](LinearMap)
 - [Anything](Anything)
 - [Optional](Optional)
 - [Ownership](Ownership)
