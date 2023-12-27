@@ -22,6 +22,7 @@
 - [List](List)
 - [Array](Array)
 - [Pair](Pair)
+- [AsymmetricPair](Pair)
 - [Anything](Anything)
 - [Optional](Optional)
 - [Ownership](Ownership)
