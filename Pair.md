@@ -42,3 +42,15 @@ Children are freed when they run out of scope.
   Constructs an `AsymmetricPair`.
   
   [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/2eb8b9e05864f782fc7b75b5e62346c5643b8b72/2.7/Pair.adept#L11-L13)
+
+- `func clone(this *<$T> Pair) <$T> Pair` where `$T` and `$S` are clonable. (since v2.8)
+
+  Clones an `Pair` and its elements.
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/1179b567c247a0b05aa590b9fe8800d855d11d5d/2.8/Pair.adept#L3-L8)
+
+- `func clone(this *<$T, $S> AsymmetricPair) <$T, $S> AsymmetricPair` where `$T` and `$S` are clonable. (since v2.8)
+
+  Clones an `AsymmetricPair` and its elements.
+
+  [\[view src\]](https://github.com/AdeptLanguage/AdeptImport/blob/1179b567c247a0b05aa590b9fe8800d855d11d5d/2.8/Pair.adept#L10-L15)
