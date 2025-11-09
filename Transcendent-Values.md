@@ -31,6 +31,14 @@ The compiler defines some special transcendent variables
 - [`__macos__`](transcendent-__macos__)
 - [`__unix__`](transcendent-__unix__)
 - [`__linux__`](transcendent-__linux__)
+- `__wasm__`
+- `__bsd__`
+- `__freebsd__`
+- `__openbsd__`
+- `__netbsd__`
+- `__dragonfly__`
+- `__illumos__`
+- `__haiku__`
 - [`__little_endian__`](transcendent-__little_endian__)
 - [`__big_endian__`](transcendent-__big_endian__)
 - [`__endianness__`](transcendent-__endianness__)
