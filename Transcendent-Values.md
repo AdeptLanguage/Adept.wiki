@@ -39,6 +39,8 @@ The compiler defines some special transcendent variables
 - `__dragonfly__`
 - `__illumos__`
 - `__haiku__`
+- `__cygwin__`
+- `__msys__`
 - [`__little_endian__`](transcendent-__little_endian__)
 - [`__big_endian__`](transcendent-__big_endian__)
 - [`__endianness__`](transcendent-__endianness__)
